@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-30 15:31:56",
+  "updated_at": "2026-11-30 16:01:12",
   "market_mood": {
     "label": "급등",
     "emoji": "🟢",
-    "kospi_change": 4.87,
-    "kosdaq_change": 3.66,
-    "kospi_value": 5155.03,
-    "kosdaq_value": 734.97
+    "kospi_change": 6.21,
+    "kosdaq_change": 3.89,
+    "kospi_value": 5221.17,
+    "kosdaq_value": 736.55
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "증권시장 안정 펀드 확대 기대감과 함께 외국인 투자자의 대규모 매수세가 유입되면서 코스피와 코스닥 지수가 동반 급등했다. 상장폐지 요건 완화 방안에 따른 기대감까지 더해지며 매수 사이드카가 발동되는 등 시장 전반에 강한 상승 흐름이 나타났다."
+      "text": "증권시장안정펀드 조성에 대한 기대감이 유입되며 코스피와 코스닥 지수가 각각 6.21%와 3.89% 상승했다. 외국인 투자자의 대규모 순매수가 이어지며 삼성전자와 SK하이닉스를 비롯한 주요 종목들이 급등세를 보였다."
     }
   ],
   "daily_term": {
@@ -85,13 +85,49 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "태영건설",
+      "corp_code": "00153861",
+      "report_nm": "주요사항보고서(유상증자결정)",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001433",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001433",
+      "ai_explanation": "회사가 주식을 새로 발행하여 자금을 조달하겠다는 의미입니다."
+    },
+    {
+      "corp_name": "휴럼",
+      "corp_code": "01453670",
+      "report_nm": "주요사항보고서(유상증자결정)",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001410",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001410",
+      "ai_explanation": "회사가 주식을 새로 발행하여 자금을 조달하겠다는 의미입니다."
+    },
+    {
+      "corp_name": "갤럭시아디바이스",
+      "corp_code": "00220242",
+      "report_nm": "타인을위한채무보증결정",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001431",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001431",
+      "ai_explanation": "회사가 타인의 채무를 대신 갚기로 보증을 섰다는 의미입니다."
+    },
+    {
+      "corp_name": "카카오",
+      "corp_code": "00258801",
+      "report_nm": "주요사항보고서(자기주식처분결정)",
+      "rcept_dt": "20261130",
+      "rcept_no": "20261130001358",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001358",
+      "ai_explanation": "회사가 보유하고 있던 자사 주식을 시장에 내다 팔겠다는 의미입니다."
+    },
+    {
       "corp_name": "HLB바이오스텝",
       "corp_code": "01189438",
       "report_nm": "주요사항보고서(회사합병결정)",
       "rcept_dt": "20261130",
       "rcept_no": "20261130001271",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001271",
-      "ai_explanation": "두 기업을 하나로 합치는 경영상의 결정을 의미합니다."
+      "ai_explanation": "다른 회사와 합병을 통해 하나의 회사로 통합하겠다는 의미입니다."
     },
     {
       "corp_name": "에스트래픽",
@@ -100,7 +136,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130001164",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001164",
-      "ai_explanation": "자기주식 취득을 위해 체결했던 신탁 계약을 종료한다는 뜻입니다."
+      "ai_explanation": "자사주를 사들이기 위해 체결했던 신탁 계약을 종료하겠다는 의미입니다."
     },
     {
       "corp_name": "테라사이언스",
@@ -109,7 +145,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130001349",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001349",
-      "ai_explanation": "기존에 공시한 유상증자 결정 내용을 정정하는 공시입니다."
+      "ai_explanation": "앞서 공시한 유상증자 내용 중 일부를 수정했다는 의미입니다."
     },
     {
       "corp_name": "한주에이알티",
@@ -118,7 +154,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130001259",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001259",
-      "ai_explanation": "기존에 공시한 유상증자 결정 내용을 정정하는 공시입니다."
+      "ai_explanation": "앞서 공시한 유상증자 내용 중 일부를 수정했다는 의미입니다."
     },
     {
       "corp_name": "동방선기",
@@ -127,7 +163,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130001241",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001241",
-      "ai_explanation": "회사가 시장에서 자사주를 직접 매입하기로 결정했다는 의미입니다."
+      "ai_explanation": "회사가 주가 안정이나 주주 가치 제고를 위해 자사 주식을 사겠다는 의미입니다."
     },
     {
       "corp_name": "사운드백신",
@@ -136,7 +172,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130001180",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001180",
-      "ai_explanation": "기존에 공시한 전환사채 발행 관련 내용을 정정하는 공시입니다."
+      "ai_explanation": "앞서 공시한 전환사채 발행 내용 중 일부를 수정했다는 의미입니다."
     },
     {
       "corp_name": "메디콕스",
@@ -145,7 +181,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130001064",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001064",
-      "ai_explanation": "자금 조달을 목적으로 신주를 발행하여 유상 증자한다는 의미입니다."
+      "ai_explanation": "회사가 주식을 새로 발행하여 자금을 조달하겠다는 의미입니다."
     },
     {
       "corp_name": "피앤씨테크",
@@ -154,7 +190,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130000845",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000845",
-      "ai_explanation": "타 회사 주식이나 지분을 인수하기로 한 기존 결정을 정정하는 공시입니다."
+      "ai_explanation": "앞서 공시한 타 회사 주식 인수 내용 중 일부를 수정했다는 의미입니다."
     },
     {
       "corp_name": "휴니드테크놀러지스",
@@ -163,7 +199,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130000883",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000883",
-      "ai_explanation": "기존에 공시한 자기주식 신탁 계약 체결 내용을 정정하는 공시입니다."
+      "ai_explanation": "앞서 공시한 자사주 취득 신탁 계약 내용 중 일부를 수정했다는 의미입니다."
     },
     {
       "corp_name": "휴니드테크놀러지스",
@@ -172,7 +208,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130000749",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000749",
-      "ai_explanation": "자사주를 취득하기 위해 금융기관과 신탁 계약을 체결한다는 의미입니다."
+      "ai_explanation": "주가 안정 등을 위해 금융기관에 위탁하여 자사 주식을 사겠다는 의미입니다."
     },
     {
       "corp_name": "슈피겐코리아",
@@ -181,7 +217,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130000621",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000621",
-      "ai_explanation": "회사가 보유한 잉여금을 활용해 주주들에게 공짜로 주식을 나눠주는 결정입니다."
+      "ai_explanation": "대가 없이 기존 주주들에게 주식을 나누어 주어 자본금을 늘리겠다는 의미입니다."
     },
     {
       "corp_name": "유니드글로벌상사",
@@ -190,7 +226,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130000599",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000599",
-      "ai_explanation": "회사가 타인의 채무에 대해 보증을 서기로 결정했다는 의미입니다."
+      "ai_explanation": "회사가 타인의 채무를 대신 갚기로 보증을 섰다는 의미입니다."
     },
     {
       "corp_name": "차이커뮤니케이션",
@@ -199,7 +235,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130000374",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000374",
-      "ai_explanation": "자사주를 취득하기 위해 금융기관과 신탁 계약을 체결한다는 의미입니다."
+      "ai_explanation": "주가 안정 등을 위해 금융기관에 위탁하여 자사 주식을 사겠다는 의미입니다."
     },
     {
       "corp_name": "에이치디하이드로젠",
@@ -208,7 +244,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130000257",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000257",
-      "ai_explanation": "자금 조달을 목적으로 신주를 발행하여 유상 증자한다는 의미입니다."
+      "ai_explanation": "회사가 주식을 새로 발행하여 자금을 조달하겠다는 의미입니다."
     },
     {
       "corp_name": "디케이앤디",
@@ -217,7 +253,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261130000162",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000162",
-      "ai_explanation": "자사주를 취득하기 위해 금융기관과 신탁 계약을 체결한다는 의미입니다."
+      "ai_explanation": "주가 안정 등을 위해 금융기관에 위탁하여 자사 주식을 사겠다는 의미입니다."
     },
     {
       "corp_name": "썬테크",
@@ -226,7 +262,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261127002038",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002038",
-      "ai_explanation": "기존에 공시한 유상증자 결정의 첨부 서류를 수정했다는 의미입니다."
+      "ai_explanation": "앞서 공시한 유상증자 관련 첨부 서류를 정정했다는 의미입니다."
     },
     {
       "corp_name": "피노",
@@ -235,7 +271,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261127002040",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002040",
-      "ai_explanation": "자금 조달을 목적으로 신주를 발행하여 유상 증자한다는 의미입니다."
+      "ai_explanation": "회사가 주식을 새로 발행하여 자금을 조달하겠다는 의미입니다."
     },
     {
       "corp_name": "대구백화점",
@@ -244,7 +280,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261127002039",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002039",
-      "ai_explanation": "기존에 공시한 건물이나 토지 등 유형자산 매각 내용을 정정하는 공시입니다."
+      "ai_explanation": "앞서 공시한 건물이나 토지 등 자산 매각 내용 중 일부를 수정했다는 의미입니다."
     },
     {
       "corp_name": "썬테크",
@@ -253,7 +289,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261127002037",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002037",
-      "ai_explanation": "기존에 공시한 유상증자 결정의 첨부 서류를 다시 수정했다는 의미입니다."
+      "ai_explanation": "앞서 공시한 유상증자 관련 첨부 서류를 정정했다는 의미입니다."
     },
     {
       "corp_name": "세븐브로이맥주",
@@ -262,7 +298,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261127002034",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002034",
-      "ai_explanation": "자본금을 줄이기 위해 주식 수를 줄이거나 액면가를 낮추는 결정입니다."
+      "ai_explanation": "누적 적자 보전 등을 위해 자본금을 줄이겠다는 의미입니다."
     },
     {
       "corp_name": "드림인사이트",
@@ -271,7 +307,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261127002030",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002030",
-      "ai_explanation": "기존에 공시한 유상증자 결정 내용을 정정하는 공시입니다."
+      "ai_explanation": "앞서 공시한 유상증자 내용 중 일부를 수정했다는 의미입니다."
     },
     {
       "corp_name": "썬테크",
@@ -280,7 +316,7 @@
       "rcept_dt": "20261130",
       "rcept_no": "20261127002032",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002032",
-      "ai_explanation": "기존에 공시한 유상증자 결정 내용을 정정하는 공시입니다."
+      "ai_explanation": "앞서 공시한 유상증자 내용 중 일부를 수정했다는 의미입니다."
     }
   ],
   "macro_indicators": [
@@ -3185,19 +3221,13 @@
       "pct": 29.86
     },
     {
-      "name": "미래산업",
-      "price": "5,970",
-      "change_percent": "+21.22%",
-      "pct": 21.22
+      "name": "미래에셋 레버리지 SK하이닉스 단일종목ETN",
+      "price": "4,600",
+      "change_percent": "+23.16%",
+      "pct": 23.16
     }
   ],
   "top_losers": [
-    {
-      "name": "키움 인버스 2X 전력 TOP5 ETN",
-      "price": "7,980",
-      "change_percent": "-16.44%",
-      "pct": 16.44
-    },
     {
       "name": "SOL SK하이닉스선물단일종목인버스2X",
       "price": "8,200",
@@ -3206,117 +3236,123 @@
     },
     {
       "name": "키움 인버스 2X 반도체TOP10 ETN",
-      "price": "3,885",
-      "change_percent": "-14.99%",
-      "pct": 14.99
+      "price": "3,770",
+      "change_percent": "-17.51%",
+      "pct": 17.51
+    },
+    {
+      "name": "키움 인버스 2X 전력 TOP5 ETN",
+      "price": "7,905",
+      "change_percent": "-17.23%",
+      "pct": 17.23
+    },
+    {
+      "name": "하나 인버스 2X 반도체 ETN",
+      "price": "2,860",
+      "change_percent": "-13.98%",
+      "pct": 13.98
     },
     {
       "name": "한투 인버스2X은선물 ETN",
       "price": "76,985",
       "change_percent": "-13.64%",
       "pct": 13.64
-    },
-    {
-      "name": "대동",
-      "price": "5,060",
-      "change_percent": "-12.91%",
-      "pct": 12.91
     }
   ],
   "sector_performance": [
     {
       "name": "전자장비와기기",
-      "change_value": "+9.97%",
-      "pct": 9.97
+      "change_value": "+10.25%",
+      "pct": 10.25
     },
     {
       "name": "생명보험",
-      "change_value": "+9.58%",
-      "pct": 9.58
+      "change_value": "+10.17%",
+      "pct": 10.17
     },
     {
       "name": "전기장비",
-      "change_value": "+8.80%",
-      "pct": 8.8
+      "change_value": "+9.08%",
+      "pct": 9.08
+    },
+    {
+      "name": "반도체와반도체장비",
+      "change_value": "+7.61%",
+      "pct": 7.61
     },
     {
       "name": "항공사",
-      "change_value": "+6.73%",
-      "pct": 6.73
-    },
-    {
-      "name": "소프트웨어",
-      "change_value": "+6.68%",
-      "pct": 6.68
+      "change_value": "+6.82%",
+      "pct": 6.82
     }
   ],
   "sector_heatmap": [
     {
       "name": "전자장비와기기",
-      "change_value": "+9.97%",
-      "pct": 9.97
+      "change_value": "+10.25%",
+      "pct": 10.25
     },
     {
       "name": "생명보험",
-      "change_value": "+9.58%",
-      "pct": 9.58
+      "change_value": "+10.17%",
+      "pct": 10.17
     },
     {
       "name": "전기장비",
-      "change_value": "+8.80%",
-      "pct": 8.8
-    },
-    {
-      "name": "항공사",
-      "change_value": "+6.73%",
-      "pct": 6.73
-    },
-    {
-      "name": "소프트웨어",
-      "change_value": "+6.68%",
-      "pct": 6.68
+      "change_value": "+9.08%",
+      "pct": 9.08
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "+6.54%",
-      "pct": 6.54
+      "change_value": "+7.61%",
+      "pct": 7.61
+    },
+    {
+      "name": "항공사",
+      "change_value": "+6.82%",
+      "pct": 6.82
+    },
+    {
+      "name": "소프트웨어",
+      "change_value": "+6.78%",
+      "pct": 6.78
     },
     {
       "name": "레저용장비와제품",
-      "change_value": "-0.40%",
-      "pct": -0.4
+      "change_value": "-0.47%",
+      "pct": -0.47
     },
     {
       "name": "호텔,레스토랑,레저",
-      "change_value": "-0.80%",
-      "pct": -0.8
+      "change_value": "-0.66%",
+      "pct": -0.66
     },
     {
       "name": "판매업체",
-      "change_value": "-0.88%",
-      "pct": -0.88
-    },
-    {
-      "name": "다각화된통신서비스",
-      "change_value": "-1.01%",
-      "pct": -1.01
+      "change_value": "-1.26%",
+      "pct": -1.26
     },
     {
       "name": "부동산",
-      "change_value": "-1.16%",
-      "pct": -1.16
+      "change_value": "-1.27%",
+      "pct": -1.27
     },
     {
       "name": "담배",
-      "change_value": "-1.19%",
-      "pct": -1.19
+      "change_value": "-1.31%",
+      "pct": -1.31
+    },
+    {
+      "name": "다각화된통신서비스",
+      "change_value": "-1.46%",
+      "pct": -1.46
     }
   ],
   "article_counts": {
     "종합": 400,
     "경제": 30,
     "부동산": 30,
-    "증권": 73
+    "증권": 76
   },
   "article_count_trend": {
     "종합": {
@@ -3338,9 +3374,9 @@
       "surge": false
     },
     "증권": {
-      "today": 73,
+      "today": 76,
       "yesterday": 69,
-      "change_pct": 5.8,
+      "change_pct": 10.1,
       "surge": false
     }
   }
