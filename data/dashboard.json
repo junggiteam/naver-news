@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 08:31:06",
+  "updated_at": "2026-12-01 09:01:12",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
@@ -123,7 +123,7 @@
       "rcept_dt": "20261201",
       "rcept_no": "20261201000002",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000002",
-      "ai_explanation": "회사가 보유한 주식 관련 사채를 제3자에게 양도하기로 결정함."
+      "ai_explanation": "회사가 보유한 주식 관련 사채를 제3자에게 넘기기로 결정함."
     },
     {
       "corp_name": "광진실업",
@@ -132,7 +132,7 @@
       "rcept_dt": "20261201",
       "rcept_no": "20261130001794",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001794",
-      "ai_explanation": "유상증자 결정 공시 내용 중 첨부 서류를 수정하여 다시 공시함."
+      "ai_explanation": "유상증자 결정과 관련하여 누락된 첨부 서류를 보완하여 공시함."
     },
     {
       "corp_name": "에이전트AI",
@@ -195,7 +195,7 @@
       "rcept_dt": "20261201",
       "rcept_no": "20261130001795",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001795",
-      "ai_explanation": "자본금 규모를 줄이기 위해 기존 주식의 수를 줄이는 결정을 수정함."
+      "ai_explanation": "회사가 자본금 규모를 줄이기 위해 주식 수를 감소하기로 결정함."
     },
     {
       "corp_name": "썬테크",
@@ -3093,102 +3093,158 @@
     "holiday": "한국천문연구원 특일정보 API 실시간 연동",
     "labor": "일반 규정 기준 안내 (공식 오픈 API 없음)"
   },
-  "top_gainers": [],
-  "top_losers": [],
+  "top_gainers": [
+    {
+      "name": "차AI헬스케어",
+      "price": "5,740",
+      "change_percent": "+2.87%",
+      "pct": 2.87
+    },
+    {
+      "name": "동일산업",
+      "price": "34,600",
+      "change_percent": "+2.67%",
+      "pct": 2.67
+    },
+    {
+      "name": "한일홀딩스",
+      "price": "16,570",
+      "change_percent": "+1.84%",
+      "pct": 1.84
+    },
+    {
+      "name": "FOCUS 금융반도체지주채권혼합50액티브",
+      "price": "8,805",
+      "change_percent": "+0.86%",
+      "pct": 0.86
+    },
+    {
+      "name": "RISE AI플랫폼",
+      "price": "4,870",
+      "change_percent": "+0.72%",
+      "pct": 0.72
+    }
+  ],
+  "top_losers": [
+    {
+      "name": "국도화학",
+      "price": "28,850",
+      "change_percent": "-1.70%",
+      "pct": 1.7
+    },
+    {
+      "name": "KPX케미칼",
+      "price": "53,400",
+      "change_percent": "+1.14%",
+      "pct": 1.14
+    },
+    {
+      "name": "삼양홀딩스",
+      "price": "53,100",
+      "change_percent": "+0.76%",
+      "pct": 0.76
+    },
+    {
+      "name": "한양증권",
+      "price": "18,890",
+      "change_percent": "+0.91%",
+      "pct": 0.91
+    }
+  ],
   "sector_performance": [
     {
-      "name": "음료",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "건축자재",
+      "change_value": "+0.10%",
+      "pct": 0.1
     },
     {
-      "name": "종이와목재",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "레저용장비와제품",
+      "change_value": "+0.02%",
+      "pct": 0.02
     },
     {
-      "name": "호텔,레스토랑,레저",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "화장품",
+      "change_value": "+0.01%",
+      "pct": 0.01
     },
     {
-      "name": "건강관리업체및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "철강",
+      "change_value": "+0.01%",
+      "pct": 0.01
     },
     {
-      "name": "손해보험",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "통신장비",
+      "change_value": "+0.01%",
+      "pct": 0.01
     }
   ],
   "sector_heatmap": [
     {
-      "name": "음료",
+      "name": "건축자재",
+      "change_value": "+0.10%",
+      "pct": 0.1
+    },
+    {
+      "name": "레저용장비와제품",
+      "change_value": "+0.02%",
+      "pct": 0.02
+    },
+    {
+      "name": "화장품",
+      "change_value": "+0.01%",
+      "pct": 0.01
+    },
+    {
+      "name": "철강",
+      "change_value": "+0.01%",
+      "pct": 0.01
+    },
+    {
+      "name": "통신장비",
+      "change_value": "+0.01%",
+      "pct": 0.01
+    },
+    {
+      "name": "기타",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "종이와목재",
+      "name": "복합유틸리티",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "호텔,레스토랑,레저",
+      "name": "담배",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "건강관리업체및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "화학",
+      "change_value": "-0.01%",
+      "pct": -0.01
     },
     {
-      "name": "손해보험",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "출판",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "생물공학",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "방송과엔터테인먼트",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "우주항공과국방",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "건설",
+      "change_value": "-0.01%",
+      "pct": -0.01
     },
     {
       "name": "전기제품",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "change_value": "-0.01%",
+      "pct": -0.01
     },
     {
-      "name": "전자장비와기기",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "건강관리장비와용품",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "건강관리업체및서비스",
+      "change_value": "-0.01%",
+      "pct": -0.01
     }
   ],
   "article_counts": {
     "종합": 401,
     "경제": 30,
     "부동산": 30,
-    "증권": 73
+    "증권": 74
   },
   "article_count_trend": {
     "종합": {
@@ -3210,9 +3266,9 @@
       "surge": false
     },
     "증권": {
-      "today": 73,
+      "today": 74,
       "yesterday": 81,
-      "change_pct": -9.9,
+      "change_pct": -8.6,
       "surge": false
     }
   }
