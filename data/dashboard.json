@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 08:01:16",
+  "updated_at": "2026-12-03 08:31:11",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
@@ -87,7 +87,7 @@
       "rcept_dt": "20261203",
       "rcept_no": "20261202000450",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000450",
-      "ai_explanation": "회사가 발행한 전환사채의 주요 조건을 정정하여 다시 공시하는 것입니다."
+      "ai_explanation": "회사가 발행한 전환사채의 조건이나 내용을 정정하여 다시 공시함."
     },
     {
       "corp_name": "에스피소프트",
@@ -96,7 +96,7 @@
       "rcept_dt": "20261203",
       "rcept_no": "20261202000448",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000448",
-      "ai_explanation": "회사가 자사 주가를 안정시키거나 주주가치를 높이기 위해 자사주를 사들이기로 한 것입니다."
+      "ai_explanation": "회사가 주가 안정 및 주주 가치 제고를 위해 자사 주식을 직접 매입하기로 결정함."
     }
   ],
   "macro_indicators": [
@@ -2925,130 +2925,78 @@
     "holiday": "한국천문연구원 특일정보 API 실시간 연동",
     "labor": "일반 규정 기준 안내 (공식 오픈 API 없음)"
   },
-  "top_gainers": [
-    {
-      "name": "선도전기",
-      "price": "4,095",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "대원전선우",
-      "price": "9,760",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "대원전선",
-      "price": "10,820",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "고려제강",
-      "price": "16,020",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "계양전기",
-      "price": "3,215",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    }
-  ],
-  "top_losers": [
-    {
-      "name": "동양2우B",
-      "price": "2,300",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "인디에프",
-      "price": "2,860",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "키움 인버스 2X 전력 TOP5 ETN",
-      "price": "6,245",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "엘앤에프",
-      "price": "66,900",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "상상인증권",
-      "price": "3,980",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    }
-  ],
+  "top_gainers": [],
+  "top_losers": [],
   "sector_performance": [
     {
-      "name": "전기장비",
+      "name": "음료",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "인터넷과카탈로그소매",
+      "name": "종이와목재",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "판매업체",
+      "name": "호텔,레스토랑,레저",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "전문소매",
+      "name": "건강관리업체및서비스",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "화장품",
+      "name": "손해보험",
       "change_value": "+0.00%",
       "pct": 0.0
     }
   ],
   "sector_heatmap": [
     {
-      "name": "전기장비",
+      "name": "음료",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "인터넷과카탈로그소매",
+      "name": "종이와목재",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "판매업체",
+      "name": "호텔,레스토랑,레저",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "전문소매",
+      "name": "건강관리업체및서비스",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "화장품",
+      "name": "손해보험",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "문구류",
+      "name": "출판",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "전자제품",
+      "name": "생물공학",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "방송과엔터테인먼트",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "우주항공과국방",
       "change_value": "+0.00%",
       "pct": 0.0
     },
@@ -3058,22 +3006,12 @@
       "pct": 0.0
     },
     {
-      "name": "가스유틸리티",
+      "name": "전자장비와기기",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "자동차",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "통신장비",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "소프트웨어",
+      "name": "건강관리장비와용품",
       "change_value": "+0.00%",
       "pct": 0.0
     }
