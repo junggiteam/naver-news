@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-02 10:31:11",
+  "updated_at": "2026-12-02 11:01:40",
   "market_mood": {
     "label": "상승",
     "emoji": "🔵",
-    "kospi_change": 2.39,
-    "kosdaq_change": 1.25,
-    "kospi_value": 5410.79,
-    "kosdaq_value": 740.9
+    "kospi_change": 2.51,
+    "kosdaq_change": 1.38,
+    "kospi_value": 5416.96,
+    "kosdaq_value": 741.81
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "미국 증시가 상승 마감하며 투자 심리가 개선된 영향으로 코스피와 코스닥 지수가 동반 상승했다. 시장 전반에 긍정적인 분위기가 형성되면서 국내 증시는 반도체 등 주요 업종을 중심으로 오름세를 보였다."
+      "text": "미국 증시의 상승세와 맞물려 AI 산업에 대한 투자 심리가 개선되면서 코스피와 코스닥 지수가 동반 상승했다. 특히 삼성전자와 SK하이닉스 등 반도체 대형주가 강세를 보이며 지수 상승을 견인했다."
     }
   ],
   "daily_term": {
@@ -85,13 +85,22 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "아이앤비코퍼레이션",
+      "corp_code": "01584794",
+      "report_nm": "감자결정",
+      "rcept_dt": "20261202",
+      "rcept_no": "20261202000051",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000051",
+      "ai_explanation": "회사가 자본금을 줄이기 위해 발행 주식 수를 감소시키는 결정입니다."
+    },
+    {
       "corp_name": "포인트모바일",
       "corp_code": "00962393",
       "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
       "rcept_dt": "20261202",
       "rcept_no": "20261202000031",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000031",
-      "ai_explanation": "회사가 신탁 계약을 통해 자사의 주식을 매입하여 주가 안정과 주주 가치를 제고하겠다는 결정입니다."
+      "ai_explanation": "회사가 자사주를 매입하기 위해 신탁 기관과 계약을 체결하는 것입니다."
     },
     {
       "corp_name": "전남2해상풍력",
@@ -100,7 +109,7 @@
       "rcept_dt": "20261202",
       "rcept_no": "20261202000032",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000032",
-      "ai_explanation": "회사가 운영 자금이나 시설 투자 등을 위해 신주를 발행하여 자본금을 늘리겠다는 결정입니다."
+      "ai_explanation": "회사가 자금을 조달하기 위해 신주를 발행하여 주주에게 배정하는 결정입니다."
     },
     {
       "corp_name": "엘앤에프",
@@ -109,7 +118,7 @@
       "rcept_dt": "20261202",
       "rcept_no": "20261201000440",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440",
-      "ai_explanation": "투자자에게 돈을 빌리는 대신 추후 주식으로 바꿀 수 있는 권리가 부여된 채권을 발행하는 결정입니다."
+      "ai_explanation": "회사가 추후 주식으로 전환할 수 있는 권리가 부여된 채권을 발행하는 결정입니다."
     }
   ],
   "macro_indicators": [
@@ -2973,149 +2982,149 @@
     },
     {
       "name": "대원전선",
-      "price": "10,800",
-      "change_percent": "+27.36%",
-      "pct": 27.36
+      "price": "11,020",
+      "change_percent": "+29.95%",
+      "pct": 29.95
+    },
+    {
+      "name": "계양전기",
+      "price": "3,610",
+      "change_percent": "+27.56%",
+      "pct": 27.56
     },
     {
       "name": "계양전기우",
-      "price": "5,830",
-      "change_percent": "+20.95%",
-      "pct": 20.95
-    },
-    {
-      "name": "키움 레버리지 전력 TOP5 ETN",
-      "price": "7,795",
-      "change_percent": "+16.00%",
-      "pct": 16.0
+      "price": "6,260",
+      "change_percent": "+29.88%",
+      "pct": 29.88
     }
   ],
   "top_losers": [
     {
-      "name": "동양2우B",
-      "price": "2,850",
-      "change_percent": "-22.97%",
-      "pct": 22.97
-    },
-    {
       "name": "키움 인버스 2X 전력 TOP5 ETN",
-      "price": "6,000",
-      "change_percent": "-15.85%",
-      "pct": 15.85
+      "price": "5,875",
+      "change_percent": "-17.60%",
+      "pct": 17.6
     },
     {
-      "name": "대림통상",
-      "price": "1,825",
-      "change_percent": "-10.10%",
-      "pct": 10.1
+      "name": "동양2우B",
+      "price": "3,100",
+      "change_percent": "-16.22%",
+      "pct": 16.22
     },
     {
       "name": "인디에프",
-      "price": "3,010",
-      "change_percent": "-8.79%",
-      "pct": 8.79
+      "price": "2,975",
+      "change_percent": "-9.85%",
+      "pct": 9.85
     },
     {
-      "name": "미래에셋 1.5X S&P500 VIX S/T선물 ETN",
-      "price": "9,365",
-      "change_percent": "-8.68%",
-      "pct": 8.68
+      "name": "대림통상",
+      "price": "1,836",
+      "change_percent": "-9.56%",
+      "pct": 9.56
+    },
+    {
+      "name": "키움 인버스 2X 반도체TOP10 ETN",
+      "price": "3,305",
+      "change_percent": "-9.08%",
+      "pct": 9.08
     }
   ],
   "sector_performance": [
     {
       "name": "전기장비",
-      "change_value": "+8.42%",
-      "pct": 8.42
+      "change_value": "+9.23%",
+      "pct": 9.23
     },
     {
       "name": "전자장비와기기",
-      "change_value": "+5.68%",
-      "pct": 5.68
+      "change_value": "+5.97%",
+      "pct": 5.97
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "+3.64%",
-      "pct": 3.64
+      "change_value": "+3.91%",
+      "pct": 3.91
     },
     {
       "name": "복합기업",
-      "change_value": "+3.44%",
-      "pct": 3.44
+      "change_value": "+3.90%",
+      "pct": 3.9
     },
     {
-      "name": "창업투자",
-      "change_value": "+3.41%",
-      "pct": 3.41
+      "name": "생명보험",
+      "change_value": "+3.07%",
+      "pct": 3.07
     }
   ],
   "sector_heatmap": [
     {
       "name": "전기장비",
-      "change_value": "+8.42%",
-      "pct": 8.42
+      "change_value": "+9.23%",
+      "pct": 9.23
     },
     {
       "name": "전자장비와기기",
-      "change_value": "+5.68%",
-      "pct": 5.68
+      "change_value": "+5.97%",
+      "pct": 5.97
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "+3.64%",
-      "pct": 3.64
+      "change_value": "+3.91%",
+      "pct": 3.91
     },
     {
       "name": "복합기업",
-      "change_value": "+3.44%",
-      "pct": 3.44
-    },
-    {
-      "name": "창업투자",
-      "change_value": "+3.41%",
-      "pct": 3.41
+      "change_value": "+3.90%",
+      "pct": 3.9
     },
     {
       "name": "생명보험",
-      "change_value": "+2.99%",
-      "pct": 2.99
+      "change_value": "+3.07%",
+      "pct": 3.07
     },
     {
-      "name": "부동산",
-      "change_value": "-1.27%",
-      "pct": -1.27
-    },
-    {
-      "name": "섬유,의류,신발,호화품",
-      "change_value": "-1.28%",
-      "pct": -1.28
-    },
-    {
-      "name": "가스유틸리티",
-      "change_value": "-1.37%",
-      "pct": -1.37
-    },
-    {
-      "name": "게임엔터테인먼트",
-      "change_value": "-1.81%",
-      "pct": -1.81
+      "name": "에너지장비및서비스",
+      "change_value": "+3.03%",
+      "pct": 3.03
     },
     {
       "name": "가정용기기와용품",
-      "change_value": "-1.98%",
-      "pct": -1.98
+      "change_value": "-1.22%",
+      "pct": -1.22
+    },
+    {
+      "name": "부동산",
+      "change_value": "-1.25%",
+      "pct": -1.25
+    },
+    {
+      "name": "자동차",
+      "change_value": "-1.26%",
+      "pct": -1.26
+    },
+    {
+      "name": "카드",
+      "change_value": "-1.38%",
+      "pct": -1.38
+    },
+    {
+      "name": "가스유틸리티",
+      "change_value": "-1.61%",
+      "pct": -1.61
     },
     {
       "name": "담배",
-      "change_value": "-2.62%",
-      "pct": -2.62
+      "change_value": "-2.80%",
+      "pct": -2.8
     }
   ],
   "article_counts": {
     "종합": 407,
     "경제": 30,
     "부동산": 30,
-    "증권": 84
+    "증권": 86
   },
   "article_count_trend": {
     "종합": {
@@ -3137,9 +3146,9 @@
       "surge": false
     },
     "증권": {
-      "today": 84,
+      "today": 86,
       "yesterday": 89,
-      "change_pct": -5.6,
+      "change_pct": -3.4,
       "surge": false
     }
   }
