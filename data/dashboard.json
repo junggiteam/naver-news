@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 08:31:11",
+  "updated_at": "2026-12-03 09:01:32",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
@@ -87,7 +87,7 @@
       "rcept_dt": "20261203",
       "rcept_no": "20261202000450",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000450",
-      "ai_explanation": "회사가 발행한 전환사채의 조건이나 내용을 정정하여 다시 공시함."
+      "ai_explanation": "회사가 발행한 전환사채의 조건이나 내용을 수정하여 다시 공시함."
     },
     {
       "corp_name": "에스피소프트",
@@ -2925,102 +2925,164 @@
     "holiday": "한국천문연구원 특일정보 API 실시간 연동",
     "labor": "일반 규정 기준 안내 (공식 오픈 API 없음)"
   },
-  "top_gainers": [],
-  "top_losers": [],
+  "top_gainers": [
+    {
+      "name": "동양2우B",
+      "price": "2,600",
+      "change_percent": "+13.04%",
+      "pct": 13.04
+    },
+    {
+      "name": "SK증권우",
+      "price": "3,830",
+      "change_percent": "+6.24%",
+      "pct": 6.24
+    },
+    {
+      "name": "두산2우B",
+      "price": "208,500",
+      "change_percent": "+5.09%",
+      "pct": 5.09
+    },
+    {
+      "name": "SOL 미국양자컴퓨팅TOP10",
+      "price": "17,085",
+      "change_percent": "+3.92%",
+      "pct": 3.92
+    },
+    {
+      "name": "PLUS 미국양자컴퓨팅TOP10",
+      "price": "11,470",
+      "change_percent": "+3.66%",
+      "pct": 3.66
+    }
+  ],
+  "top_losers": [
+    {
+      "name": "SG글로벌",
+      "price": "812",
+      "change_percent": "-3.45%",
+      "pct": 3.45
+    },
+    {
+      "name": "한일철강",
+      "price": "2,260",
+      "change_percent": "-2.38%",
+      "pct": 2.38
+    },
+    {
+      "name": "세아홀딩스",
+      "price": "125,500",
+      "change_percent": "-2.18%",
+      "pct": 2.18
+    },
+    {
+      "name": "기아",
+      "price": "96,300",
+      "change_percent": "-1.93%",
+      "pct": 1.93
+    },
+    {
+      "name": "금호전기",
+      "price": "7,100",
+      "change_percent": "-1.93%",
+      "pct": 1.93
+    }
+  ],
   "sector_performance": [
     {
-      "name": "음료",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "레저용장비와제품",
+      "change_value": "+0.31%",
+      "pct": 0.31
     },
     {
-      "name": "종이와목재",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "디스플레이장비및부품",
+      "change_value": "+0.01%",
+      "pct": 0.01
     },
     {
-      "name": "호텔,레스토랑,레저",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "통신장비",
+      "change_value": "+0.01%",
+      "pct": 0.01
     },
     {
-      "name": "건강관리업체및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "에너지장비및서비스",
+      "change_value": "+0.01%",
+      "pct": 0.01
     },
     {
-      "name": "손해보험",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "가스유틸리티",
+      "change_value": "+0.01%",
+      "pct": 0.01
     }
   ],
   "sector_heatmap": [
     {
-      "name": "음료",
+      "name": "레저용장비와제품",
+      "change_value": "+0.31%",
+      "pct": 0.31
+    },
+    {
+      "name": "디스플레이장비및부품",
+      "change_value": "+0.01%",
+      "pct": 0.01
+    },
+    {
+      "name": "통신장비",
+      "change_value": "+0.01%",
+      "pct": 0.01
+    },
+    {
+      "name": "에너지장비및서비스",
+      "change_value": "+0.01%",
+      "pct": 0.01
+    },
+    {
+      "name": "가스유틸리티",
+      "change_value": "+0.01%",
+      "pct": 0.01
+    },
+    {
+      "name": "기타",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "종이와목재",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "자동차부품",
+      "change_value": "-0.01%",
+      "pct": -0.01
     },
     {
-      "name": "호텔,레스토랑,레저",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "섬유,의류,신발,호화품",
+      "change_value": "-0.01%",
+      "pct": -0.01
     },
     {
-      "name": "건강관리업체및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "건설",
+      "change_value": "-0.01%",
+      "pct": -0.01
     },
     {
-      "name": "손해보험",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "디스플레이패널",
+      "change_value": "-0.02%",
+      "pct": -0.02
     },
     {
-      "name": "출판",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "상업서비스와공급품",
+      "change_value": "-0.03%",
+      "pct": -0.03
     },
     {
-      "name": "생물공학",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "방송과엔터테인먼트",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "우주항공과국방",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "전기제품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "전자장비와기기",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "건강관리장비와용품",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "철강",
+      "change_value": "-0.04%",
+      "pct": -0.04
     }
   ],
   "article_counts": {
     "종합": 410,
     "경제": 30,
     "부동산": 30,
-    "증권": 85
+    "증권": 86
   },
   "article_count_trend": {
     "종합": {
@@ -3042,9 +3104,9 @@
       "surge": false
     },
     "증권": {
-      "today": 85,
+      "today": 86,
       "yesterday": 90,
-      "change_pct": -5.6,
+      "change_pct": -4.4,
       "surge": false
     }
   }
