@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 08:01:17",
+  "updated_at": "2026-12-04 08:31:04",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
@@ -87,7 +87,7 @@
       "rcept_dt": "20261204",
       "rcept_no": "20261203000500",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000500",
-      "ai_explanation": "회사가 위기 상황 시 주식으로 전환되거나 상각될 수 있는 채권 형태의 자본을 조달하기로 결정함."
+      "ai_explanation": "자본 확충을 위해 특정 조건에서 주식으로 전환되거나 상각될 수 있는 채권을 발행한다는 의미입니다."
     }
   ],
   "macro_indicators": [
@@ -2916,145 +2916,68 @@
     "holiday": "한국천문연구원 특일정보 API 실시간 연동",
     "labor": "일반 규정 기준 안내 (공식 오픈 API 없음)"
   },
-  "top_gainers": [
-    {
-      "name": "키움 레버리지 전력 TOP5 ETN",
-      "price": "9,915",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "서원",
-      "price": "958",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "대창",
-      "price": "938",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "LG씨엔에스",
-      "price": "93,000",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "대원전선우",
-      "price": "11,950",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    }
-  ],
-  "top_losers": [
-    {
-      "name": "키움 인버스 2X 전력 TOP5 ETN",
-      "price": "4,320",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "하나 인버스 2X K방산TOP10 ETN",
-      "price": "11,135",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "키움 인버스 2X K방산 TOP5 ETN",
-      "price": "12,790",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "삼성 인버스 2X 은 선물 ETN(H)",
-      "price": "72",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "KB 인버스 2X 은 선물 ETN",
-      "price": "71,890",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    }
-  ],
+  "top_gainers": [],
+  "top_losers": [],
   "sector_performance": [
     {
-      "name": "전기장비",
+      "name": "음료",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "IT서비스",
+      "name": "종이와목재",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "통신장비",
+      "name": "호텔,레스토랑,레저",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "에너지장비및서비스",
+      "name": "건강관리업체및서비스",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "소프트웨어",
+      "name": "손해보험",
       "change_value": "+0.00%",
       "pct": 0.0
     }
   ],
   "sector_heatmap": [
     {
-      "name": "전기장비",
+      "name": "음료",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "IT서비스",
+      "name": "종이와목재",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "통신장비",
+      "name": "호텔,레스토랑,레저",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "에너지장비및서비스",
+      "name": "건강관리업체및서비스",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "소프트웨어",
+      "name": "손해보험",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "기계",
+      "name": "출판",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "해운사",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "담배",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "화장품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "문구류",
+      "name": "생물공학",
       "change_value": "+0.00%",
       "pct": 0.0
     },
@@ -3064,7 +2987,22 @@
       "pct": 0.0
     },
     {
-      "name": "항공사",
+      "name": "우주항공과국방",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "전기제품",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "전자장비와기기",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "건강관리장비와용품",
       "change_value": "+0.00%",
       "pct": 0.0
     }
