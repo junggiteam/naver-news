@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 06:01:08",
+  "updated_at": "2026-12-04 06:16:14",
   "indices": [
     {
       "name": "코스피",
@@ -24,31 +24,31 @@
     },
     {
       "name": "다우존스",
-      "value": "51,156.46",
+      "value": "51,156.87",
       "change_percent": "▼0.20%",
       "direction": "down",
-      "as_of": "2026-12-03 16:00:57"
+      "as_of": "2026-12-03 16:16:01"
     },
     {
       "name": "나스닥",
       "value": "24,773.02",
       "change_percent": "▲0.34%",
       "direction": "up",
-      "as_of": "2026-12-03 16:00:57"
+      "as_of": "2026-12-03 16:16:03"
     },
     {
       "name": "나스닥100",
       "value": "27,610.99",
       "change_percent": "▲0.89%",
       "direction": "up",
-      "as_of": "2026-12-03 16:00:57"
+      "as_of": "2026-12-03 16:16:05"
     },
     {
       "name": "S&P500",
-      "value": "7,405.86",
+      "value": "7,405.98",
       "change_percent": "▲0.06%",
       "direction": "up",
-      "as_of": "2026-12-03 16:01:00"
+      "as_of": "2026-12-03 16:16:06"
     },
     {
       "name": "국내금(원/돈)",
@@ -101,10 +101,10 @@
     },
     {
       "name": "WTI(국제유가)",
-      "value": "84.21",
-      "change_percent": "▼3.20%",
+      "value": "84.25",
+      "change_percent": "▼3.15%",
       "direction": "down",
-      "as_of": "2026-12-03 14:50:56"
+      "as_of": "2026-12-03 15:05:20"
     },
     {
       "name": "국고채(3년)",
@@ -122,17 +122,17 @@
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "71,826,000",
-      "change_percent": "▼9.73%",
+      "value": "71,273,000",
+      "change_percent": "▼10.42%",
       "direction": "down",
-      "as_of": "2026-12-04 06:01:06"
+      "as_of": "2026-12-04 06:16:13"
     },
     {
       "name": "이더리움(원/코인)",
-      "value": "2,210,000",
-      "change_percent": "▼0.63%",
+      "value": "2,193,000",
+      "change_percent": "▼1.39%",
       "direction": "down",
-      "as_of": "2026-12-04 06:01:07"
+      "as_of": "2026-12-04 06:16:13"
     }
   ],
   "news_categories": [
@@ -140,8 +140,24 @@
       "category": "시황·전망",
       "items": [
         {
-          "press_name": "매일경제",
+          "press_name": "연합뉴스",
           "rank": 1,
+          "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
+          "link": "https://n.news.naver.com/mnews/article/001/0016480023?sid=101258401",
+          "upload_time": "20261204060002",
+          "published_at": "2026-12-04T06:00:02+09:00"
+        },
+        {
+          "press_name": "뉴스1",
+          "rank": 2,
+          "title": "\"코스피 오를 만큼 올랐다?\"…인버스 1000억 사들인 '개미의 좌절'",
+          "link": "https://n.news.naver.com/mnews/article/421/0009326334?sid=101258401",
+          "upload_time": "20261204060000",
+          "published_at": "2026-12-04T06:00:00+09:00"
+        },
+        {
+          "press_name": "매일경제",
+          "rank": 3,
           "title": "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래",
           "link": "https://n.news.naver.com/mnews/article/009/0005773185?sid=101258401",
           "upload_time": "20261204055709",
@@ -149,7 +165,7 @@
         },
         {
           "press_name": "중앙일보",
-          "rank": 2,
+          "rank": 4,
           "title": "[사진] 코스피는 반등하는데…비트코인 가격 계속 하락",
           "link": "https://n.news.naver.com/mnews/article/025/0003570027?sid=101258401",
           "upload_time": "20261204000100",
@@ -157,7 +173,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 3,
+          "rank": 5,
           "title": "\"수익 나면 '이것'부터 뺀다\"…올해만 63억 번 베테랑의 생존법",
           "link": "https://n.news.naver.com/mnews/article/018/0006419973?sid=101258401",
           "upload_time": "20261203234013",
@@ -165,7 +181,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 4,
+          "rank": 6,
           "title": "통합 대한항공 사장에 송보영 내정",
           "link": "https://n.news.naver.com/mnews/article/011/0004689246?sid=101258401",
           "upload_time": "20261203233812",
@@ -173,7 +189,7 @@
         },
         {
           "press_name": "연합뉴스TV",
-          "rank": 5,
+          "rank": 7,
           "title": "코스피, 6거래일 연속 올라 5,500선 탈환",
           "link": "https://n.news.naver.com/mnews/article/422/0000932767?sid=101258401",
           "upload_time": "20261203230711",
@@ -181,7 +197,7 @@
         },
         {
           "press_name": "매일경제",
-          "rank": 6,
+          "rank": 8,
           "title": "투자의 전설 역사 속으로…버핏이 남긴 5가지 투자철학 [이슈 플러스]",
           "link": "https://n.news.naver.com/mnews/article/009/0005773175?sid=101258401",
           "upload_time": "20261203224107",
@@ -189,7 +205,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 7,
+          "rank": 9,
           "title": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법",
           "link": "https://n.news.naver.com/mnews/article/015/0005361775?sid=101258401",
           "upload_time": "20261203211510",
@@ -197,7 +213,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 8,
+          "rank": 10,
           "title": "추락하던 코스피의 대반전…증권가가 주목한 '운명의 숫자' [분석+]",
           "link": "https://n.news.naver.com/mnews/article/015/0005361766?sid=101258401",
           "upload_time": "20261203200112",
@@ -205,7 +221,7 @@
         },
         {
           "press_name": "매일경제",
-          "rank": 9,
+          "rank": 11,
           "title": "인도서 돈 빼고...북미엔 1조 뭉칫돈",
           "link": "https://n.news.naver.com/mnews/article/009/0005773153?sid=101258401",
           "upload_time": "20261203194706",
@@ -213,7 +229,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 10,
+          "rank": 12,
           "title": "공장엔 AI 인력, 청년엔 경험...정부, 현장 배치 엔지니어 키운다",
           "link": "https://n.news.naver.com/mnews/article/018/0006419941?sid=101258401",
           "upload_time": "20261203191407",
@@ -221,7 +237,7 @@
         },
         {
           "press_name": "연합뉴스TV",
-          "rank": 11,
+          "rank": 13,
           "title": "코스피 5,518.27 마감…6거래일 연속 상승",
           "link": "https://n.news.naver.com/mnews/article/422/0000932716?sid=101258401",
           "upload_time": "20261203185218",
@@ -229,7 +245,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 12,
+          "rank": 14,
           "title": "내년부터 12~26세 女 HPV 백신 무료 접종…고령층 독감 백신도 강화",
           "link": "https://n.news.naver.com/mnews/article/011/0004689225?sid=101258401",
           "upload_time": "20261203182620",
@@ -237,27 +253,11 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 13,
+          "rank": 15,
           "title": "연기금·외국인 쌍끌이…한달 만에 5500 회복",
           "link": "https://n.news.naver.com/mnews/article/015/0005361725?sid=101258401",
           "upload_time": "20261203180919",
           "published_at": "2026-12-03T18:09:19+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 14,
-          "title": "[마켓인]중앙일보는 5200억에 팔리고…JTBC 인수가는 누가 정하나",
-          "link": "https://n.news.naver.com/mnews/article/018/0006419913?sid=101258401",
-          "upload_time": "20261203180821",
-          "published_at": "2026-12-03T18:08:21+09:00"
-        },
-        {
-          "press_name": "한국경제",
-          "rank": 15,
-          "title": "밸류체인 투자지도 한경 프리미엄9서 한눈에",
-          "link": "https://n.news.naver.com/mnews/article/015/0005361721?sid=101258401",
-          "upload_time": "20261203180423",
-          "published_at": "2026-12-03T18:04:23+09:00"
         }
       ]
     },
@@ -267,6 +267,30 @@
         {
           "press_name": "한국경제",
           "rank": 1,
+          "title": "증권사 3분기 순익 2조…전분기비 60% 급감",
+          "link": "https://n.news.naver.com/mnews/article/015/0005361812?sid=101258402",
+          "upload_time": "20261204060112",
+          "published_at": "2026-12-04T06:01:12+09:00"
+        },
+        {
+          "press_name": "파이낸셜뉴스",
+          "rank": 2,
+          "title": "\"많이 올랐잖아\"...슬그머니 나온 '증안펀드 신중론'",
+          "link": "https://n.news.naver.com/mnews/article/014/0005614196?sid=101258402",
+          "upload_time": "20261204060111",
+          "published_at": "2026-12-04T06:01:11+09:00"
+        },
+        {
+          "press_name": "파이낸셜뉴스",
+          "rank": 3,
+          "title": "증권사 3분기 순익 2조619억원…전년 동기보다 17.3%↓",
+          "link": "https://n.news.naver.com/mnews/article/014/0005614195?sid=101258402",
+          "upload_time": "20261204060109",
+          "published_at": "2026-12-04T06:01:09+09:00"
+        },
+        {
+          "press_name": "한국경제",
+          "rank": 4,
           "title": "\"태원이 형 본전 왔네\" 개미들 들썩…삼전닉스에 또 '희소식' [종목+]",
           "link": "https://n.news.naver.com/mnews/article/015/0005361779?sid=101258402",
           "upload_time": "20261203220110",
@@ -274,7 +298,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 2,
+          "rank": 5,
           "title": "하나증권, 각자대표 체제 전환…정영균·박재현 내정",
           "link": "https://n.news.naver.com/mnews/article/014/0005614135?sid=101258402",
           "upload_time": "20261203182913",
@@ -282,7 +306,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 3,
+          "rank": 6,
           "title": "\"퓨리오사AI 투자 대박\" 아이온, 정책펀드 우수운용사 선정",
           "link": "https://n.news.naver.com/mnews/article/015/0005361739?sid=101258402",
           "upload_time": "20261203182113",
@@ -290,7 +314,7 @@
         },
         {
           "press_name": "머니투데이",
-          "rank": 4,
+          "rank": 7,
           "title": "YG엔터테인먼트, 제28회 한국장애인인권상 수상 영예",
           "link": "https://n.news.naver.com/mnews/article/008/0005450572?sid=101258402",
           "upload_time": "20261203182100",
@@ -298,7 +322,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 5,
+          "rank": 8,
           "title": "\"내년 AI 투자 64% 늘어 1조8천억弗…채권·신디케이트론 발행만 6천억弗\"",
           "link": "https://n.news.naver.com/mnews/article/014/0005614112?sid=101258402",
           "upload_time": "20261203181926",
@@ -306,7 +330,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 6,
+          "rank": 9,
           "title": "\"빅딜 완주 못해\" 두나무 김형년 부회장 사의",
           "link": "https://n.news.naver.com/mnews/article/014/0005614110?sid=101258402",
           "upload_time": "20261203181923",
@@ -314,7 +338,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 7,
+          "rank": 10,
           "title": "\"국장 이렇게 오를줄 몰랐네\"… 하락 베팅 개미들 눈물",
           "link": "https://n.news.naver.com/mnews/article/014/0005614107?sid=101258402",
           "upload_time": "20261203181917",
@@ -322,7 +346,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 8,
+          "rank": 11,
           "title": "\"디지털거래소 지분 20% 제한땐 개인 재산권 침해\"",
           "link": "https://n.news.naver.com/mnews/article/014/0005614105?sid=101258402",
           "upload_time": "20261203181913",
@@ -330,7 +354,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 9,
+          "rank": 12,
           "title": "미래에셋證, 5년연속 퇴직연금 우수 사업자",
           "link": "https://n.news.naver.com/mnews/article/014/0005614100?sid=101258402",
           "upload_time": "20261203181832",
@@ -338,7 +362,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 10,
+          "rank": 13,
           "title": "대신파이낸셜, 충북 괴산 '13년 후원' 결실",
           "link": "https://n.news.naver.com/mnews/article/014/0005614099?sid=101258402",
           "upload_time": "20261203181830",
@@ -346,7 +370,7 @@
         },
         {
           "press_name": "머니투데이",
-          "rank": 11,
+          "rank": 14,
           "title": "큐리언트, 706억 유상증자 성공 이어 150억 추가 조달",
           "link": "https://n.news.naver.com/mnews/article/008/0005450568?sid=101258402",
           "upload_time": "20261203181302",
@@ -354,35 +378,11 @@
         },
         {
           "press_name": "시대신문",
-          "rank": 12,
+          "rank": 15,
           "title": "미국서 최고 평가 청정기, 코웨이 현지 순익 7배",
           "link": "https://n.news.naver.com/mnews/article/417/0001166672?sid=101258402",
           "upload_time": "20261203180557",
           "published_at": "2026-12-03T18:05:57+09:00"
-        },
-        {
-          "press_name": "한국경제",
-          "rank": 13,
-          "title": "하나투어 한달새 13% 쑥…\"한한령 완화로 실적개선\"",
-          "link": "https://n.news.naver.com/mnews/article/015/0005361720?sid=101258402",
-          "upload_time": "20261203180316",
-          "published_at": "2026-12-03T18:03:16+09:00"
-        },
-        {
-          "press_name": "서울경제",
-          "rank": 14,
-          "title": "“연말 산타랠리 기대” vs “아직은 기술적 반등”",
-          "link": "https://n.news.naver.com/mnews/article/011/0004689200?sid=101258402",
-          "upload_time": "20261203180119",
-          "published_at": "2026-12-03T18:01:19+09:00"
-        },
-        {
-          "press_name": "파이낸셜뉴스",
-          "rank": 15,
-          "title": "디지털자산법 공청회, 안도한 금융위 [현장클릭]",
-          "link": "https://n.news.naver.com/mnews/article/014/0005614046?sid=101258402",
-          "upload_time": "20261203173415",
-          "published_at": "2026-12-03T17:34:15+09:00"
         }
       ]
     },
@@ -390,8 +390,32 @@
       "category": "해외증시",
       "items": [
         {
-          "press_name": "아시아경제",
+          "press_name": "연합뉴스",
           "rank": 1,
+          "title": "뉴욕증시, AI발 보안 위협 우려 속 혼조…다우 8거래일만에 하락",
+          "link": "https://n.news.naver.com/mnews/article/001/0016480051?sid=101258403",
+          "upload_time": "20261204061436",
+          "published_at": "2026-12-04T06:14:36+09:00"
+        },
+        {
+          "press_name": "아시아경제",
+          "rank": 2,
+          "title": "[속보]뉴욕증시, 혼조 마감…S&P500·나스닥 ↑",
+          "link": "https://n.news.naver.com/mnews/article/277/0005851821?sid=101258403",
+          "upload_time": "20261204061016",
+          "published_at": "2026-12-04T06:10:16+09:00"
+        },
+        {
+          "press_name": "이데일리",
+          "rank": 3,
+          "title": "[속보]美증시 혼조 마감…AI발 암호 해독 공포에 비트코인 급락",
+          "link": "https://n.news.naver.com/mnews/article/018/0006420014?sid=101258403",
+          "upload_time": "20261204060811",
+          "published_at": "2026-12-04T06:08:11+09:00"
+        },
+        {
+          "press_name": "아시아경제",
+          "rank": 4,
           "title": "美 신규 실업수당 청구 18만1000건…57년 만에 최저",
           "link": "https://n.news.naver.com/mnews/article/277/0005851817?sid=101258403",
           "upload_time": "20261204051748",
@@ -399,7 +423,7 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 2,
+          "rank": 5,
           "title": "美 ISM 서비스업 PMI 55.8… 서비스업 경기 9개월 만에 최고",
           "link": "https://n.news.naver.com/mnews/article/277/0005851816?sid=101258403",
           "upload_time": "20261204044627",
@@ -407,7 +431,7 @@
         },
         {
           "press_name": "한국경제TV",
-          "rank": 3,
+          "rank": 6,
           "title": "젠슨 황 청문회 5대 쟁점…밀반입 인정부터 '복귀 거래' 의혹까지",
           "link": "https://n.news.naver.com/mnews/article/215/0001274958?sid=101258403",
           "upload_time": "20261204041615",
@@ -415,7 +439,7 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 4,
+          "rank": 7,
           "title": "美 여야 젠슨 황에 집중포화…공화당 상무부 '밀수 방조 의혹' 제기",
           "link": "https://n.news.naver.com/mnews/article/277/0005851814?sid=101258403",
           "upload_time": "20261204010743",
@@ -423,7 +447,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 5,
+          "rank": 8,
           "title": "AI發 암호체계 위협에 가상화폐주 급락·사이버 보안주 급등",
           "link": "https://n.news.naver.com/mnews/article/001/0016479987?sid=101258403",
           "upload_time": "20261204004217",
@@ -431,7 +455,7 @@
         },
         {
           "press_name": "조선비즈",
-          "rank": 6,
+          "rank": 9,
           "title": "비트코인 5만달러선 위협에 기술주 약세까지… 美 뉴욕증시, 하락 출발",
           "link": "https://n.news.naver.com/mnews/article/366/0001209310?sid=101258403",
           "upload_time": "20261203235218",
@@ -439,7 +463,7 @@
         },
         {
           "press_name": "매일경제",
-          "rank": 7,
+          "rank": 10,
           "title": "투자의 전설 역사 속으로…버핏이 남긴 5가지 투자철학 [이슈 플러스]",
           "link": "https://n.news.naver.com/mnews/article/009/0005773175?sid=101258403",
           "upload_time": "20261203224107",
@@ -447,7 +471,7 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 8,
+          "rank": 11,
           "title": "[르포]달항아리부터 첫눈까지…제네시스의 럭셔리 전략",
           "link": "https://n.news.naver.com/mnews/article/277/0005851766?sid=101258403",
           "upload_time": "20261203181421",
@@ -455,7 +479,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 9,
+          "rank": 12,
           "title": "아리스타 네트웍스, AIDC 내·외부 연결…매출 58%↑ [글로벌 핫스톡]",
           "link": "https://n.news.naver.com/mnews/article/011/0004689203?sid=101258403",
           "upload_time": "20261203180418",
@@ -463,7 +487,7 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 10,
+          "rank": 13,
           "title": "[크립토 레이더]AI가 가상자산 암호체계 뚫을라…시장 불안 확산",
           "link": "https://n.news.naver.com/mnews/article/277/0005851681?sid=101258403",
           "upload_time": "20261203162130",
@@ -471,7 +495,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 11,
+          "rank": 14,
           "title": "버핏 \"내가 죽으면 주가 오른다\"…별세 다음날 버크셔 주가 보니",
           "link": "https://n.news.naver.com/mnews/article/018/0006419786?sid=101258403",
           "upload_time": "20261203153616",
@@ -479,35 +503,11 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 12,
+          "rank": 15,
           "title": "\"트럼프, 측근들에게 후임 국방장관 추천받아…CIA 국장 등 거론\"",
           "link": "https://n.news.naver.com/mnews/article/277/0005851632?sid=101258403",
           "upload_time": "20261203153013",
           "published_at": "2026-12-03T15:30:13+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 13,
-          "title": "AI 수혜주 부재가 호재로…英지수, 美 수익률 넘어서",
-          "link": "https://n.news.naver.com/mnews/article/018/0006419722?sid=101258403",
-          "upload_time": "20261203143712",
-          "published_at": "2026-12-03T14:37:12+09:00"
-        },
-        {
-          "press_name": "아시아경제",
-          "rank": 14,
-          "title": "\"아내 돈 90%는 무조건 여기에\" 유언…버핏이 콕 찍은 투자처",
-          "link": "https://n.news.naver.com/mnews/article/277/0005851417?sid=101258403",
-          "upload_time": "20261203105707",
-          "published_at": "2026-12-03T10:57:07+09:00"
-        },
-        {
-          "press_name": "아시아경제",
-          "rank": 15,
-          "title": "각자 성과 챙긴 北·中회담…美 \"트럼프, 김정은 만남 절실하지 않아\"(종합)",
-          "link": "https://n.news.naver.com/mnews/article/277/0005851407?sid=101258403",
-          "upload_time": "20261203104703",
-          "published_at": "2026-12-03T10:47:03+09:00"
         }
       ]
     },
@@ -847,7 +847,7 @@
       ]
     }
   ],
-  "ai_commentary": "연기금과 외국인의 동반 매수세가 유입되면서 코스피와 코스닥 지수가 큰 폭으로 상승했습니다. 코스피는 6거래일 연속 오름세를 보이며 5500선을 회복하는 모습을 보였습니다.",
+  "ai_commentary": "최근 6거래일 연속 상승세를 보인 코스피가 외국인과 연기금의 동반 매수세에 힘입어 5,500선을 회복했다. 주식 시장의 낙폭 과대에 따른 반등 심리가 작용하며 코스피와 코스닥 지수가 모두 3%대 상승률을 기록했다.",
   "top_gainers": [
     {
       "name": "키움 레버리지 전력 TOP5 ETN",
