@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-03 13:01:33",
+  "updated_at": "2026-12-03 13:32:13",
   "market_mood": {
     "label": "상승",
     "emoji": "🔵",
-    "kospi_change": 3.06,
-    "kosdaq_change": 2.53,
-    "kospi_value": 5512.7,
-    "kosdaq_value": 750.73
+    "kospi_change": 3.32,
+    "kosdaq_change": 2.67,
+    "kospi_value": 5526.26,
+    "kosdaq_value": 751.72
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "반도체 관련 종목의 상승과 함께 전력 및 에너지, 방산 분야로 매수세가 확산하며 코스피와 코스닥 지수가 동반 상승했다. 기관과 외국인의 매수세가 유입되면서 코스피는 장중 5,500선을 회복했다."
+      "text": "전력 설비와 에너지, 방산 분야의 종목들이 동반 강세를 보이면서 코스피와 코스닥 지수가 상승 마감했다. 주식 시장 내 수급이 분산되면서 그동안 상승 흐름을 이어가던 종목들과 함께 에너지 및 방산 관련주가 지수 상승을 견인했다."
     }
   ],
   "daily_term": {
@@ -85,13 +85,40 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "유비쿼스홀딩스",
+      "corp_code": "00411385",
+      "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+      "rcept_dt": "20261203",
+      "rcept_no": "20261203000115",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000115",
+      "ai_explanation": "회사가 신탁 계약을 통해 자사 주식을 매입하기로 결정했다는 의미입니다."
+    },
+    {
+      "corp_name": "에스케이에코플랜트",
+      "corp_code": "00131799",
+      "report_nm": "[첨부정정]주요사항보고서(주식교환ㆍ이전결정)",
+      "rcept_dt": "20261203",
+      "rcept_no": "20261203000113",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000113",
+      "ai_explanation": "회사 간 주식을 교환하거나 이전하여 지배구조를 개편하기로 했다는 의미입니다."
+    },
+    {
+      "corp_name": "삼표산업",
+      "corp_code": "00999032",
+      "report_nm": "유상증자결정",
+      "rcept_dt": "20261203",
+      "rcept_no": "20261203000111",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000111",
+      "ai_explanation": "회사가 자본금을 확충하기 위해 새로 주식을 발행하여 주주 등에게 자금을 조달한다는 의미입니다."
+    },
+    {
       "corp_name": "HLB이노베이션",
       "corp_code": "00155586",
       "report_nm": "주요사항보고서(무상증자결정)",
       "rcept_dt": "20261203",
       "rcept_no": "20261203000107",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000107",
-      "ai_explanation": "기존 주주들에게 공짜로 주식을 나누어 주어 주식 수를 늘리는 결정입니다."
+      "ai_explanation": "회사가 보유한 잉여금을 재원으로 기존 주주들에게 주식을 무상으로 나눠준다는 의미입니다."
     },
     {
       "corp_name": "한익스프레스",
@@ -100,7 +127,7 @@
       "rcept_dt": "20261203",
       "rcept_no": "20261203000093",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000093",
-      "ai_explanation": "기존 주주들에게 공짜로 주식을 나누어 주어 주식 수를 늘리는 결정입니다."
+      "ai_explanation": "회사가 보유한 잉여금을 재원으로 기존 주주들에게 주식을 무상으로 나눠준다는 의미입니다."
     },
     {
       "corp_name": "SK",
@@ -109,7 +136,7 @@
       "rcept_dt": "20261203",
       "rcept_no": "20261203000081",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000081",
-      "ai_explanation": "다른 회사와 주식을 맞바꾸거나 이전하여 경영 효율성을 높이려는 결정입니다."
+      "ai_explanation": "회사 간 주식을 교환하거나 이전하여 지배구조를 개편하기로 했다는 의미입니다."
     },
     {
       "corp_name": "테크트랜스",
@@ -118,7 +145,7 @@
       "rcept_dt": "20261203",
       "rcept_no": "20261203000055",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000055",
-      "ai_explanation": "회사가 운영자금 등을 확보하기 위해 새로 주식을 발행하는 계획을 수정했습니다."
+      "ai_explanation": "자본금 확충을 위한 주식 발행 계획 중 일부 내용을 수정했다는 의미입니다."
     },
     {
       "corp_name": "농심",
@@ -127,7 +154,7 @@
       "rcept_dt": "20261203",
       "rcept_no": "20261203000030",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000030",
-      "ai_explanation": "회사가 보유 중인 자사주를 시장에 매각하기로 한 계획을 수정했습니다."
+      "ai_explanation": "회사가 이미 보유하고 있던 자사 주식을 시장 등에 매각하기로 결정했다는 의미입니다."
     },
     {
       "corp_name": "엘앤에프",
@@ -136,7 +163,7 @@
       "rcept_dt": "20261203",
       "rcept_no": "20261202000450",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000450",
-      "ai_explanation": "주식으로 바꿀 수 있는 채권을 발행하기로 한 기존 계획을 수정했습니다."
+      "ai_explanation": "회사가 주식으로 전환할 수 있는 권리가 부여된 채권을 발행하는 계획을 수정했다는 의미입니다."
     },
     {
       "corp_name": "에스피소프트",
@@ -145,7 +172,7 @@
       "rcept_dt": "20261203",
       "rcept_no": "20261202000448",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000448",
-      "ai_explanation": "주가 안정 및 주주 가치 제고를 위해 회사 자금으로 자사 주식을 사는 결정입니다."
+      "ai_explanation": "회사가 주가 안정 및 주주 가치 제고를 위해 자사 주식을 직접 매입하기로 결정했다는 의미입니다."
     }
   ],
   "macro_indicators": [
@@ -2977,53 +3004,53 @@
   "top_gainers": [
     {
       "name": "키움 레버리지 전력 TOP5 ETN",
-      "price": "9,575",
-      "change_percent": "+25.82%",
-      "pct": 25.82
+      "price": "9,800",
+      "change_percent": "+28.78%",
+      "pct": 28.78
     },
     {
       "name": "대원전선우",
-      "price": "12,030",
-      "change_percent": "+23.26%",
-      "pct": 23.26
-    },
-    {
-      "name": "진양화학",
-      "price": "5,510",
-      "change_percent": "+18.88%",
-      "pct": 18.88
-    },
-    {
-      "name": "갤럭시아에스엠",
-      "price": "1,287",
-      "change_percent": "+19.06%",
-      "pct": 19.06
+      "price": "11,800",
+      "change_percent": "+20.90%",
+      "pct": 20.9
     },
     {
       "name": "대한전선",
-      "price": "23,675",
-      "change_percent": "+16.91%",
-      "pct": 16.91
+      "price": "24,050",
+      "change_percent": "+18.77%",
+      "pct": 18.77
+    },
+    {
+      "name": "HD현대일렉트릭",
+      "price": "581,000",
+      "change_percent": "+17.85%",
+      "pct": 17.85
+    },
+    {
+      "name": "한화비전",
+      "price": "43,900",
+      "change_percent": "+16.29%",
+      "pct": 16.29
     }
   ],
   "top_losers": [
     {
       "name": "키움 인버스 2X 전력 TOP5 ETN",
-      "price": "4,625",
-      "change_percent": "-25.94%",
-      "pct": 25.94
+      "price": "4,435",
+      "change_percent": "-28.98%",
+      "pct": 28.98
     },
     {
       "name": "하나 인버스 2X K방산TOP10 ETN",
-      "price": "11,245",
-      "change_percent": "-14.00%",
-      "pct": 14.0
+      "price": "11,100",
+      "change_percent": "-15.11%",
+      "pct": 15.11
     },
     {
       "name": "키움 인버스 2X K방산 TOP5 ETN",
-      "price": "12,900",
-      "change_percent": "-13.65%",
-      "pct": 13.65
+      "price": "12,750",
+      "change_percent": "-14.66%",
+      "pct": 14.66
     },
     {
       "name": "메리츠 인버스 2X 은 선물 ETN(H)",
@@ -3033,98 +3060,98 @@
     },
     {
       "name": "KB 인버스 2X 은 선물 ETN",
-      "price": "70,725",
-      "change_percent": "-12.17%",
-      "pct": 12.17
+      "price": "70,880",
+      "change_percent": "-11.98%",
+      "pct": 11.98
     }
   ],
   "sector_performance": [
     {
       "name": "전기장비",
-      "change_value": "+11.15%",
-      "pct": 11.15
-    },
-    {
-      "name": "전자장비와기기",
-      "change_value": "+7.58%",
-      "pct": 7.58
-    },
-    {
-      "name": "우주항공과국방",
-      "change_value": "+7.10%",
-      "pct": 7.1
-    },
-    {
-      "name": "에너지장비및서비스",
-      "change_value": "+7.02%",
-      "pct": 7.02
+      "change_value": "+12.21%",
+      "pct": 12.21
     },
     {
       "name": "통신장비",
-      "change_value": "+6.92%",
-      "pct": 6.92
+      "change_value": "+8.37%",
+      "pct": 8.37
+    },
+    {
+      "name": "전자장비와기기",
+      "change_value": "+8.23%",
+      "pct": 8.23
+    },
+    {
+      "name": "우주항공과국방",
+      "change_value": "+8.01%",
+      "pct": 8.01
+    },
+    {
+      "name": "에너지장비및서비스",
+      "change_value": "+7.75%",
+      "pct": 7.75
     }
   ],
   "sector_heatmap": [
     {
       "name": "전기장비",
-      "change_value": "+11.15%",
-      "pct": 11.15
-    },
-    {
-      "name": "전자장비와기기",
-      "change_value": "+7.58%",
-      "pct": 7.58
-    },
-    {
-      "name": "우주항공과국방",
-      "change_value": "+7.10%",
-      "pct": 7.1
-    },
-    {
-      "name": "에너지장비및서비스",
-      "change_value": "+7.02%",
-      "pct": 7.02
+      "change_value": "+12.21%",
+      "pct": 12.21
     },
     {
       "name": "통신장비",
-      "change_value": "+6.92%",
-      "pct": 6.92
+      "change_value": "+8.37%",
+      "pct": 8.37
+    },
+    {
+      "name": "전자장비와기기",
+      "change_value": "+8.23%",
+      "pct": 8.23
+    },
+    {
+      "name": "우주항공과국방",
+      "change_value": "+8.01%",
+      "pct": 8.01
+    },
+    {
+      "name": "에너지장비및서비스",
+      "change_value": "+7.75%",
+      "pct": 7.75
     },
     {
       "name": "건설",
-      "change_value": "+6.68%",
-      "pct": 6.68
-    },
-    {
-      "name": "담배",
-      "change_value": "-0.65%",
-      "pct": -0.65
-    },
-    {
-      "name": "해운사",
-      "change_value": "-1.03%",
-      "pct": -1.03
+      "change_value": "+6.78%",
+      "pct": 6.78
     },
     {
       "name": "전문소매",
-      "change_value": "-1.07%",
-      "pct": -1.07
+      "change_value": "-1.17%",
+      "pct": -1.17
+    },
+    {
+      "name": "담배",
+      "change_value": "-1.23%",
+      "pct": -1.23
+    },
+    {
+      "name": "해운사",
+      "change_value": "-1.24%",
+      "pct": -1.24
     },
     {
       "name": "화장품",
-      "change_value": "-1.11%",
-      "pct": -1.11
-    },
-    {
-      "name": "방송과엔터테인먼트",
-      "change_value": "-1.64%",
-      "pct": -1.64
+      "change_value": "-1.57%",
+      "pct": -1.57
     },
     {
       "name": "항공사",
-      "change_value": "-1.71%",
-      "pct": -1.71
+      "change_value": "-1.88%",
+      "pct": -1.88
+    },
+    {
+      "name": "방송과엔터테인먼트",
+      "change_value": "-2.08%",
+      "pct": -2.08
     }
   ],
   "article_counts": {
