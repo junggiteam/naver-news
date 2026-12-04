@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-04 08:30:57",
+  "updated_at": "2026-12-04 09:01:15",
   "indices": [
     {
       "name": "코스피",
       "value": "5,518.27",
       "change_percent": "▲0.00%",
       "direction": "up",
-      "as_of": "2026-12-04 08:30:45"
+      "as_of": "2026-12-04 09:00:00"
     },
     {
       "name": "코스닥",
       "value": "756.13",
       "change_percent": "▲0.00%",
       "direction": "up",
-      "as_of": "2026-12-04 08:30:46"
+      "as_of": "2026-12-04 09:00:00"
     },
     {
       "name": "코스피200",
       "value": "857.73",
       "change_percent": "▲0.00%",
       "direction": "up",
-      "as_of": "2026-12-04 08:30:46"
+      "as_of": "2026-12-04 09:00:00"
     },
     {
       "name": "다우존스",
@@ -66,24 +66,24 @@
     },
     {
       "name": "원/달러 환율",
-      "value": "1,320.50",
-      "change_percent": "▼0.04%",
+      "value": "1,317.50",
+      "change_percent": "▼0.26%",
       "direction": "down",
-      "as_of": "2026-12-04 08:25:22"
+      "as_of": "2026-12-04 08:51:37"
     },
     {
       "name": "원/엔 환율(100엔)",
-      "value": "820.77",
-      "change_percent": "▼0.09%",
+      "value": "818.78",
+      "change_percent": "▼0.33%",
       "direction": "down",
-      "as_of": "2026-12-04 08:25:22"
+      "as_of": "2026-12-04 08:51:37"
     },
     {
       "name": "원/유로 환율",
-      "value": "1,428.38",
-      "change_percent": "▲0.00%",
-      "direction": "up",
-      "as_of": "2026-12-04 08:25:22"
+      "value": "1,423.86",
+      "change_percent": "▼0.31%",
+      "direction": "down",
+      "as_of": "2026-12-04 09:00:53"
     },
     {
       "name": "USD/JPY",
@@ -101,10 +101,10 @@
     },
     {
       "name": "WTI(국제유가)",
-      "value": "84.36",
-      "change_percent": "▲0.00%",
+      "value": "84.37",
+      "change_percent": "▲0.01%",
       "direction": "up",
-      "as_of": "2026-12-03 17:20:23"
+      "as_of": "2026-12-03 17:51:14"
     },
     {
       "name": "국고채(3년)",
@@ -122,17 +122,17 @@
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "71,707,000",
-      "change_percent": "▼9.88%",
-      "direction": "down",
-      "as_of": "2026-12-04 08:30:56"
+      "value": "71,947,000",
+      "change_percent": "▲0.04%",
+      "direction": "up",
+      "as_of": "2026-12-04 09:01:13"
     },
     {
       "name": "이더리움(원/코인)",
       "value": "2,199,000",
-      "change_percent": "▼1.12%",
-      "direction": "down",
-      "as_of": "2026-12-04 08:30:55"
+      "change_percent": "▲0.18%",
+      "direction": "up",
+      "as_of": "2026-12-04 09:01:13"
     }
   ],
   "news_categories": [
@@ -140,16 +140,96 @@
       "category": "시황·전망",
       "items": [
         {
-          "press_name": "이데일리",
+          "press_name": "머니투데이",
           "rank": 1,
-          "title": "코스피 18% 급등에도 “추세 전환 미지수…5700선이 분수령”",
+          "title": "[스팟]코스피 101.24포인트(1.83%) 오른 5619.51 출발",
+          "link": "https://n.news.naver.com/mnews/article/008/0005450700?sid=101258401",
+          "upload_time": "20261204090103",
+          "published_at": "2026-12-04T09:01:03+09:00"
+        },
+        {
+          "press_name": "매일경제",
+          "rank": 2,
+          "title": "“비트코인, 금처럼 묻어둘 순 없다”…양자·AI 공포에 연저점 [오늘 나온 보고서]",
+          "link": "https://n.news.naver.com/mnews/article/009/0005773245?sid=101258401",
+          "upload_time": "20261204090011",
+          "published_at": "2026-12-04T09:00:11+09:00"
+        },
+        {
+          "press_name": "서울경제",
+          "rank": 3,
+          "title": "정만성 대신자산운용 대표, ‘사람 살리는 금융’ 캠페인 동참",
+          "link": "https://n.news.naver.com/mnews/article/011/0004689336?sid=101258401",
+          "upload_time": "20261204085615",
+          "published_at": "2026-12-04T08:56:15+09:00"
+        },
+        {
+          "press_name": "서울경제",
+          "rank": 4,
+          "title": "LS증권 “증안펀드 확대, 금융사 재무 부담 미미…증권株 주목” [줍줍 리포트]",
+          "link": "https://n.news.naver.com/mnews/article/011/0004689335?sid=101258401",
+          "upload_time": "20261204085612",
+          "published_at": "2026-12-04T08:56:12+09:00"
+        },
+        {
+          "press_name": "이데일리",
+          "rank": 5,
+          "title": "라이드플럭스, 380억 규모 차세대 자율주행 국책과제 주관기관 선정",
+          "link": "https://n.news.naver.com/mnews/article/018/0006420089?sid=101258401",
+          "upload_time": "20261204085015",
+          "published_at": "2026-12-04T08:50:15+09:00"
+        },
+        {
+          "press_name": "서울경제",
+          "rank": 6,
+          "title": "“셀트리온, 알레르기 치료제 美 선점 기대…4분기 영업익 6250억 전망” [Why 바이오]",
+          "link": "https://n.news.naver.com/mnews/article/011/0004689333?sid=101258401",
+          "upload_time": "20261204085012",
+          "published_at": "2026-12-04T08:50:12+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 7,
+          "title": "LS증권 \"코나아이, 지역화폐 예산 확충 수혜주 부각\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016480170?sid=101258401",
+          "upload_time": "20261204084433",
+          "published_at": "2026-12-04T08:44:33+09:00"
+        },
+        {
+          "press_name": "뉴스1",
+          "rank": 8,
+          "title": "코인 시장 불안이 반도체엔 호재…삼전닉스 7거래일 강세",
+          "link": "https://n.news.naver.com/mnews/article/421/0009326519?sid=101258401",
+          "upload_time": "20261204084112",
+          "published_at": "2026-12-04T08:41:12+09:00"
+        },
+        {
+          "press_name": "이데일리",
+          "rank": 9,
+          "title": "제이케이시냅스, 냉동·공조용 '자연냉매' 국내 독점 공급…전력 최대 54% 절감",
+          "link": "https://n.news.naver.com/mnews/article/018/0006420084?sid=101258401",
+          "upload_time": "20261204084109",
+          "published_at": "2026-12-04T08:41:09+09:00"
+        },
+        {
+          "press_name": "파이낸셜뉴스",
+          "rank": 10,
+          "title": "'증시 바닥인 줄 알았는데'…\"아직 총알 아껴라\"",
+          "link": "https://n.news.naver.com/mnews/article/014/0005614239?sid=101258401",
+          "upload_time": "20261204083619",
+          "published_at": "2026-12-04T08:36:19+09:00"
+        },
+        {
+          "press_name": "이데일리",
+          "rank": 11,
+          "title": "“안심하긴 이르다”…18% 급등한 코스피, 5700선이 분수령",
           "link": "https://n.news.naver.com/mnews/article/018/0006420074?sid=101258401",
           "upload_time": "20261204082812",
           "published_at": "2026-12-04T08:28:12+09:00"
         },
         {
           "press_name": "연합뉴스",
-          "rank": 2,
+          "rank": 12,
           "title": "신한증권 \"이마트 등, 홈플러스 반사수혜…'비중확대' 유지\"",
           "link": "https://n.news.naver.com/mnews/article/001/0016480152?sid=101258401",
           "upload_time": "20261204082720",
@@ -157,7 +237,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 3,
+          "rank": 13,
           "title": "美 메모리주 ‘들썩’…삼전·닉스, 프리장서 3~4%대 급등 [코주부]",
           "link": "https://n.news.naver.com/mnews/article/011/0004689326?sid=101258401",
           "upload_time": "20261204082111",
@@ -165,7 +245,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 4,
+          "rank": 14,
           "title": "LS증권 \"증안펀드 출자, 금융권 재무 영향 미미\"",
           "link": "https://n.news.naver.com/mnews/article/001/0016480131?sid=101258401",
           "upload_time": "20261204081807",
@@ -173,91 +253,11 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 5,
+          "rank": 15,
           "title": "\"FOMC 금리 인상은 선반영…관건은 내년 점도표\"-IBK",
           "link": "https://n.news.naver.com/mnews/article/015/0005361837?sid=101258401",
           "upload_time": "20261204081415",
           "published_at": "2026-12-04T08:14:15+09:00"
-        },
-        {
-          "press_name": "연합뉴스",
-          "rank": 6,
-          "title": "[마켓뷰] 5,500선 탈환한 코스피, 7거래일 연속 상승 시도하나",
-          "link": "https://n.news.naver.com/mnews/article/001/0016480125?sid=101258401",
-          "upload_time": "20261204080945",
-          "published_at": "2026-12-04T08:09:45+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 7,
-          "title": "[마켓무버]뉴욕증시, AI發 암호체계 위협에 혼조…가상자산·기술주 희비",
-          "link": "https://n.news.naver.com/mnews/article/018/0006420058?sid=101258401",
-          "upload_time": "20261204080711",
-          "published_at": "2026-12-04T08:07:11+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 8,
-          "title": "홈플러스 빈자리 누가 채울까…이마트·롯데쇼핑 1.5조 반사이익 기대",
-          "link": "https://n.news.naver.com/mnews/article/018/0006420057?sid=101258401",
-          "upload_time": "20261204080708",
-          "published_at": "2026-12-04T08:07:08+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 9,
-          "title": "합치면 4755조원…테슬라·스페이스X '메가 합병' 초읽기?[뉴스새벽배송]",
-          "link": "https://n.news.naver.com/mnews/article/018/0006420056?sid=101258401",
-          "upload_time": "20261204080613",
-          "published_at": "2026-12-04T08:06:13+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 10,
-          "title": "“아직도 싸다”…코스피 추가 상승 가를 변수는 따로 있다",
-          "link": "https://n.news.naver.com/mnews/article/018/0006420044?sid=101258401",
-          "upload_time": "20261204075113",
-          "published_at": "2026-12-04T07:51:13+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 11,
-          "title": "\"8년 만의 무선 호황 온다…통신장비주 집중 매수\"",
-          "link": "https://n.news.naver.com/mnews/article/018/0006420043?sid=101258401",
-          "upload_time": "20261204074812",
-          "published_at": "2026-12-04T07:48:12+09:00"
-        },
-        {
-          "press_name": "연합뉴스TV",
-          "rank": 12,
-          "title": "[3분증시] 뉴욕증시, 반도체 강세 속 혼조 마감",
-          "link": "https://n.news.naver.com/mnews/article/422/0000932844?sid=101258401",
-          "upload_time": "20261204074610",
-          "published_at": "2026-12-04T07:46:10+09:00"
-        },
-        {
-          "press_name": "파이낸셜뉴스",
-          "rank": 13,
-          "title": "美 반도체주 주춤한 날 코스피 5500 회복…증권가 \"낙폭과대 매력 유효\"",
-          "link": "https://n.news.naver.com/mnews/article/014/0005614220?sid=101258401",
-          "upload_time": "20261204074216",
-          "published_at": "2026-12-04T07:42:16+09:00"
-        },
-        {
-          "press_name": "매일경제",
-          "rank": 14,
-          "title": "“현대차그룹 로봇 사업 직접 반영될 종목”…삼성증권, 현대모비스 목표가 50만원 유지",
-          "link": "https://n.news.naver.com/mnews/article/009/0005773200?sid=101258401",
-          "upload_time": "20261204071810",
-          "published_at": "2026-12-04T07:18:10+09:00"
-        },
-        {
-          "press_name": "뉴스1",
-          "rank": 15,
-          "title": "AI 암호해독 공포에도 美반도체지수 4% 상승…AMD·마이크론 급등",
-          "link": "https://n.news.naver.com/mnews/article/421/0009326390?sid=101258401",
-          "upload_time": "20261204070909",
-          "published_at": "2026-12-04T07:09:09+09:00"
         }
       ]
     },
@@ -265,124 +265,124 @@
       "category": "기업·종목분석",
       "items": [
         {
-          "press_name": "매일경제",
+          "press_name": "연합뉴스",
           "rank": 1,
-          "title": "현대차증권 “대한제강, 내년 철근 수요 6년 만에 반등 기대”…목표가는 하향",
-          "link": "https://n.news.naver.com/mnews/article/009/0005773235?sid=101258402",
-          "upload_time": "20261204082908",
-          "published_at": "2026-12-04T08:29:08+09:00"
+          "title": "IBK증권 \"美 수입 태양광 최저가격제, 현지생산 한화솔루션에 유리\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016480186?sid=101258402",
+          "upload_time": "20261204085618",
+          "published_at": "2026-12-04T08:56:18+09:00"
         },
         {
-          "press_name": "한국경제",
+          "press_name": "서울경제",
           "rank": 2,
-          "title": "LG전자, TV 사업 재편설에 급등…5년 전 '데자뷔' [종목+]",
-          "link": "https://n.news.naver.com/mnews/article/015/0005361843?sid=101258402",
-          "upload_time": "20261204082816",
-          "published_at": "2026-12-04T08:28:16+09:00"
+          "title": "정만성 대신자산운용 대표, ‘사람 살리는 금융’ 캠페인 동참",
+          "link": "https://n.news.naver.com/mnews/article/011/0004689336?sid=101258402",
+          "upload_time": "20261204085615",
+          "published_at": "2026-12-04T08:56:15+09:00"
         },
         {
-          "press_name": "연합뉴스",
+          "press_name": "머니투데이",
           "rank": 3,
-          "title": "신한증권 \"이마트 등, 홈플러스 반사수혜…'비중확대' 유지\"",
-          "link": "https://n.news.naver.com/mnews/article/001/0016480152?sid=101258402",
-          "upload_time": "20261204082720",
-          "published_at": "2026-12-04T08:27:20+09:00"
+          "title": "하이퍼코퍼레이션, 자회사 큐비스트 K-뷰티 호황 속 고성장 전망",
+          "link": "https://n.news.naver.com/mnews/article/008/0005450698?sid=101258402",
+          "upload_time": "20261204085517",
+          "published_at": "2026-12-04T08:55:17+09:00"
         },
         {
-          "press_name": "이데일리",
+          "press_name": "머니투데이",
           "rank": 4,
-          "title": "쿠콘, 글로벌 결제·스테이블코인 사업 확장…신사업으로 체질 개선-D B",
-          "link": "https://n.news.naver.com/mnews/article/018/0006420072?sid=101258402",
-          "upload_time": "20261204082612",
-          "published_at": "2026-12-04T08:26:12+09:00"
+          "title": "엠플러스, EV 전고체 배터리·방산 등 사업 확대…중장기 수혜 예상",
+          "link": "https://n.news.naver.com/mnews/article/008/0005450697?sid=101258402",
+          "upload_time": "20261204085458",
+          "published_at": "2026-12-04T08:54:58+09:00"
         },
         {
-          "press_name": "한국경제",
+          "press_name": "머니투데이",
           "rank": 5,
-          "title": "국방예산 72조 쏟아붓는다…한화에어로·LIG·KAI 수혜 사업은",
-          "link": "https://n.news.naver.com/mnews/article/015/0005361841?sid=101258402",
-          "upload_time": "20261204082313",
-          "published_at": "2026-12-04T08:23:13+09:00"
-        },
-        {
-          "press_name": "연합뉴스",
-          "rank": 6,
-          "title": "IBK증권 \"셀트리온, 4분기 역대 최대 실적 경신 전망\"",
-          "link": "https://n.news.naver.com/mnews/article/001/0016480132?sid=101258402",
-          "upload_time": "20261204082114",
-          "published_at": "2026-12-04T08:21:14+09:00"
-        },
-        {
-          "press_name": "파이낸셜뉴스",
-          "rank": 7,
-          "title": "셀트리온, 바이오의약품 매출 신규 54→66%",
-          "link": "https://n.news.naver.com/mnews/article/014/0005614229?sid=101258402",
-          "upload_time": "20261204081710",
-          "published_at": "2026-12-04T08:17:10+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 8,
-          "title": "셀트리온, 美 알레르기 시장도 뚫었다…4분기 역대 최대 실적 기대-IBK",
-          "link": "https://n.news.naver.com/mnews/article/018/0006420067?sid=101258402",
-          "upload_time": "20261204081709",
-          "published_at": "2026-12-04T08:17:09+09:00"
+          "title": "스트레이 키즈, 日 미니 4집 '스이아츠' 발매일 출하량 100만 돌파",
+          "link": "https://n.news.naver.com/mnews/article/008/0005450696?sid=101258402",
+          "upload_time": "20261204085440",
+          "published_at": "2026-12-04T08:54:40+09:00"
         },
         {
           "press_name": "아시아경제",
+          "rank": 6,
+          "title": "SKAI·KAIST, 제조 피지컬AI 세계 1강 도전…글로벌 빅테크 서울 집결",
+          "link": "https://n.news.naver.com/mnews/article/277/0005851889?sid=101258402",
+          "upload_time": "20261204085421",
+          "published_at": "2026-12-04T08:54:21+09:00"
+        },
+        {
+          "press_name": "머니투데이",
+          "rank": 7,
+          "title": "토마토시스템, 한국학중앙연구원 차세대 학사행정시스템 구축 사업 수주",
+          "link": "https://n.news.naver.com/mnews/article/008/0005450695?sid=101258402",
+          "upload_time": "20261204085419",
+          "published_at": "2026-12-04T08:54:19+09:00"
+        },
+        {
+          "press_name": "머니투데이",
+          "rank": 8,
+          "title": "\"현대오토에버, 피지컬AI 투자 수혜…목표가 50만원으로↑\"-삼성",
+          "link": "https://n.news.naver.com/mnews/article/008/0005450694?sid=101258402",
+          "upload_time": "20261204085344",
+          "published_at": "2026-12-04T08:53:44+09:00"
+        },
+        {
+          "press_name": "머니투데이",
           "rank": 9,
-          "title": "[굿모닝 증시]단기 급등 피로감에…코스피 숨고르기 장세 전망",
-          "link": "https://n.news.naver.com/mnews/article/277/0005851850?sid=101258402",
-          "upload_time": "20261204080921",
-          "published_at": "2026-12-04T08:09:21+09:00"
+          "title": "\"국민성장펀드로 모험자본 공급↑… 회수시장 활성화해야\"-메리츠",
+          "link": "https://n.news.naver.com/mnews/article/008/0005450693?sid=101258402",
+          "upload_time": "20261204085157",
+          "published_at": "2026-12-04T08:51:57+09:00"
         },
         {
           "press_name": "아시아경제",
           "rank": 10,
-          "title": "라이드플럭스, 380억 규모 자율주행 국가 핵과제 주관…E2E 기술 고도화",
-          "link": "https://n.news.naver.com/mnews/article/277/0005851848?sid=101258402",
-          "upload_time": "20261204080555",
-          "published_at": "2026-12-04T08:05:55+09:00"
+          "title": "머큐리, 문경에 광케이블 생산기지 구축…AI 인프라 시장 공략",
+          "link": "https://n.news.naver.com/mnews/article/277/0005851885?sid=101258402",
+          "upload_time": "20261204085146",
+          "published_at": "2026-12-04T08:51:46+09:00"
         },
         {
-          "press_name": "아시아경제",
+          "press_name": "머니투데이",
           "rank": 11,
-          "title": "[클릭 e종목]\"엠플러스, 방산·전고체 배터리로 수주 다변화…글로벌 공급망 진입\"",
-          "link": "https://n.news.naver.com/mnews/article/277/0005851847?sid=101258402",
-          "upload_time": "20261204080100",
-          "published_at": "2026-12-04T08:01:00+09:00"
+          "title": "금융업계, 증안펀드 재무영향 미미…증시와 함께 증권주 반등 기대-LS",
+          "link": "https://n.news.naver.com/mnews/article/008/0005450691?sid=101258402",
+          "upload_time": "20261204084952",
+          "published_at": "2026-12-04T08:49:52+09:00"
         },
         {
-          "press_name": "이데일리",
+          "press_name": "연합뉴스",
           "rank": 12,
-          "title": "HD현대중공업, 신규수주 목표 달성률 97.4%…목표가 54만원 유지-대신",
-          "link": "https://n.news.naver.com/mnews/article/018/0006420048?sid=101258402",
-          "upload_time": "20261204075814",
-          "published_at": "2026-12-04T07:58:14+09:00"
+          "title": "대신증권 \"내년 한·독 국방예산 증액…K방산 기회 넓어진다\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016480179?sid=101258402",
+          "upload_time": "20261204084943",
+          "published_at": "2026-12-04T08:49:43+09:00"
         },
         {
-          "press_name": "한국경제",
+          "press_name": "머니투데이",
           "rank": 13,
-          "title": "\"AI 투자 2028년부터 수확기…메모리 수요 증가세 지속\"",
-          "link": "https://n.news.naver.com/mnews/article/015/0005361831?sid=101258402",
-          "upload_time": "20261204075013",
-          "published_at": "2026-12-04T07:50:13+09:00"
+          "title": "HD현대중공업, 신규수주 계획 초과달성…목표가 '54만원'-대신",
+          "link": "https://n.news.naver.com/mnews/article/008/0005450682?sid=101258402",
+          "upload_time": "20261204083525",
+          "published_at": "2026-12-04T08:35:25+09:00"
         },
         {
           "press_name": "이데일리",
           "rank": 14,
-          "title": "현대모비스, 램프사업 매각 추진…전장·로봇 사업 주목-삼성",
-          "link": "https://n.news.naver.com/mnews/article/018/0006420042?sid=101258402",
-          "upload_time": "20261204074416",
-          "published_at": "2026-12-04T07:44:16+09:00"
+          "title": "“반도체주 불붙었다”…삼전닉스도 프리마켓서 3~4% 급등[특징주]",
+          "link": "https://n.news.naver.com/mnews/article/018/0006420078?sid=101258402",
+          "upload_time": "20261204083509",
+          "published_at": "2026-12-04T08:35:09+09:00"
         },
         {
-          "press_name": "한국경제",
+          "press_name": "연합뉴스",
           "rank": 15,
-          "title": "\"현대오토에버, 그룹 피지컬AI 투자의 최대 수혜주…목표가↑\"-삼성",
-          "link": "https://n.news.naver.com/mnews/article/015/0005361830?sid=101258402",
-          "upload_time": "20261204074110",
-          "published_at": "2026-12-04T07:41:10+09:00"
+          "title": "현대차증권, 대한제강 목표가↓…\"4분기도 영업적자 예상\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016480157?sid=101258402",
+          "upload_time": "20261204083154",
+          "published_at": "2026-12-04T08:31:54+09:00"
         }
       ]
     },
@@ -390,8 +390,16 @@
       "category": "해외증시",
       "items": [
         {
-          "press_name": "이데일리",
+          "press_name": "아시아경제",
           "rank": 1,
+          "title": "젠슨 황 청문회 5대 쟁점…기밀 취급인가 받고도 불륜 미신고(종합)",
+          "link": "https://n.news.naver.com/mnews/article/277/0005851892?sid=101258403",
+          "upload_time": "20261204085843",
+          "published_at": "2026-12-04T08:58:43+09:00"
+        },
+        {
+          "press_name": "이데일리",
+          "rank": 2,
           "title": "테슬라 의장 \"스페이스X와 합병 합의 아직…장담 못해\"",
           "link": "https://n.news.naver.com/mnews/article/018/0006420062?sid=101258403",
           "upload_time": "20261204081111",
@@ -399,7 +407,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 2,
+          "rank": 3,
           "title": "메모리 호황 지속되나…월가, 마이크론 투자의견 상향",
           "link": "https://n.news.naver.com/mnews/article/018/0006420050?sid=101258403",
           "upload_time": "20261204080109",
@@ -407,7 +415,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 3,
+          "rank": 4,
           "title": "엔비디아 영입설에 깜짝…ARM, '연봉 800억' CEO에 추가 보상키로",
           "link": "https://n.news.naver.com/mnews/article/018/0006420045?sid=101258403",
           "upload_time": "20261204075216",
@@ -415,7 +423,7 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 4,
+          "rank": 5,
           "title": "젠슨 황 스캔들, 국가안보 넘어 부패 의혹으로…트럼프 \"문제 없으면 조사 끝내야\"",
           "link": "https://n.news.naver.com/mnews/article/277/0005851835?sid=101258403",
           "upload_time": "20261204072755",
@@ -423,7 +431,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 5,
+          "rank": 6,
           "title": "AI 암호 해독 우려 속 혼조 마감…SK하닉 ADR 6.88%↑ [뉴욕증시 브리핑]",
           "link": "https://n.news.naver.com/mnews/article/015/0005361826?sid=101258403",
           "upload_time": "20261204072110",
@@ -431,7 +439,7 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 6,
+          "rank": 7,
           "title": "[크립토 레이더]AI發 암호체계 위협에 5만달러로 급락한 비트코인",
           "link": "https://n.news.naver.com/mnews/article/277/0005851833?sid=101258403",
           "upload_time": "20261204072020",
@@ -439,7 +447,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 7,
+          "rank": 8,
           "title": "골드만삭스 '마이크론 매수' 상향에 메모리주 급반등",
           "link": "https://n.news.naver.com/mnews/article/001/0016480093?sid=101258403",
           "upload_time": "20261204071211",
@@ -447,7 +455,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 8,
+          "rank": 9,
           "title": "뉴욕증시, AI發 보안 위협·엔비디아 약세 속 혼조(종합)",
           "link": "https://n.news.naver.com/mnews/article/001/0016480087?sid=101258403",
           "upload_time": "20261204070015",
@@ -455,7 +463,7 @@
         },
         {
           "press_name": "한국경제TV",
-          "rank": 9,
+          "rank": 10,
           "title": "비트코인 폭락에도 반등 없던 엔화 가치 [글로벌 머니플로우]",
           "link": "https://n.news.naver.com/mnews/article/215/0001274972?sid=101258403",
           "upload_time": "20261204065843",
@@ -463,7 +471,7 @@
         },
         {
           "press_name": "한국경제TV",
-          "rank": 10,
+          "rank": 11,
           "title": "빅테크, 양자내성암호 전환 촉구…보안주 강세·암호화폐 약세-[美증시 특징주]",
           "link": "https://n.news.naver.com/mnews/article/215/0001274971?sid=101258403",
           "upload_time": "20261204065827",
@@ -471,7 +479,7 @@
         },
         {
           "press_name": "한국경제TV",
-          "rank": 11,
+          "rank": 12,
           "title": "젠슨 황, 美 상원 공개 청문회 출석-[굿모닝 글로벌 이슈]",
           "link": "https://n.news.naver.com/mnews/article/215/0001274970?sid=101258403",
           "upload_time": "20261204065816",
@@ -479,7 +487,7 @@
         },
         {
           "press_name": "한국경제TV",
-          "rank": 12,
+          "rank": 13,
           "title": "美증시, AI발 보안 우려 속 혼조‥다우 8거래일 만에 하락-[글로벌 마감 시황]",
           "link": "https://n.news.naver.com/mnews/article/215/0001274969?sid=101258403",
           "upload_time": "20261204065800",
@@ -487,7 +495,7 @@
         },
         {
           "press_name": "한국경제TV",
-          "rank": 13,
+          "rank": 14,
           "title": "아아! 트럼프, 코인이 무너진다! flash crash | 비트코인 폭락發 제2 금융위기 가능성은? | 한상춘 한국경제신문사 논설위원",
           "link": "https://n.news.naver.com/mnews/article/215/0001274968?sid=101258403",
           "upload_time": "20261204065632",
@@ -495,19 +503,11 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 14,
+          "rank": 15,
           "title": "AI가 흔든 '암호 신뢰'…비트코인 한때 14% 폭락, 보안주는 급등[월스트리트in]",
           "link": "https://n.news.naver.com/mnews/article/018/0006420024?sid=101258403",
           "upload_time": "20261204065608",
           "published_at": "2026-12-04T06:56:08+09:00"
-        },
-        {
-          "press_name": "아시아경제",
-          "rank": 15,
-          "title": "[뉴욕증시]혼조 마감…사이버 보안 우려에 보안·반도체주 ↑",
-          "link": "https://n.news.naver.com/mnews/article/277/0005851828?sid=101258403",
-          "upload_time": "20261204065252",
-          "published_at": "2026-12-04T06:52:52+09:00"
         }
       ]
     },
@@ -640,8 +640,32 @@
       "category": "공시·메모",
       "items": [
         {
-          "press_name": "이데일리",
+          "press_name": "한국경제",
           "rank": 1,
+          "title": "NH투자증권, CDP 기후변화 평가 2년 연속 '리더십 A'",
+          "link": "https://n.news.naver.com/mnews/article/015/0005361854?sid=101258406",
+          "upload_time": "20261204085623",
+          "published_at": "2026-12-04T08:56:23+09:00"
+        },
+        {
+          "press_name": "한국경제",
+          "rank": 2,
+          "title": "정만성 대신자산운용 대표, '사람 살리는 금융' 캠페인 동참",
+          "link": "https://n.news.naver.com/mnews/article/015/0005361852?sid=101258406",
+          "upload_time": "20261204085516",
+          "published_at": "2026-12-04T08:55:16+09:00"
+        },
+        {
+          "press_name": "한국경제",
+          "rank": 3,
+          "title": "토스증권 \"연금저축 순입금액 1%를 3년간 지원금으로 드려요\"",
+          "link": "https://n.news.naver.com/mnews/article/015/0005361851?sid=101258406",
+          "upload_time": "20261204085513",
+          "published_at": "2026-12-04T08:55:13+09:00"
+        },
+        {
+          "press_name": "이데일리",
+          "rank": 4,
           "title": "HLB이노베이션, 1주당 0.05주 무상증자 결정…신주 173만주 발행",
           "link": "https://n.news.naver.com/mnews/article/018/0006419812?sid=101258406",
           "upload_time": "20261203161510",
@@ -649,7 +673,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 2,
+          "rank": 5,
           "title": "원하이텍, 160억원 규모 시화MTV 키즈파크 신축공사 계약 해지",
           "link": "https://n.news.naver.com/mnews/article/018/0006419810?sid=101258406",
           "upload_time": "20261203161313",
@@ -657,7 +681,7 @@
         },
         {
           "press_name": "헤럴드경제",
-          "rank": 3,
+          "rank": 6,
           "title": "케이씨텍, 333억 규모 반도체 제조 장비 공급계약",
           "link": "https://n.news.naver.com/mnews/article/016/0002732258?sid=101258406",
           "upload_time": "20261203161310",
@@ -665,7 +689,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 4,
+          "rank": 7,
           "title": "한국거래소, 부산 노숙인 150명에 영양특식·방한용품",
           "link": "https://n.news.naver.com/mnews/article/015/0005361544?sid=101258406",
           "upload_time": "20261203145317",
@@ -673,7 +697,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 5,
+          "rank": 8,
           "title": "기업가치 제고 계획 공시 809사…시총 비중 82.5%",
           "link": "https://n.news.naver.com/mnews/article/015/0005361535?sid=101258406",
           "upload_time": "20261203143914",
@@ -681,7 +705,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 6,
+          "rank": 9,
           "title": "코스콤·NH투자증권·키움증권, 토큰증권 상품 발행 추진",
           "link": "https://n.news.naver.com/mnews/article/015/0005361531?sid=101258406",
           "upload_time": "20261203142519",
@@ -689,7 +713,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 7,
+          "rank": 10,
           "title": "한국예탁결제원 증권박물관, 초등생 겨울방학 프로그램",
           "link": "https://n.news.naver.com/mnews/article/015/0005361528?sid=101258406",
           "upload_time": "20261203142417",
@@ -697,7 +721,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 8,
+          "rank": 11,
           "title": "대신파이낸셜그룹 성금 받던 다문화가족, 괴산 센터 취업",
           "link": "https://n.news.naver.com/mnews/article/015/0005361527?sid=101258406",
           "upload_time": "20261203142320",
@@ -705,7 +729,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 9,
+          "rank": 12,
           "title": "'저PBR 기업' 공개 효과?…지난달 11개사 자사주 취득·소각",
           "link": "https://n.news.naver.com/mnews/article/001/0016478339?sid=101258406",
           "upload_time": "20261203112550",
@@ -713,7 +737,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 10,
+          "rank": 13,
           "title": "마키나락스, 충남테크노파크와 13억원 규모 AI솔루션 공급 계약",
           "link": "https://n.news.naver.com/mnews/article/018/0006419541?sid=101258406",
           "upload_time": "20261203104507",
@@ -848,8 +872,52 @@
     }
   ],
   "ai_commentary": null,
-  "top_gainers": [],
-  "top_losers": [],
+  "top_gainers": [
+    {
+      "name": "TIGER KRX기후변화솔루션",
+      "price": "19,975",
+      "change_percent": "+1.47%",
+      "pct": 1.47
+    },
+    {
+      "name": "NICE평가정보",
+      "price": "17,150",
+      "change_percent": "+1.24%",
+      "pct": 1.24
+    },
+    {
+      "name": "TRUSTON 주주가치액티브",
+      "price": "21,970",
+      "change_percent": "+0.92%",
+      "pct": 0.92
+    },
+    {
+      "name": "현대코퍼레이션",
+      "price": "22,450",
+      "change_percent": "+0.67%",
+      "pct": 0.67
+    }
+  ],
+  "top_losers": [
+    {
+      "name": "HDC",
+      "price": "21,050",
+      "change_percent": "-1.17%",
+      "pct": 1.17
+    },
+    {
+      "name": "CJ제일제당 우",
+      "price": "105,800",
+      "change_percent": "-0.38%",
+      "pct": 0.38
+    },
+    {
+      "name": "SJM",
+      "price": "3,175",
+      "change_percent": "+0.00%",
+      "pct": 0.0
+    }
+  ],
   "sector_performance": [
     {
       "name": "음료",
@@ -1298,9 +1366,5 @@
       "schedule": "20261217~20261218",
       "offer_price": ""
     }
-  ],
-  "_movers_debug": [
-    "급등 TOP5(코스피) -> 응답은 받았으나 유효한 종목 0개",
-    "급락 TOP5(코스피) -> 응답은 받았으나 유효한 종목 0개"
   ]
 }
