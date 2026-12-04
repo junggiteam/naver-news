@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-04 11:46:24",
+  "updated_at": "2026-12-04 12:01:20",
   "market_mood": {
-    "label": "보합",
-    "emoji": "⚪",
-    "kospi_change": 0.86,
-    "kosdaq_change": -1.51,
-    "kospi_value": 5565.93,
-    "kosdaq_value": 744.71
+    "label": "하락",
+    "emoji": "🟠",
+    "kospi_change": -1.54,
+    "kosdaq_change": -3.26,
+    "kospi_value": 5433.09,
+    "kosdaq_value": 731.5
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "코스피는 삼성전자와 SK하이닉스 등 반도체 대형주 중심의 외국인 매수세가 유입되며 상승세를 이어갔다. 반면 코스닥은 반도체 중심의 수급 쏠림 현상과 일부 업계의 실적 부진 우려 등이 겹치며 하락 마감했다."
+      "text": "최근 7거래일 연속 상승하며 지수를 견인했던 반도체 대형주 중심의 랠리가 멈추면서 차익 실현 매물이 출회된 것으로 보인다. 투자자들이 그간의 상승 피로감을 느끼며 매도세로 전환했고, 이로 인해 코스피와 코스닥 지수가 동반 하락했다."
     }
   ],
   "daily_term": {
@@ -84,13 +84,22 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "코메론",
+      "corp_code": "00152783",
+      "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+      "rcept_dt": "20261204",
+      "rcept_no": "20261204000150",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000150",
+      "ai_explanation": "회사가 신탁을 통해 자사 주식을 매입하여 주가 안정과 주주 가치를 제고하겠다는 결정입니다."
+    },
+    {
       "corp_name": "한국전구체",
       "corp_code": "01695197",
       "report_nm": "유상증자결정",
       "rcept_dt": "20261204",
       "rcept_no": "20261204000138",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000138",
-      "ai_explanation": "운영 자금이나 시설 투자 등을 목적으로 주식을 새로 발행하여 자본을 확충한다는 의미입니다."
+      "ai_explanation": "회사가 자본 확충을 위해 신주를 발행하여 주주 등으로부터 자금을 조달하겠다는 결정입니다."
     },
     {
       "corp_name": "원포유",
@@ -99,7 +108,7 @@
       "rcept_dt": "20261204",
       "rcept_no": "20261204000123",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000123",
-      "ai_explanation": "회사가 자사주 매입을 위해 은행 등과 맺었던 신탁 계약을 종료한다는 의미입니다."
+      "ai_explanation": "기존에 체결했던 자사주 매입 신탁 계약을 종료하겠다는 결정입니다."
     },
     {
       "corp_name": "이머니",
@@ -108,7 +117,7 @@
       "rcept_dt": "20261204",
       "rcept_no": "20261204000021",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000021",
-      "ai_explanation": "회사의 사업 부문이나 영업권을 다른 기업에 매각하여 사업 구조를 개편한다는 의미입니다."
+      "ai_explanation": "회사의 사업 부문이나 영업권을 다른 기업에 매각하기로 결정한 것입니다."
     },
     {
       "corp_name": "신한지주",
@@ -117,7 +126,7 @@
       "rcept_dt": "20261204",
       "rcept_no": "20261203000500",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000500",
-      "ai_explanation": "금융회사가 자본 확충을 위해 특정 조건에서 주식 전환이나 상각이 가능한 채권을 발행한다는 의미입니다."
+      "ai_explanation": "일정 요건 발생 시 자본으로 전환되거나 상각되는 채권을 발행하여 자본을 확충하겠다는 결정입니다."
     }
   ],
   "macro_indicators": [
@@ -2949,27 +2958,27 @@
   "top_gainers": [
     {
       "name": "부산산업",
-      "price": "45,650",
-      "change_percent": "+16.60%",
-      "pct": 16.6
+      "price": "47,850",
+      "change_percent": "+22.22%",
+      "pct": 22.22
+    },
+    {
+      "name": "천일고속",
+      "price": "238,500",
+      "change_percent": "+19.67%",
+      "pct": 19.67
+    },
+    {
+      "name": "동양고속",
+      "price": "45,250",
+      "change_percent": "+21.48%",
+      "pct": 21.48
     },
     {
       "name": "신한 블룸버그 2X 천연가스 선물 ETN B",
-      "price": "13,390",
-      "change_percent": "+12.00%",
-      "pct": 12.0
-    },
-    {
-      "name": "N2 레버리지 천연가스 선물 ETN",
-      "price": "8,160",
-      "change_percent": "+12.24%",
-      "pct": 12.24
-    },
-    {
-      "name": "메리츠 레버리지 천연가스 선물 ETN(H)",
-      "price": "7,970",
-      "change_percent": "+12.02%",
-      "pct": 12.02
+      "price": "13,395",
+      "change_percent": "+12.05%",
+      "pct": 12.05
     },
     {
       "name": "하나 레버리지 천연가스 선물 ETN(H)",
@@ -2980,123 +2989,123 @@
   ],
   "top_losers": [
     {
-      "name": "한진칼",
-      "price": "218,500",
-      "change_percent": "-18.16%",
-      "pct": 18.16
-    },
-    {
       "name": "영진약품",
-      "price": "611",
-      "change_percent": "-17.10%",
-      "pct": 17.1
+      "price": "602",
+      "change_percent": "-18.32%",
+      "pct": 18.32
     },
     {
       "name": "동양2우B",
-      "price": "1,850",
-      "change_percent": "-20.60%",
-      "pct": 20.6
+      "price": "1,918",
+      "change_percent": "-17.68%",
+      "pct": 17.68
+    },
+    {
+      "name": "한진칼",
+      "price": "222,000",
+      "change_percent": "-16.85%",
+      "pct": 16.85
     },
     {
       "name": "대원전선우",
-      "price": "10,400",
-      "change_percent": "-12.68%",
-      "pct": 12.68
+      "price": "10,160",
+      "change_percent": "-14.69%",
+      "pct": 14.69
     },
     {
-      "name": "한진칼우",
-      "price": "88,200",
-      "change_percent": "-12.67%",
-      "pct": 12.67
+      "name": "한투 인버스2X천연가스선물 ETN B",
+      "price": "9,115",
+      "change_percent": "-11.38%",
+      "pct": 11.38
     }
   ],
   "sector_performance": [
     {
       "name": "비철금속",
-      "change_value": "+4.66%",
-      "pct": 4.66
+      "change_value": "+3.98%",
+      "pct": 3.98
     },
     {
-      "name": "소프트웨어",
-      "change_value": "+2.59%",
-      "pct": 2.59
+      "name": "도로와철도운송",
+      "change_value": "+2.61%",
+      "pct": 2.61
     },
     {
       "name": "가정용기기와용품",
-      "change_value": "+2.54%",
-      "pct": 2.54
+      "change_value": "+2.35%",
+      "pct": 2.35
     },
     {
-      "name": "반도체와반도체장비",
-      "change_value": "+2.36%",
-      "pct": 2.36
+      "name": "다각화된통신서비스",
+      "change_value": "+2.16%",
+      "pct": 2.16
     },
     {
-      "name": "석유와가스",
-      "change_value": "+2.19%",
-      "pct": 2.19
+      "name": "무역회사와판매업체",
+      "change_value": "+1.31%",
+      "pct": 1.31
     }
   ],
   "sector_heatmap": [
     {
       "name": "비철금속",
-      "change_value": "+4.66%",
-      "pct": 4.66
+      "change_value": "+3.98%",
+      "pct": 3.98
     },
     {
-      "name": "소프트웨어",
-      "change_value": "+2.59%",
-      "pct": 2.59
+      "name": "도로와철도운송",
+      "change_value": "+2.61%",
+      "pct": 2.61
     },
     {
       "name": "가정용기기와용품",
-      "change_value": "+2.54%",
-      "pct": 2.54
+      "change_value": "+2.35%",
+      "pct": 2.35
     },
     {
-      "name": "반도체와반도체장비",
-      "change_value": "+2.36%",
-      "pct": 2.36
-    },
-    {
-      "name": "석유와가스",
-      "change_value": "+2.19%",
-      "pct": 2.19
+      "name": "다각화된통신서비스",
+      "change_value": "+2.16%",
+      "pct": 2.16
     },
     {
       "name": "무역회사와판매업체",
-      "change_value": "+2.08%",
-      "pct": 2.08
+      "change_value": "+1.31%",
+      "pct": 1.31
     },
     {
-      "name": "판매업체",
-      "change_value": "-2.51%",
-      "pct": -2.51
+      "name": "전문소매",
+      "change_value": "+1.00%",
+      "pct": 1.0
     },
     {
-      "name": "인터넷과카탈로그소매",
-      "change_value": "-2.64%",
-      "pct": -2.64
+      "name": "전자제품",
+      "change_value": "-4.15%",
+      "pct": -4.15
     },
     {
       "name": "건강관리기술",
-      "change_value": "-3.31%",
-      "pct": -3.31
+      "change_value": "-4.38%",
+      "pct": -4.38
     },
     {
       "name": "디스플레이패널",
-      "change_value": "-3.38%",
-      "pct": -3.38
+      "change_value": "-4.74%",
+      "pct": -4.74
+    },
+    {
+      "name": "전기장비",
+      "change_value": "-5.23%",
+      "pct": -5.23
     },
     {
       "name": "기계",
-      "change_value": "-3.91%",
-      "pct": -3.91
+      "change_value": "-5.54%",
+      "pct": -5.54
     },
     {
       "name": "항공사",
-      "change_value": "-8.73%",
-      "pct": -8.73
+      "change_value": "-8.75%",
+      "pct": -8.75
     }
   ],
   "article_counts": {
