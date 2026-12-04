@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 07:15:54",
+  "updated_at": "2026-12-05 07:31:01",
   "indices": [
     {
       "name": "코스피",
@@ -34,14 +34,14 @@
       "value": "24,186.78",
       "change_percent": "▼2.37%",
       "direction": "down",
-      "as_of": "2026-12-04 17:15:45"
+      "as_of": "2026-12-04 17:15:59"
     },
     {
       "name": "나스닥100",
       "value": "26,895.39",
       "change_percent": "▼2.59%",
       "direction": "down",
-      "as_of": "2026-12-04 17:15:47"
+      "as_of": "2026-12-04 17:15:59"
     },
     {
       "name": "S&P500",
@@ -122,17 +122,17 @@
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "66,026,000",
-      "change_percent": "▼8.20%",
+      "value": "65,964,000",
+      "change_percent": "▼8.28%",
       "direction": "down",
-      "as_of": "2026-12-05 07:15:53"
+      "as_of": "2026-12-05 07:31:00"
     },
     {
       "name": "이더리움(원/코인)",
-      "value": "2,061,000",
-      "change_percent": "▼6.10%",
+      "value": "2,056,000",
+      "change_percent": "▼6.33%",
       "direction": "down",
-      "as_of": "2026-12-05 07:15:52"
+      "as_of": "2026-12-05 07:31:01"
     }
   ],
   "news_categories": [
@@ -390,8 +390,16 @@
       "category": "해외증시",
       "items": [
         {
-          "press_name": "한국경제",
+          "press_name": "연합뉴스",
           "rank": 1,
+          "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+          "link": "https://n.news.naver.com/mnews/article/001/0016481920?sid=101258403",
+          "upload_time": "20261205072527",
+          "published_at": "2026-12-05T07:25:27+09:00"
+        },
+        {
+          "press_name": "한국경제",
+          "rank": 2,
           "title": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
           "link": "https://n.news.naver.com/mnews/article/015/0005362260?sid=101258403",
           "upload_time": "20261205070913",
@@ -399,7 +407,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 2,
+          "rank": 3,
           "title": "\"AI 거품, 꺼지는 중\" 나스닥 2.4%↓…산타랠리 기대 '흔들'[월스트리트in]",
           "link": "https://n.news.naver.com/mnews/article/018/0006420610?sid=101258403",
           "upload_time": "20261205070411",
@@ -407,7 +415,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 3,
+          "rank": 4,
           "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓",
           "link": "https://n.news.naver.com/mnews/article/001/0016481878?sid=101258403",
           "upload_time": "20261205061452",
@@ -415,7 +423,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 4,
+          "rank": 5,
           "title": "[속보]엔비디아·오픈AI 악재에 나스닥 2.4%↓…비트코인 5만달러 붕괴",
           "link": "https://n.news.naver.com/mnews/article/018/0006420600?sid=101258403",
           "upload_time": "20261205060710",
@@ -423,7 +431,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 5,
+          "rank": 6,
           "title": "엔비디아, 분기보고서 제출 마감시한 넘길듯…주가 7%대 급락",
           "link": "https://n.news.naver.com/mnews/article/001/0016481857?sid=101258403",
           "upload_time": "20261205050009",
@@ -431,7 +439,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 6,
+          "rank": 7,
           "title": "\"고용 감소에도 12월 금리 올린다\"…두 차례 추가 인상 가능성은 약화 [Fed 워치]",
           "link": "https://n.news.naver.com/mnews/article/015/0005362250?sid=101258403",
           "upload_time": "20261205010513",
@@ -439,7 +447,7 @@
         },
         {
           "press_name": "한국경제TV",
-          "rank": 7,
+          "rank": 8,
           "title": "\"SK하이닉스, 미 뉴욕 낸드공장 계획 철회\"",
           "link": "https://n.news.naver.com/mnews/article/215/0001275087?sid=101258403",
           "upload_time": "20261204235632",
@@ -447,7 +455,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 8,
+          "rank": 9,
           "title": "美 11월 고용 6000명 줄었다…'예상치 크게 하회'",
           "link": "https://n.news.naver.com/mnews/article/015/0005362230?sid=101258403",
           "upload_time": "20261204223709",
@@ -455,7 +463,7 @@
         },
         {
           "press_name": "매일경제",
-          "rank": 9,
+          "rank": 10,
           "title": "버핏도 처음엔 ‘싼 주식’만 찾았다…우리가 몰랐던 ‘투자의 전설’ [버핏100]",
           "link": "https://n.news.naver.com/mnews/article/009/0005773648?sid=101258403",
           "upload_time": "20261204204211",
@@ -463,7 +471,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 10,
+          "rank": 11,
           "title": "日 키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진",
           "link": "https://n.news.naver.com/mnews/article/015/0005362198?sid=101258403",
           "upload_time": "20261204185612",
@@ -471,7 +479,7 @@
         },
         {
           "press_name": "한국경제TV",
-          "rank": 11,
+          "rank": 12,
           "title": "주가 50% 뛰고도 저평가라는데…외국인들 떠나는 이유",
           "link": "https://n.news.naver.com/mnews/article/215/0001275066?sid=101258403",
           "upload_time": "20261204183000",
@@ -479,7 +487,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 12,
+          "rank": 13,
           "title": "오픈AI, 매출 두 달째 제자리…또 암초 만난 ‘AI 투심’",
           "link": "https://n.news.naver.com/mnews/article/011/0004689593?sid=101258403",
           "upload_time": "20261204181012",
@@ -487,7 +495,7 @@
         },
         {
           "press_name": "매일경제",
-          "rank": 13,
+          "rank": 14,
           "title": "테일러메이드 '일단' 3.8조원에 팔린다",
           "link": "https://n.news.naver.com/mnews/article/009/0005773560?sid=101258403",
           "upload_time": "20261204174113",
@@ -495,19 +503,11 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 14,
+          "rank": 15,
           "title": "버핏이 살린 월가 은행들…버크셔 뭉칫돈 493조원 어디로?",
           "link": "https://n.news.naver.com/mnews/article/018/0006420451?sid=101258403",
           "upload_time": "20261204161510",
           "published_at": "2026-12-04T16:15:10+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 15,
-          "title": "\"2000년대 파산 빗댔다\"…'빅쇼트' 버리가 경고한 '이 회사'",
-          "link": "https://n.news.naver.com/mnews/article/018/0006420447?sid=101258403",
-          "upload_time": "20261204161217",
-          "published_at": "2026-12-04T16:12:17+09:00"
         }
       ]
     },
@@ -839,7 +839,7 @@
       ]
     }
   ],
-  "ai_commentary": "오픈AI의 경영 리스크와 관련된 악재가 시장의 투자 심리를 위축시키며 삼성전자를 비롯한 대형 반도체주를 중심으로 지수가 급락했다. 전반적인 폭락장 속에서 테마주들 사이에서도 주가 변동성이 확대되며 종목별로 희비가 엇갈렸다.",
+  "ai_commentary": "오픈AI 관련 악재가 시장에 반영되면서 삼성전자와 SK하이닉스를 비롯한 주요 종목들이 큰 폭으로 하락했다. 이로 인해 투자 심리가 위축되며 코스피와 코스닥 지수가 동반 급락했다.",
   "top_gainers": [
     {
       "name": "부산산업",
