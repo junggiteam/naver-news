@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07 12:01:20",
+  "updated_at": "2026-12-07 12:31:05",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": 0.82,
-    "kosdaq_change": 0.37,
-    "kospi_value": 5284.61,
-    "kosdaq_value": 714.03
+    "kospi_change": 0.77,
+    "kosdaq_change": 0.05,
+    "kospi_value": 5281.77,
+    "kosdaq_value": 711.76
   },
   "heroes": {
     "종합": {
@@ -87,7 +87,7 @@
       "rcept_dt": "20261207",
       "rcept_no": "20261207000055",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000055",
-      "ai_explanation": "기존에 공시한 유상증자 결정 내용에 변경 사항이 생겨 이를 수정하여 다시 보고하는 공시입니다."
+      "ai_explanation": "기존에 발표했던 유상증자 내용 중 일부 사항을 수정하여 다시 공시하는 것입니다."
     },
     {
       "corp_name": "한신공영",
@@ -96,7 +96,7 @@
       "rcept_dt": "20261207",
       "rcept_no": "20261207000015",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000015",
-      "ai_explanation": "주가 안정 및 주주 가치 제고를 위해 자사주를 매입하기로 금융기관과 신탁 계약을 체결하는 것입니다."
+      "ai_explanation": "주가 안정 및 주주 가치 제고를 위해 자사주를 매입하기로 신탁 계약을 체결한 것입니다."
     }
   ],
   "macro_indicators": [
@@ -2958,33 +2958,33 @@
   "top_gainers": [
     {
       "name": "동양2우B",
-      "price": "3,200",
-      "change_percent": "+113.33%",
-      "pct": 113.33
+      "price": "4,000",
+      "change_percent": "+166.67%",
+      "pct": 166.67
     },
     {
-      "name": "GS",
-      "price": "91,800",
-      "change_percent": "+14.75%",
-      "pct": 14.75
+      "name": "한화3우B",
+      "price": "28,450",
+      "change_percent": "+15.65%",
+      "pct": 15.65
+    },
+    {
+      "name": "코오롱",
+      "price": "23,050",
+      "change_percent": "+17.01%",
+      "pct": 17.01
     },
     {
       "name": "DL",
-      "price": "45,450",
-      "change_percent": "+14.20%",
-      "pct": 14.2
+      "price": "46,400",
+      "change_percent": "+16.58%",
+      "pct": 16.58
     },
     {
-      "name": "고려아연",
-      "price": "1,022,000",
-      "change_percent": "+14.19%",
-      "pct": 14.19
-    },
-    {
-      "name": "신한 레버리지 은 선물 ETN(H)",
-      "price": "9,910",
-      "change_percent": "+13.32%",
-      "pct": 13.32
+      "name": "GS",
+      "price": "91,500",
+      "change_percent": "+14.38%",
+      "pct": 14.38
     }
   ],
   "top_losers": [
@@ -2995,10 +2995,16 @@
       "pct": 12.35
     },
     {
-      "name": "미래에셋 인버스 2X 은 선물 ETN B",
-      "price": "3,510",
-      "change_percent": "-11.14%",
-      "pct": 11.14
+      "name": "한투 인버스2X플래티넘선물 ETN",
+      "price": "2,515",
+      "change_percent": "-12.06%",
+      "pct": 12.06
+    },
+    {
+      "name": "삼성 인버스 2X 은 선물 ETN(H)",
+      "price": "71",
+      "change_percent": "-11.25%",
+      "pct": 11.25
     },
     {
       "name": "삼성 인버스 2X 은 선물 ETN",
@@ -3007,105 +3013,99 @@
       "pct": 10.98
     },
     {
-      "name": "한투 인버스2X플래티넘선물 ETN",
-      "price": "2,560",
-      "change_percent": "-10.49%",
-      "pct": 10.49
-    },
-    {
       "name": "메리츠 인버스 2X 은 선물 ETN(H)",
-      "price": "75,350",
-      "change_percent": "-10.30%",
-      "pct": 10.3
+      "price": "74,930",
+      "change_percent": "-10.80%",
+      "pct": 10.8
     }
   ],
   "sector_performance": [
     {
       "name": "비철금속",
-      "change_value": "+11.49%",
-      "pct": 11.49
+      "change_value": "+10.91%",
+      "pct": 10.91
     },
     {
       "name": "석유와가스",
-      "change_value": "+7.11%",
-      "pct": 7.11
-    },
-    {
-      "name": "IT서비스",
-      "change_value": "+6.77%",
-      "pct": 6.77
+      "change_value": "+7.19%",
+      "pct": 7.19
     },
     {
       "name": "복합기업",
-      "change_value": "+6.45%",
-      "pct": 6.45
+      "change_value": "+7.14%",
+      "pct": 7.14
     },
     {
       "name": "소프트웨어",
-      "change_value": "+6.12%",
-      "pct": 6.12
+      "change_value": "+5.93%",
+      "pct": 5.93
+    },
+    {
+      "name": "IT서비스",
+      "change_value": "+5.57%",
+      "pct": 5.57
     }
   ],
   "sector_heatmap": [
     {
       "name": "비철금속",
-      "change_value": "+11.49%",
-      "pct": 11.49
+      "change_value": "+10.91%",
+      "pct": 10.91
     },
     {
       "name": "석유와가스",
-      "change_value": "+7.11%",
-      "pct": 7.11
-    },
-    {
-      "name": "IT서비스",
-      "change_value": "+6.77%",
-      "pct": 6.77
+      "change_value": "+7.19%",
+      "pct": 7.19
     },
     {
       "name": "복합기업",
-      "change_value": "+6.45%",
-      "pct": 6.45
+      "change_value": "+7.14%",
+      "pct": 7.14
     },
     {
       "name": "소프트웨어",
-      "change_value": "+6.12%",
-      "pct": 6.12
+      "change_value": "+5.93%",
+      "pct": 5.93
     },
     {
-      "name": "무선통신서비스",
-      "change_value": "+5.60%",
-      "pct": 5.6
+      "name": "IT서비스",
+      "change_value": "+5.57%",
+      "pct": 5.57
     },
     {
-      "name": "방송과엔터테인먼트",
-      "change_value": "-0.74%",
-      "pct": -0.74
+      "name": "무역회사와판매업체",
+      "change_value": "+5.16%",
+      "pct": 5.16
+    },
+    {
+      "name": "에너지장비및서비스",
+      "change_value": "-0.94%",
+      "pct": -0.94
+    },
+    {
+      "name": "창업투자",
+      "change_value": "-0.99%",
+      "pct": -0.99
     },
     {
       "name": "건강관리업체및서비스",
-      "change_value": "-0.95%",
-      "pct": -0.95
+      "change_value": "-1.04%",
+      "pct": -1.04
     },
     {
-      "name": "가정용품",
-      "change_value": "-0.95%",
-      "pct": -0.95
+      "name": "방송과엔터테인먼트",
+      "change_value": "-1.05%",
+      "pct": -1.05
     },
     {
       "name": "전기제품",
-      "change_value": "-1.03%",
-      "pct": -1.03
-    },
-    {
-      "name": "전문소매",
-      "change_value": "-1.11%",
-      "pct": -1.11
+      "change_value": "-1.49%",
+      "pct": -1.49
     },
     {
       "name": "다각화된소비자서비스",
-      "change_value": "-1.81%",
-      "pct": -1.81
+      "change_value": "-1.96%",
+      "pct": -1.96
     }
   ],
   "article_counts": {
