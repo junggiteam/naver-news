@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07 10:01:14",
+  "updated_at": "2026-12-07 10:31:07",
   "market_mood": {
-    "label": "하락",
-    "emoji": "🟠",
-    "kospi_change": -1.27,
-    "kosdaq_change": -1.14,
-    "kospi_value": 5174.83,
-    "kosdaq_value": 703.27
+    "label": "보합",
+    "emoji": "⚪",
+    "kospi_change": -0.87,
+    "kosdaq_change": -0.53,
+    "kospi_value": 5195.85,
+    "kosdaq_value": 707.63
   },
   "heroes": {
     "종합": {
@@ -87,7 +87,7 @@
       "rcept_dt": "20261207",
       "rcept_no": "20261207000015",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000015",
-      "ai_explanation": "회사가 주가 안정 및 주주 가치 제고를 위해 신탁 계약을 통해 자사주를 매입하기로 결정했다는 의미입니다."
+      "ai_explanation": "회사가 주가 안정 및 주주 가치 제고를 목적으로 신탁 기관에 맡겨 자사주를 매입하기로 결정함."
     }
   ],
   "macro_indicators": [
@@ -2949,124 +2949,134 @@
   "top_gainers": [
     {
       "name": "동양2우B",
-      "price": "2,200",
-      "change_percent": "+46.67%",
-      "pct": 46.67
+      "price": "2,400",
+      "change_percent": "+60.00%",
+      "pct": 60.0
+    },
+    {
+      "name": "인디에프",
+      "price": "3,545",
+      "change_percent": "+17.00%",
+      "pct": 17.0
+    },
+    {
+      "name": "삼성 레버리지 은 선물 ETN(H)",
+      "price": "16,450",
+      "change_percent": "+13.96%",
+      "pct": 13.96
     },
     {
       "name": "메리츠 레버리지 은 선물 ETN(H)",
-      "price": "4,110",
-      "change_percent": "+17.60%",
-      "pct": 17.6
-    },
-    {
-      "name": "KB 레버리지 은 선물 ETN",
-      "price": "3,820",
-      "change_percent": "+16.64%",
-      "pct": 16.64
-    },
-    {
-      "name": "신한 레버리지 은 선물 ETN(H)",
-      "price": "10,150",
-      "change_percent": "+16.07%",
-      "pct": 16.07
+      "price": "3,980",
+      "change_percent": "+13.88%",
+      "pct": 13.88
     },
     {
       "name": "미래에셋 레버리지 은 선물 ETN B",
-      "price": "13,880",
-      "change_percent": "+15.76%",
-      "pct": 15.76
+      "price": "13,625",
+      "change_percent": "+13.64%",
+      "pct": 13.64
     }
   ],
   "top_losers": [
     {
-      "name": "한투 인버스2X은선물 ETN",
-      "price": "66,045",
-      "change_percent": "-14.80%",
-      "pct": 14.8
-    },
-    {
       "name": "삼성 인버스 2X 은 선물 ETN(H)",
-      "price": "69",
-      "change_percent": "-13.75%",
-      "pct": 13.75
+      "price": "70",
+      "change_percent": "-12.50%",
+      "pct": 12.5
     },
     {
-      "name": "신한 인버스 2X 은 선물 ETN(H)",
-      "price": "100",
-      "change_percent": "-13.04%",
-      "pct": 13.04
-    },
-    {
-      "name": "삼성 인버스 2X 은 선물 ETN",
-      "price": "68,020",
-      "change_percent": "-13.02%",
-      "pct": 13.02
+      "name": "한투 인버스2X은선물 ETN",
+      "price": "67,945",
+      "change_percent": "-12.35%",
+      "pct": 12.35
     },
     {
       "name": "미래에셋 인버스 2X 은 선물 ETN B",
-      "price": "3,445",
-      "change_percent": "-12.78%",
-      "pct": 12.78
+      "price": "3,475",
+      "change_percent": "-12.03%",
+      "pct": 12.03
+    },
+    {
+      "name": "KB 인버스 2X 은 선물 ETN",
+      "price": "69,065",
+      "change_percent": "-11.10%",
+      "pct": 11.1
+    },
+    {
+      "name": "삼성 인버스 2X 은 선물 ETN",
+      "price": "69,435",
+      "change_percent": "-11.21%",
+      "pct": 11.21
     }
   ],
   "sector_performance": [
     {
-      "name": "비철금속",
-      "change_value": "+4.06%",
-      "pct": 4.06
+      "name": "소프트웨어",
+      "change_value": "+8.17%",
+      "pct": 8.17
     },
     {
-      "name": "소프트웨어",
-      "change_value": "+3.97%",
-      "pct": 3.97
+      "name": "비철금속",
+      "change_value": "+6.96%",
+      "pct": 6.96
     },
     {
       "name": "IT서비스",
-      "change_value": "+3.11%",
-      "pct": 3.11
-    },
-    {
-      "name": "인터넷과카탈로그소매",
-      "change_value": "+2.81%",
-      "pct": 2.81
+      "change_value": "+6.44%",
+      "pct": 6.44
     },
     {
       "name": "무선통신서비스",
+      "change_value": "+4.17%",
+      "pct": 4.17
+    },
+    {
+      "name": "인터넷과카탈로그소매",
       "change_value": "+2.59%",
       "pct": 2.59
     }
   ],
   "sector_heatmap": [
     {
-      "name": "비철금속",
-      "change_value": "+4.06%",
-      "pct": 4.06
+      "name": "소프트웨어",
+      "change_value": "+8.17%",
+      "pct": 8.17
     },
     {
-      "name": "소프트웨어",
-      "change_value": "+3.97%",
-      "pct": 3.97
+      "name": "비철금속",
+      "change_value": "+6.96%",
+      "pct": 6.96
     },
     {
       "name": "IT서비스",
-      "change_value": "+3.11%",
-      "pct": 3.11
-    },
-    {
-      "name": "인터넷과카탈로그소매",
-      "change_value": "+2.81%",
-      "pct": 2.81
+      "change_value": "+6.44%",
+      "pct": 6.44
     },
     {
       "name": "무선통신서비스",
+      "change_value": "+4.17%",
+      "pct": 4.17
+    },
+    {
+      "name": "인터넷과카탈로그소매",
       "change_value": "+2.59%",
       "pct": 2.59
     },
     {
-      "name": "해운사",
-      "change_value": "+2.38%",
-      "pct": 2.38
+      "name": "사무용전자제품",
+      "change_value": "+2.54%",
+      "pct": 2.54
+    },
+    {
+      "name": "우주항공과국방",
+      "change_value": "-1.77%",
+      "pct": -1.77
+    },
+    {
+      "name": "건강관리업체및서비스",
+      "change_value": "-1.93%",
+      "pct": -1.93
     },
     {
       "name": "생명보험",
@@ -3074,36 +3084,26 @@
       "pct": -1.94
     },
     {
-      "name": "증권",
-      "change_value": "-2.04%",
-      "pct": -2.04
+      "name": "에너지장비및서비스",
+      "change_value": "-1.99%",
+      "pct": -1.99
     },
     {
-      "name": "반도체와반도체장비",
-      "change_value": "-2.08%",
-      "pct": -2.08
-    },
-    {
-      "name": "건강관리업체및서비스",
-      "change_value": "-2.08%",
-      "pct": -2.08
+      "name": "전기제품",
+      "change_value": "-2.02%",
+      "pct": -2.02
     },
     {
       "name": "다각화된소비자서비스",
-      "change_value": "-2.27%",
-      "pct": -2.27
-    },
-    {
-      "name": "에너지장비및서비스",
-      "change_value": "-2.45%",
-      "pct": -2.45
+      "change_value": "-2.42%",
+      "pct": -2.42
     }
   ],
   "article_counts": {
     "종합": 390,
     "경제": 30,
     "부동산": 30,
-    "증권": 56
+    "증권": 60
   },
   "article_count_trend": {
     "종합": {
@@ -3125,9 +3125,9 @@
       "surge": false
     },
     "증권": {
-      "today": 56,
+      "today": 60,
       "yesterday": 55,
-      "change_pct": 1.8,
+      "change_pct": 9.1,
       "surge": false
     }
   }
