@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08 07:56:16",
+  "updated_at": "2026-12-08 08:15:59",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": -0.34,
-    "kosdaq_change": -0.58,
+    "kospi_change": 0.0,
+    "kosdaq_change": 0.0,
     "kospi_value": 5223.94,
     "kosdaq_value": 707.27
   },
@@ -96,7 +96,7 @@
       "rcept_dt": "20261208",
       "rcept_no": "20261207000460",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000460",
-      "ai_explanation": "회사가 발행한 전환사채 관련 첨부 서류를 수정하여 공시함."
+      "ai_explanation": "회사가 발행한 전환사채 관련 첨부 서류의 내용을 정정하여 공시함."
     }
   ],
   "macro_indicators": [
@@ -2965,157 +2965,95 @@
     "holiday": "한국천문연구원 특일정보 API 실시간 연동",
     "labor": "일반 규정 기준 안내 (공식 오픈 API 없음)"
   },
-  "top_gainers": [
-    {
-      "name": "동양2우B",
-      "price": "3,025",
-      "change_percent": "+101.67%",
-      "pct": 101.67
-    },
-    {
-      "name": "DL",
-      "price": "47,150",
-      "change_percent": "+18.47%",
-      "pct": 18.47
-    },
-    {
-      "name": "다올투자증권",
-      "price": "4,385",
-      "change_percent": "+16.47%",
-      "pct": 16.47
-    },
-    {
-      "name": "롯데지주",
-      "price": "25,900",
-      "change_percent": "+16.14%",
-      "pct": 16.14
-    },
-    {
-      "name": "제주항공",
-      "price": "9,550",
-      "change_percent": "+15.06%",
-      "pct": 15.06
-    }
-  ],
-  "top_losers": [
-    {
-      "name": "한투 인버스2X은선물 ETN",
-      "price": "67,945",
-      "change_percent": "-12.35%",
-      "pct": 12.35
-    },
-    {
-      "name": "삼성 인버스 2X 은 선물 ETN",
-      "price": "69,640",
-      "change_percent": "-10.95%",
-      "pct": 10.95
-    },
-    {
-      "name": "한투 인버스2X플래티넘선물 ETN",
-      "price": "2,550",
-      "change_percent": "-10.84%",
-      "pct": 10.84
-    },
-    {
-      "name": "미래에셋 인버스 2X 은 선물 ETN B",
-      "price": "3,540",
-      "change_percent": "-10.38%",
-      "pct": 10.38
-    },
-    {
-      "name": "삼성 인버스 2X 은 선물 ETN(H)",
-      "price": "72",
-      "change_percent": "-10.00%",
-      "pct": 10.0
-    }
-  ],
+  "top_gainers": [],
+  "top_losers": [],
   "sector_performance": [
     {
-      "name": "소프트웨어",
-      "change_value": "+11.79%",
-      "pct": 11.79
+      "name": "음료",
+      "change_value": "+0.00%",
+      "pct": 0.0
     },
     {
-      "name": "비철금속",
-      "change_value": "+11.62%",
-      "pct": 11.62
+      "name": "종이와목재",
+      "change_value": "+0.00%",
+      "pct": 0.0
     },
     {
-      "name": "IT서비스",
-      "change_value": "+6.03%",
-      "pct": 6.03
+      "name": "호텔,레스토랑,레저",
+      "change_value": "+0.00%",
+      "pct": 0.0
     },
     {
-      "name": "석유와가스",
-      "change_value": "+5.89%",
-      "pct": 5.89
+      "name": "건강관리업체및서비스",
+      "change_value": "+0.00%",
+      "pct": 0.0
     },
     {
-      "name": "복합기업",
-      "change_value": "+5.58%",
-      "pct": 5.58
+      "name": "손해보험",
+      "change_value": "+0.00%",
+      "pct": 0.0
     }
   ],
   "sector_heatmap": [
     {
-      "name": "소프트웨어",
-      "change_value": "+11.79%",
-      "pct": 11.79
+      "name": "음료",
+      "change_value": "+0.00%",
+      "pct": 0.0
     },
     {
-      "name": "비철금속",
-      "change_value": "+11.62%",
-      "pct": 11.62
+      "name": "종이와목재",
+      "change_value": "+0.00%",
+      "pct": 0.0
     },
     {
-      "name": "IT서비스",
-      "change_value": "+6.03%",
-      "pct": 6.03
+      "name": "호텔,레스토랑,레저",
+      "change_value": "+0.00%",
+      "pct": 0.0
     },
     {
-      "name": "석유와가스",
-      "change_value": "+5.89%",
-      "pct": 5.89
+      "name": "건강관리업체및서비스",
+      "change_value": "+0.00%",
+      "pct": 0.0
     },
     {
-      "name": "복합기업",
-      "change_value": "+5.58%",
-      "pct": 5.58
+      "name": "손해보험",
+      "change_value": "+0.00%",
+      "pct": 0.0
     },
     {
-      "name": "해운사",
-      "change_value": "+5.46%",
-      "pct": 5.46
-    },
-    {
-      "name": "전기제품",
-      "change_value": "-1.37%",
-      "pct": -1.37
-    },
-    {
-      "name": "전문소매",
-      "change_value": "-1.45%",
-      "pct": -1.45
-    },
-    {
-      "name": "에너지장비및서비스",
-      "change_value": "-1.58%",
-      "pct": -1.58
-    },
-    {
-      "name": "창업투자",
-      "change_value": "-1.70%",
-      "pct": -1.7
-    },
-    {
-      "name": "반도체와반도체장비",
-      "change_value": "-1.76%",
-      "pct": -1.76
+      "name": "출판",
+      "change_value": "+0.00%",
+      "pct": 0.0
     },
     {
       "name": "생물공학",
-      "change_value": "-1.84%",
-      "pct": -1.84
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "방송과엔터테인먼트",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "우주항공과국방",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "전기제품",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "전자장비와기기",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "건강관리장비와용품",
+      "change_value": "+0.00%",
+      "pct": 0.0
     }
   ],
   "article_counts": {
