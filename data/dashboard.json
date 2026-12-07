@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07 09:31:05",
+  "updated_at": "2026-12-07 10:01:14",
   "market_mood": {
-    "label": "보합",
-    "emoji": "⚪",
-    "kospi_change": -0.15,
-    "kosdaq_change": 0.34,
-    "kospi_value": 5233.75,
-    "kosdaq_value": 713.79
+    "label": "하락",
+    "emoji": "🟠",
+    "kospi_change": -1.27,
+    "kosdaq_change": -1.14,
+    "kospi_value": 5174.83,
+    "kosdaq_value": 703.27
   },
   "heroes": {
     "종합": {
@@ -79,7 +79,17 @@
     "기업 주주환원",
     "AI 기술 투자"
   ],
-  "dart_filings": [],
+  "dart_filings": [
+    {
+      "corp_name": "한신공영",
+      "corp_code": "00162063",
+      "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+      "rcept_dt": "20261207",
+      "rcept_no": "20261207000015",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000015",
+      "ai_explanation": "회사가 주가 안정 및 주주 가치 제고를 위해 신탁 계약을 통해 자사주를 매입하기로 결정했다는 의미입니다."
+    }
+  ],
   "macro_indicators": [
     {
       "class": "시장금리",
@@ -2938,162 +2948,162 @@
   },
   "top_gainers": [
     {
+      "name": "동양2우B",
+      "price": "2,200",
+      "change_percent": "+46.67%",
+      "pct": 46.67
+    },
+    {
       "name": "메리츠 레버리지 은 선물 ETN(H)",
-      "price": "4,155",
-      "change_percent": "+18.88%",
-      "pct": 18.88
-    },
-    {
-      "name": "삼성 레버리지 은 선물 ETN(H)",
-      "price": "17,080",
-      "change_percent": "+18.32%",
-      "pct": 18.32
-    },
-    {
-      "name": "미래에셋 레버리지 은 선물 ETN B",
-      "price": "14,200",
-      "change_percent": "+18.43%",
-      "pct": 18.43
-    },
-    {
-      "name": "신한 레버리지 은 선물 ETN(H)",
-      "price": "10,280",
-      "change_percent": "+17.55%",
-      "pct": 17.55
+      "price": "4,110",
+      "change_percent": "+17.60%",
+      "pct": 17.6
     },
     {
       "name": "KB 레버리지 은 선물 ETN",
-      "price": "3,835",
-      "change_percent": "+17.10%",
-      "pct": 17.1
+      "price": "3,820",
+      "change_percent": "+16.64%",
+      "pct": 16.64
+    },
+    {
+      "name": "신한 레버리지 은 선물 ETN(H)",
+      "price": "10,150",
+      "change_percent": "+16.07%",
+      "pct": 16.07
+    },
+    {
+      "name": "미래에셋 레버리지 은 선물 ETN B",
+      "price": "13,880",
+      "change_percent": "+15.76%",
+      "pct": 15.76
     }
   ],
   "top_losers": [
-    {
-      "name": "미래에셋 인버스 2X 은 선물 ETN B",
-      "price": "3,350",
-      "change_percent": "-15.19%",
-      "pct": 15.19
-    },
-    {
-      "name": "삼성 인버스 2X 은 선물 ETN",
-      "price": "66,350",
-      "change_percent": "-15.16%",
-      "pct": 15.16
-    },
-    {
-      "name": "메리츠 인버스 2X 은 선물 ETN(H)",
-      "price": "71,290",
-      "change_percent": "-15.14%",
-      "pct": 15.14
-    },
-    {
-      "name": "삼성 인버스 2X 은 선물 ETN(H)",
-      "price": "68",
-      "change_percent": "-15.00%",
-      "pct": 15.0
-    },
     {
       "name": "한투 인버스2X은선물 ETN",
       "price": "66,045",
       "change_percent": "-14.80%",
       "pct": 14.8
+    },
+    {
+      "name": "삼성 인버스 2X 은 선물 ETN(H)",
+      "price": "69",
+      "change_percent": "-13.75%",
+      "pct": 13.75
+    },
+    {
+      "name": "신한 인버스 2X 은 선물 ETN(H)",
+      "price": "100",
+      "change_percent": "-13.04%",
+      "pct": 13.04
+    },
+    {
+      "name": "삼성 인버스 2X 은 선물 ETN",
+      "price": "68,020",
+      "change_percent": "-13.02%",
+      "pct": 13.02
+    },
+    {
+      "name": "미래에셋 인버스 2X 은 선물 ETN B",
+      "price": "3,445",
+      "change_percent": "-12.78%",
+      "pct": 12.78
     }
   ],
   "sector_performance": [
     {
-      "name": "IT서비스",
-      "change_value": "+5.02%",
-      "pct": 5.02
-    },
-    {
       "name": "비철금속",
-      "change_value": "+4.98%",
-      "pct": 4.98
-    },
-    {
-      "name": "무선통신서비스",
-      "change_value": "+4.37%",
-      "pct": 4.37
+      "change_value": "+4.06%",
+      "pct": 4.06
     },
     {
       "name": "소프트웨어",
-      "change_value": "+3.94%",
-      "pct": 3.94
+      "change_value": "+3.97%",
+      "pct": 3.97
+    },
+    {
+      "name": "IT서비스",
+      "change_value": "+3.11%",
+      "pct": 3.11
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "+3.62%",
-      "pct": 3.62
+      "change_value": "+2.81%",
+      "pct": 2.81
+    },
+    {
+      "name": "무선통신서비스",
+      "change_value": "+2.59%",
+      "pct": 2.59
     }
   ],
   "sector_heatmap": [
     {
-      "name": "IT서비스",
-      "change_value": "+5.02%",
-      "pct": 5.02
-    },
-    {
       "name": "비철금속",
-      "change_value": "+4.98%",
-      "pct": 4.98
-    },
-    {
-      "name": "무선통신서비스",
-      "change_value": "+4.37%",
-      "pct": 4.37
+      "change_value": "+4.06%",
+      "pct": 4.06
     },
     {
       "name": "소프트웨어",
-      "change_value": "+3.94%",
-      "pct": 3.94
+      "change_value": "+3.97%",
+      "pct": 3.97
+    },
+    {
+      "name": "IT서비스",
+      "change_value": "+3.11%",
+      "pct": 3.11
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "+3.62%",
-      "pct": 3.62
+      "change_value": "+2.81%",
+      "pct": 2.81
     },
     {
-      "name": "사무용전자제품",
-      "change_value": "+2.78%",
-      "pct": 2.78
+      "name": "무선통신서비스",
+      "change_value": "+2.59%",
+      "pct": 2.59
     },
     {
-      "name": "건강관리업체및서비스",
-      "change_value": "-0.83%",
-      "pct": -0.83
+      "name": "해운사",
+      "change_value": "+2.38%",
+      "pct": 2.38
     },
     {
-      "name": "반도체와반도체장비",
-      "change_value": "-0.96%",
-      "pct": -0.96
+      "name": "생명보험",
+      "change_value": "-1.94%",
+      "pct": -1.94
     },
     {
       "name": "증권",
-      "change_value": "-0.99%",
-      "pct": -0.99
+      "change_value": "-2.04%",
+      "pct": -2.04
     },
     {
-      "name": "에너지장비및서비스",
-      "change_value": "-1.16%",
-      "pct": -1.16
+      "name": "반도체와반도체장비",
+      "change_value": "-2.08%",
+      "pct": -2.08
     },
     {
-      "name": "전문소매",
-      "change_value": "-1.22%",
-      "pct": -1.22
+      "name": "건강관리업체및서비스",
+      "change_value": "-2.08%",
+      "pct": -2.08
     },
     {
       "name": "다각화된소비자서비스",
-      "change_value": "-1.96%",
-      "pct": -1.96
+      "change_value": "-2.27%",
+      "pct": -2.27
+    },
+    {
+      "name": "에너지장비및서비스",
+      "change_value": "-2.45%",
+      "pct": -2.45
     }
   ],
   "article_counts": {
     "종합": 390,
     "경제": 30,
     "부동산": 30,
-    "증권": 54
+    "증권": 56
   },
   "article_count_trend": {
     "종합": {
@@ -3115,9 +3125,9 @@
       "surge": false
     },
     "증권": {
-      "today": 54,
+      "today": 56,
       "yesterday": 55,
-      "change_pct": -1.8,
+      "change_pct": 1.8,
       "surge": false
     }
   }
