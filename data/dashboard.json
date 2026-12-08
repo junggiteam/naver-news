@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-08 11:02:47",
+  "updated_at": "2026-12-08 11:31:29",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": 0.16,
-    "kosdaq_change": -0.23,
-    "kospi_value": 5232.14,
-    "kosdaq_value": 705.63
+    "kospi_change": 0.83,
+    "kosdaq_change": 0.36,
+    "kospi_value": 5267.22,
+    "kosdaq_value": 709.83
   },
   "heroes": {
     "종합": {
@@ -80,13 +80,31 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "케이피항공산업",
+      "corp_code": "01101254",
+      "report_nm": "주요사항보고서(무상증자결정)",
+      "rcept_dt": "20261208",
+      "rcept_no": "20261208000082",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000082",
+      "ai_explanation": "주주들에게 대가 없이 주식을 추가로 배정하여 자본금을 늘리는 결정입니다."
+    },
+    {
+      "corp_name": "WISCOM",
+      "corp_code": "00142865",
+      "report_nm": "주요사항보고서(자기주식취득신탁계약해지결정)",
+      "rcept_dt": "20261208",
+      "rcept_no": "20261208000081",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000081",
+      "ai_explanation": "회사가 자사주를 사들이기 위해 맺었던 신탁 계약을 종료하는 결정입니다."
+    },
+    {
       "corp_name": "파이온엑스",
       "corp_code": "00781202",
       "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
       "rcept_dt": "20261208",
       "rcept_no": "20261208000041",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000041",
-      "ai_explanation": "기존에 발표한 유상증자 계획의 내용을 일부 수정하여 다시 공시함."
+      "ai_explanation": "주주 등으로부터 자금을 조달하기 위해 신주를 발행하는 공시를 정정한 것입니다."
     },
     {
       "corp_name": "육일씨엔에쓰",
@@ -95,7 +113,7 @@
       "rcept_dt": "20261208",
       "rcept_no": "20261207000461",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000461",
-      "ai_explanation": "기존에 발표한 전환사채 발행 계획의 내용을 일부 수정하여 다시 공시함."
+      "ai_explanation": "주식으로 전환할 수 있는 권리가 부여된 채권을 발행하는 공시를 정정한 것입니다."
     },
     {
       "corp_name": "롤링스톤",
@@ -104,7 +122,7 @@
       "rcept_dt": "20261208",
       "rcept_no": "20261207000460",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000460",
-      "ai_explanation": "기존에 제출한 전환사채 발행 관련 첨부 서류의 내용을 수정하여 다시 공시함."
+      "ai_explanation": "주식으로 전환 가능한 채권 발행 관련 첨부 서류의 오류를 정정한 것입니다."
     }
   ],
   "macro_indicators": [
@@ -2976,15 +2994,15 @@
   "top_gainers": [
     {
       "name": "동양2우B",
-      "price": "6,020",
-      "change_percent": "+99.01%",
-      "pct": 99.01
+      "price": "5,800",
+      "change_percent": "+91.74%",
+      "pct": 91.74
     },
     {
       "name": "STX그린로지스",
-      "price": "1,982",
-      "change_percent": "+28.04%",
-      "pct": 28.04
+      "price": "1,997",
+      "change_percent": "+29.01%",
+      "pct": 29.01
     },
     {
       "name": "서연",
@@ -2993,137 +3011,137 @@
       "pct": 16.61
     },
     {
-      "name": "디아이씨",
-      "price": "5,070",
-      "change_percent": "+13.42%",
-      "pct": 13.42
+      "name": "KODEX 2차전지산업레버리지",
+      "price": "714",
+      "change_percent": "+13.69%",
+      "pct": 13.69
     },
     {
-      "name": "DL",
-      "price": "52,100",
-      "change_percent": "+12.04%",
-      "pct": 12.04
+      "name": "디아이씨",
+      "price": "5,080",
+      "change_percent": "+13.65%",
+      "pct": 13.65
     }
   ],
   "top_losers": [
     {
-      "name": "한미약품",
-      "price": "435,500",
-      "change_percent": "-9.46%",
-      "pct": 9.46
-    },
-    {
       "name": "한진칼",
-      "price": "193,700",
-      "change_percent": "-9.27%",
-      "pct": 9.27
+      "price": "190,600",
+      "change_percent": "-10.73%",
+      "pct": 10.73
     },
     {
-      "name": "한미사이언스",
-      "price": "52,400",
-      "change_percent": "-8.87%",
-      "pct": 8.87
+      "name": "이리츠코크렙",
+      "price": "2,510",
+      "change_percent": "-10.04%",
+      "pct": 10.04
+    },
+    {
+      "name": "한국공항",
+      "price": "97,100",
+      "change_percent": "-9.25%",
+      "pct": 9.25
+    },
+    {
+      "name": "한미약품",
+      "price": "436,000",
+      "change_percent": "-9.36%",
+      "pct": 9.36
     },
     {
       "name": "디앤디플랫폼리츠",
-      "price": "1,639",
-      "change_percent": "-8.64%",
-      "pct": 8.64
-    },
-    {
-      "name": "신한 블룸버그 레버리지 WTI원유선물 ETN B",
-      "price": "40,900",
-      "change_percent": "-8.27%",
-      "pct": 8.27
+      "price": "1,626",
+      "change_percent": "-9.36%",
+      "pct": 9.36
     }
   ],
   "sector_performance": [
     {
       "name": "철강",
-      "change_value": "+7.37%",
-      "pct": 7.37
-    },
-    {
-      "name": "건축자재",
-      "change_value": "+5.04%",
-      "pct": 5.04
-    },
-    {
-      "name": "화학",
-      "change_value": "+4.96%",
-      "pct": 4.96
+      "change_value": "+7.94%",
+      "pct": 7.94
     },
     {
       "name": "전기제품",
-      "change_value": "+4.94%",
-      "pct": 4.94
+      "change_value": "+6.30%",
+      "pct": 6.3
+    },
+    {
+      "name": "화학",
+      "change_value": "+5.77%",
+      "pct": 5.77
+    },
+    {
+      "name": "건축자재",
+      "change_value": "+5.31%",
+      "pct": 5.31
     },
     {
       "name": "무역회사와판매업체",
-      "change_value": "+4.04%",
-      "pct": 4.04
+      "change_value": "+4.33%",
+      "pct": 4.33
     }
   ],
   "sector_heatmap": [
     {
       "name": "철강",
-      "change_value": "+7.37%",
-      "pct": 7.37
-    },
-    {
-      "name": "건축자재",
-      "change_value": "+5.04%",
-      "pct": 5.04
-    },
-    {
-      "name": "화학",
-      "change_value": "+4.96%",
-      "pct": 4.96
+      "change_value": "+7.94%",
+      "pct": 7.94
     },
     {
       "name": "전기제품",
-      "change_value": "+4.94%",
-      "pct": 4.94
+      "change_value": "+6.30%",
+      "pct": 6.3
+    },
+    {
+      "name": "화학",
+      "change_value": "+5.77%",
+      "pct": 5.77
+    },
+    {
+      "name": "건축자재",
+      "change_value": "+5.31%",
+      "pct": 5.31
     },
     {
       "name": "무역회사와판매업체",
-      "change_value": "+4.04%",
-      "pct": 4.04
+      "change_value": "+4.33%",
+      "pct": 4.33
     },
     {
-      "name": "은행",
-      "change_value": "+4.02%",
-      "pct": 4.02
+      "name": "복합기업",
+      "change_value": "+4.18%",
+      "pct": 4.18
     },
     {
-      "name": "생명과학도구및서비스",
-      "change_value": "-2.71%",
-      "pct": -2.71
+      "name": "소프트웨어",
+      "change_value": "-2.12%",
+      "pct": -2.12
     },
     {
       "name": "화장품",
-      "change_value": "-2.76%",
-      "pct": -2.76
+      "change_value": "-2.37%",
+      "pct": -2.37
     },
     {
       "name": "방송과엔터테인먼트",
-      "change_value": "-3.50%",
-      "pct": -3.5
+      "change_value": "-2.95%",
+      "pct": -2.95
     },
     {
       "name": "생물공학",
-      "change_value": "-3.98%",
-      "pct": -3.98
+      "change_value": "-3.12%",
+      "pct": -3.12
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "-4.94%",
-      "pct": -4.94
+      "change_value": "-4.46%",
+      "pct": -4.46
     },
     {
       "name": "항공사",
-      "change_value": "-5.62%",
-      "pct": -5.62
+      "change_value": "-6.29%",
+      "pct": -6.29
     }
   ],
   "article_counts": {
