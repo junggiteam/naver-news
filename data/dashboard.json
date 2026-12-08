@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 08:45:51",
+  "updated_at": "2026-12-08 09:01:10",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
@@ -86,7 +86,7 @@
       "rcept_dt": "20261208",
       "rcept_no": "20261207000461",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000461",
-      "ai_explanation": "회사가 발행한 전환사채 결정 내용 중 일부를 수정하여 다시 공시함."
+      "ai_explanation": "회사가 발행한 전환사채의 주요 내용이 변경되어 이를 정정하여 공시함."
     },
     {
       "corp_name": "롤링스톤",
@@ -95,7 +95,7 @@
       "rcept_dt": "20261208",
       "rcept_no": "20261207000460",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000460",
-      "ai_explanation": "회사가 발행한 전환사채 결정 관련 첨부 서류의 내용을 수정하여 다시 공시함."
+      "ai_explanation": "회사가 발행한 전환사채 관련 첨부 서류의 내용이 잘못되어 이를 정정하여 공시함."
     }
   ],
   "macro_indicators": [
@@ -2964,8 +2964,70 @@
     "holiday": "한국천문연구원 특일정보 API 실시간 연동",
     "labor": "일반 규정 기준 안내 (공식 오픈 API 없음)"
   },
-  "top_gainers": [],
-  "top_losers": [],
+  "top_gainers": [
+    {
+      "name": "동양2우B",
+      "price": "4,515",
+      "change_percent": "+49.26%",
+      "pct": 49.26
+    },
+    {
+      "name": "유성기업",
+      "price": "1,600",
+      "change_percent": "+5.96%",
+      "pct": 5.96
+    },
+    {
+      "name": "DL",
+      "price": "47,900",
+      "change_percent": "+3.01%",
+      "pct": 3.01
+    },
+    {
+      "name": "대한방직",
+      "price": "6,030",
+      "change_percent": "+2.73%",
+      "pct": 2.73
+    },
+    {
+      "name": "동양우",
+      "price": "5,650",
+      "change_percent": "+2.54%",
+      "pct": 2.54
+    }
+  ],
+  "top_losers": [
+    {
+      "name": "코오롱",
+      "price": "18,690",
+      "change_percent": "-9.93%",
+      "pct": 9.93
+    },
+    {
+      "name": "두산우",
+      "price": "231,000",
+      "change_percent": "-5.71%",
+      "pct": 5.71
+    },
+    {
+      "name": "SG글로벌",
+      "price": "791",
+      "change_percent": "-5.38%",
+      "pct": 5.38
+    },
+    {
+      "name": "이화산업",
+      "price": "10,700",
+      "change_percent": "-4.97%",
+      "pct": 4.97
+    },
+    {
+      "name": "두산",
+      "price": "605,000",
+      "change_percent": "-4.87%",
+      "pct": 4.87
+    }
+  ],
   "sector_performance": [
     {
       "name": "음료",
