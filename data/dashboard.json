@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-08 10:32:26",
+  "updated_at": "2026-12-08 11:02:47",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": -0.51,
-    "kosdaq_change": -1.27,
-    "kospi_value": 5197.4,
-    "kosdaq_value": 698.3
+    "kospi_change": 0.16,
+    "kosdaq_change": -0.23,
+    "kospi_value": 5232.14,
+    "kosdaq_value": 705.63
   },
   "heroes": {
     "종합": {
@@ -80,13 +80,22 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "파이온엑스",
+      "corp_code": "00781202",
+      "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+      "rcept_dt": "20261208",
+      "rcept_no": "20261208000041",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000041",
+      "ai_explanation": "기존에 발표한 유상증자 계획의 내용을 일부 수정하여 다시 공시함."
+    },
+    {
       "corp_name": "육일씨엔에쓰",
       "corp_code": "00843900",
       "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
       "rcept_dt": "20261208",
       "rcept_no": "20261207000461",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000461",
-      "ai_explanation": "회사 자금을 조달하기 위해 주식으로 바꿀 수 있는 채권 발행 계획을 수정하여 공시함."
+      "ai_explanation": "기존에 발표한 전환사채 발행 계획의 내용을 일부 수정하여 다시 공시함."
     },
     {
       "corp_name": "롤링스톤",
@@ -95,7 +104,7 @@
       "rcept_dt": "20261208",
       "rcept_no": "20261207000460",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000460",
-      "ai_explanation": "회사 자금을 조달하기 위해 주식으로 바꿀 수 있는 채권 발행 관련 첨부 서류를 수정하여 공시함."
+      "ai_explanation": "기존에 제출한 전환사채 발행 관련 첨부 서류의 내용을 수정하여 다시 공시함."
     }
   ],
   "macro_indicators": [
@@ -2967,59 +2976,59 @@
   "top_gainers": [
     {
       "name": "동양2우B",
-      "price": "6,000",
-      "change_percent": "+98.35%",
-      "pct": 98.35
+      "price": "6,020",
+      "change_percent": "+99.01%",
+      "pct": 99.01
     },
     {
       "name": "STX그린로지스",
-      "price": "1,974",
-      "change_percent": "+27.52%",
-      "pct": 27.52
+      "price": "1,982",
+      "change_percent": "+28.04%",
+      "pct": 28.04
+    },
+    {
+      "name": "서연",
+      "price": "7,440",
+      "change_percent": "+16.61%",
+      "pct": 16.61
+    },
+    {
+      "name": "디아이씨",
+      "price": "5,070",
+      "change_percent": "+13.42%",
+      "pct": 13.42
     },
     {
       "name": "DL",
       "price": "52,100",
       "change_percent": "+12.04%",
       "pct": 12.04
-    },
-    {
-      "name": "현대제철",
-      "price": "31,250",
-      "change_percent": "+11.01%",
-      "pct": 11.01
-    },
-    {
-      "name": "KCC",
-      "price": "444,000",
-      "change_percent": "+9.90%",
-      "pct": 9.9
     }
   ],
   "top_losers": [
     {
-      "name": "한미사이언스",
-      "price": "51,800",
-      "change_percent": "-9.91%",
-      "pct": 9.91
-    },
-    {
       "name": "한미약품",
-      "price": "436,000",
-      "change_percent": "-9.36%",
-      "pct": 9.36
+      "price": "435,500",
+      "change_percent": "-9.46%",
+      "pct": 9.46
     },
     {
       "name": "한진칼",
-      "price": "194,900",
-      "change_percent": "-8.71%",
-      "pct": 8.71
+      "price": "193,700",
+      "change_percent": "-9.27%",
+      "pct": 9.27
+    },
+    {
+      "name": "한미사이언스",
+      "price": "52,400",
+      "change_percent": "-8.87%",
+      "pct": 8.87
     },
     {
       "name": "디앤디플랫폼리츠",
-      "price": "1,644",
-      "change_percent": "-8.36%",
-      "pct": 8.36
+      "price": "1,639",
+      "change_percent": "-8.64%",
+      "pct": 8.64
     },
     {
       "name": "신한 블룸버그 레버리지 WTI원유선물 ETN B",
@@ -3031,90 +3040,90 @@
   "sector_performance": [
     {
       "name": "철강",
-      "change_value": "+6.48%",
-      "pct": 6.48
+      "change_value": "+7.37%",
+      "pct": 7.37
     },
     {
       "name": "건축자재",
-      "change_value": "+4.58%",
-      "pct": 4.58
+      "change_value": "+5.04%",
+      "pct": 5.04
     },
     {
       "name": "화학",
-      "change_value": "+4.17%",
-      "pct": 4.17
+      "change_value": "+4.96%",
+      "pct": 4.96
     },
     {
       "name": "전기제품",
-      "change_value": "+4.16%",
-      "pct": 4.16
+      "change_value": "+4.94%",
+      "pct": 4.94
     },
     {
       "name": "무역회사와판매업체",
-      "change_value": "+3.87%",
-      "pct": 3.87
+      "change_value": "+4.04%",
+      "pct": 4.04
     }
   ],
   "sector_heatmap": [
     {
       "name": "철강",
-      "change_value": "+6.48%",
-      "pct": 6.48
+      "change_value": "+7.37%",
+      "pct": 7.37
     },
     {
       "name": "건축자재",
-      "change_value": "+4.58%",
-      "pct": 4.58
+      "change_value": "+5.04%",
+      "pct": 5.04
     },
     {
       "name": "화학",
-      "change_value": "+4.17%",
-      "pct": 4.17
+      "change_value": "+4.96%",
+      "pct": 4.96
     },
     {
       "name": "전기제품",
-      "change_value": "+4.16%",
-      "pct": 4.16
+      "change_value": "+4.94%",
+      "pct": 4.94
     },
     {
       "name": "무역회사와판매업체",
-      "change_value": "+3.87%",
-      "pct": 3.87
+      "change_value": "+4.04%",
+      "pct": 4.04
     },
     {
-      "name": "항공화물운송과물류",
-      "change_value": "+3.56%",
-      "pct": 3.56
-    },
-    {
-      "name": "화장품",
-      "change_value": "-3.07%",
-      "pct": -3.07
-    },
-    {
-      "name": "방송과엔터테인먼트",
-      "change_value": "-3.44%",
-      "pct": -3.44
+      "name": "은행",
+      "change_value": "+4.02%",
+      "pct": 4.02
     },
     {
       "name": "생명과학도구및서비스",
-      "change_value": "-4.11%",
-      "pct": -4.11
+      "change_value": "-2.71%",
+      "pct": -2.71
     },
     {
-      "name": "인터넷과카탈로그소매",
-      "change_value": "-5.12%",
-      "pct": -5.12
+      "name": "화장품",
+      "change_value": "-2.76%",
+      "pct": -2.76
+    },
+    {
+      "name": "방송과엔터테인먼트",
+      "change_value": "-3.50%",
+      "pct": -3.5
     },
     {
       "name": "생물공학",
-      "change_value": "-5.14%",
-      "pct": -5.14
+      "change_value": "-3.98%",
+      "pct": -3.98
+    },
+    {
+      "name": "인터넷과카탈로그소매",
+      "change_value": "-4.94%",
+      "pct": -4.94
     },
     {
       "name": "항공사",
-      "change_value": "-5.41%",
-      "pct": -5.41
+      "change_value": "-5.62%",
+      "pct": -5.62
     }
   ],
   "article_counts": {
