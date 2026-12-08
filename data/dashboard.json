@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-08 14:15:55",
+  "updated_at": "2026-12-08 14:31:28",
   "market_mood": {
     "label": "상승",
     "emoji": "🔵",
-    "kospi_change": 0.97,
-    "kosdaq_change": 1.64,
-    "kospi_value": 5274.5,
-    "kosdaq_value": 718.84
+    "kospi_change": 1.47,
+    "kosdaq_change": 2.29,
+    "kospi_value": 5300.7,
+    "kosdaq_value": 723.49
   },
   "heroes": {
     "종합": {
@@ -39,6 +39,14 @@
     "기업 지주사 강세"
   ],
   "dart_filings": [
+    {
+      "corp_name": "아이스크림미디어",
+      "corp_code": "00657224",
+      "report_nm": "주요사항보고서(자기주식취득신탁계약해지결정)",
+      "rcept_dt": "20261208",
+      "rcept_no": "20261208000158",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000158"
+    },
     {
       "corp_name": "아이브이쥐",
       "corp_code": "01966660",
@@ -2997,9 +3005,9 @@
   "top_gainers": [
     {
       "name": "동양2우B",
-      "price": "5,200",
-      "change_percent": "+71.90%",
-      "pct": 71.9
+      "price": "4,540",
+      "change_percent": "+50.08%",
+      "pct": 50.08
     },
     {
       "name": "STX그린로지스",
@@ -3009,41 +3017,35 @@
     },
     {
       "name": "이수스페셜티케미컬",
-      "price": "85,700",
-      "change_percent": "+17.88%",
-      "pct": 17.88
-    },
-    {
-      "name": "서연",
-      "price": "7,330",
-      "change_percent": "+14.89%",
-      "pct": 14.89
+      "price": "86,400",
+      "change_percent": "+18.84%",
+      "pct": 18.84
     },
     {
       "name": "KODEX 2차전지산업레버리지",
-      "price": "724",
-      "change_percent": "+15.29%",
-      "pct": 15.29
+      "price": "726",
+      "change_percent": "+15.61%",
+      "pct": 15.61
+    },
+    {
+      "name": "서연",
+      "price": "7,380",
+      "change_percent": "+15.67%",
+      "pct": 15.67
     }
   ],
   "top_losers": [
     {
       "name": "깨끗한나라우",
-      "price": "3,580",
-      "change_percent": "-11.06%",
-      "pct": 11.06
+      "price": "3,700",
+      "change_percent": "-8.07%",
+      "pct": 8.07
     },
     {
       "name": "디앤디플랫폼리츠",
       "price": "1,615",
       "change_percent": "-9.98%",
       "pct": 9.98
-    },
-    {
-      "name": "한진칼",
-      "price": "192,600",
-      "change_percent": "-9.79%",
-      "pct": 9.79
     },
     {
       "name": "대신밸류리츠",
@@ -3053,98 +3055,104 @@
     },
     {
       "name": "이리츠코크렙",
-      "price": "2,512",
-      "change_percent": "-9.96%",
-      "pct": 9.96
+      "price": "2,515",
+      "change_percent": "-9.86%",
+      "pct": 9.86
+    },
+    {
+      "name": "한국공항",
+      "price": "97,400",
+      "change_percent": "-8.97%",
+      "pct": 8.97
     }
   ],
   "sector_performance": [
     {
-      "name": "철강",
-      "change_value": "+7.61%",
-      "pct": 7.61
+      "name": "전기제품",
+      "change_value": "+7.70%",
+      "pct": 7.7
     },
     {
-      "name": "전기제품",
-      "change_value": "+7.46%",
-      "pct": 7.46
+      "name": "철강",
+      "change_value": "+7.54%",
+      "pct": 7.54
     },
     {
       "name": "화학",
-      "change_value": "+6.32%",
-      "pct": 6.32
+      "change_value": "+6.81%",
+      "pct": 6.81
     },
     {
       "name": "건축자재",
-      "change_value": "+4.98%",
-      "pct": 4.98
+      "change_value": "+5.43%",
+      "pct": 5.43
     },
     {
-      "name": "IT서비스",
-      "change_value": "+4.29%",
-      "pct": 4.29
+      "name": "복합기업",
+      "change_value": "+5.19%",
+      "pct": 5.19
     }
   ],
   "sector_heatmap": [
     {
-      "name": "철강",
-      "change_value": "+7.61%",
-      "pct": 7.61
+      "name": "전기제품",
+      "change_value": "+7.70%",
+      "pct": 7.7
     },
     {
-      "name": "전기제품",
-      "change_value": "+7.46%",
-      "pct": 7.46
+      "name": "철강",
+      "change_value": "+7.54%",
+      "pct": 7.54
     },
     {
       "name": "화학",
-      "change_value": "+6.32%",
-      "pct": 6.32
+      "change_value": "+6.81%",
+      "pct": 6.81
     },
     {
       "name": "건축자재",
-      "change_value": "+4.98%",
-      "pct": 4.98
-    },
-    {
-      "name": "IT서비스",
-      "change_value": "+4.29%",
-      "pct": 4.29
+      "change_value": "+5.43%",
+      "pct": 5.43
     },
     {
       "name": "복합기업",
-      "change_value": "+4.19%",
-      "pct": 4.19
+      "change_value": "+5.19%",
+      "pct": 5.19
+    },
+    {
+      "name": "IT서비스",
+      "change_value": "+5.11%",
+      "pct": 5.11
     },
     {
       "name": "담배",
-      "change_value": "-1.00%",
-      "pct": -1.0
+      "change_value": "-1.18%",
+      "pct": -1.18
     },
     {
       "name": "해운사",
-      "change_value": "-1.92%",
-      "pct": -1.92
-    },
-    {
-      "name": "방송과엔터테인먼트",
-      "change_value": "-2.78%",
-      "pct": -2.78
+      "change_value": "-1.85%",
+      "pct": -1.85
     },
     {
       "name": "화장품",
-      "change_value": "-2.85%",
-      "pct": -2.85
+      "change_value": "-2.21%",
+      "pct": -2.21
+    },
+    {
+      "name": "방송과엔터테인먼트",
+      "change_value": "-2.43%",
+      "pct": -2.43
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "-3.91%",
-      "pct": -3.91
+      "change_value": "-3.07%",
+      "pct": -3.07
     },
     {
       "name": "항공사",
-      "change_value": "-6.21%",
-      "pct": -6.21
+      "change_value": "-4.87%",
+      "pct": -4.87
     }
   ],
   "article_counts": {
