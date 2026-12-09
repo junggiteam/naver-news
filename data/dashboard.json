@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-09 13:31:08",
+  "updated_at": "2026-12-09 14:00:06",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": -1.25,
-    "kosdaq_change": -0.67,
-    "kospi_value": 5261.95,
-    "kosdaq_value": 724.61
+    "kospi_change": -1.12,
+    "kosdaq_change": -0.48,
+    "kospi_value": 5268.98,
+    "kosdaq_value": 726.01
   },
   "heroes": {
     "종합": {
@@ -81,13 +81,49 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "롯데렌탈",
+      "corp_code": "00545716",
+      "report_nm": "[첨부정정]주요사항보고서(주식교환ㆍ이전결정)",
+      "rcept_dt": "20261209",
+      "rcept_no": "20261209000166",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000166",
+      "ai_explanation": "다른 회사 주식과 자사 주식을 맞바꾸기로 결정했음을 알리는 공시입니다."
+    },
+    {
+      "corp_name": "루멘스바이오스",
+      "corp_code": "00406329",
+      "report_nm": "[첨부정정]주요사항보고서(주권관련사채권양수결정)",
+      "rcept_dt": "20261209",
+      "rcept_no": "20261209000133",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000133",
+      "ai_explanation": "주식으로 전환할 수 있는 권리가 있는 채권을 양수하기로 결정했음을 알리는 공시입니다."
+    },
+    {
+      "corp_name": "동남합성",
+      "corp_code": "00115065",
+      "report_nm": "주요사항보고서(자기주식취득결정)",
+      "rcept_dt": "20261209",
+      "rcept_no": "20261209000147",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000147",
+      "ai_explanation": "회사가 자사의 주식을 시장에서 직접 매입하기로 결정했음을 알리는 공시입니다."
+    },
+    {
+      "corp_name": "MSDI",
+      "corp_code": "00615723",
+      "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+      "rcept_dt": "20261209",
+      "rcept_no": "20261209000141",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000141",
+      "ai_explanation": "회사가 신주를 발행하여 자본을 확충하기로 한 계획을 수정하여 알리는 공시입니다."
+    },
+    {
       "corp_name": "글래드호텔앤리조트",
       "corp_code": "00141538",
       "report_nm": "영업양도결정",
       "rcept_dt": "20261209",
       "rcept_no": "20261209000140",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000140",
-      "ai_explanation": "사업 부문이나 자산을 다른 회사에 매각하거나 양도하기로 결정했음을 의미합니다."
+      "ai_explanation": "회사의 사업부문이나 영업 재산을 다른 곳에 넘기기로 결정했음을 알리는 공시입니다."
     },
     {
       "corp_name": "신일전자",
@@ -96,7 +132,7 @@
       "rcept_dt": "20261209",
       "rcept_no": "20261209000099",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000099",
-      "ai_explanation": "회사가 자기 회사 주식을 다시 사들이기로 한 계획의 내용을 수정했음을 의미합니다."
+      "ai_explanation": "자사주 매입 계획의 내용을 수정하여 다시 알리는 공시입니다."
     },
     {
       "corp_name": "코오롱",
@@ -105,7 +141,7 @@
       "rcept_dt": "20261209",
       "rcept_no": "20261209000069",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000069",
-      "ai_explanation": "보유한 주식을 나중에 교환해 주는 조건으로 자금을 조달하는 채권을 발행하기로 결정했음을 의미합니다."
+      "ai_explanation": "보유한 주식으로 교환할 수 있는 권리가 부여된 채권을 발행하기로 결정했음을 알리는 공시입니다."
     },
     {
       "corp_name": "프리티",
@@ -114,7 +150,7 @@
       "rcept_dt": "20261209",
       "rcept_no": "20261209000074",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000074",
-      "ai_explanation": "자금 조달을 위해 주식을 새로 발행해 판매하기로 한 계획의 내용을 수정했음을 의미합니다."
+      "ai_explanation": "회사가 신주를 발행하여 자본을 확충하기로 한 계획을 수정하여 알리는 공시입니다."
     },
     {
       "corp_name": "코오롱티슈진",
@@ -123,7 +159,7 @@
       "rcept_dt": "20261209",
       "rcept_no": "20261209000047",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000047",
-      "ai_explanation": "회사가 자본을 확충하기 위해 주주 등으로부터 돈을 받고 주식을 새로 발행하기로 결정했음을 의미합니다."
+      "ai_explanation": "회사가 신주를 발행하여 자본을 확충하기로 결정했음을 알리는 공시입니다."
     },
     {
       "corp_name": "포스코인재창조원",
@@ -132,7 +168,7 @@
       "rcept_dt": "20261209",
       "rcept_no": "20261209000003",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000003",
-      "ai_explanation": "보유 중인 자산이나 지분 등을 무상으로 타인에게 이전하기로 결정했음을 의미합니다."
+      "ai_explanation": "회사가 보유한 재산이나 자산을 무상으로 타인에게 넘겨주기로 결정했음을 알리는 공시입니다."
     }
   ],
   "macro_indicators": [
@@ -3039,16 +3075,16 @@
       "pct": 29.93
     },
     {
-      "name": "삼성공조",
-      "price": "13,850",
-      "change_percent": "+29.92%",
-      "pct": 29.92
+      "name": "현대약품",
+      "price": "8,160",
+      "change_percent": "+26.51%",
+      "pct": 26.51
     },
     {
       "name": "깨끗한나라",
-      "price": "1,632",
-      "change_percent": "+23.54%",
-      "pct": 23.54
+      "price": "1,649",
+      "change_percent": "+24.83%",
+      "pct": 24.83
     },
     {
       "name": "동양우",
@@ -3057,10 +3093,10 @@
       "pct": 23.89
     },
     {
-      "name": "현대약품",
-      "price": "7,800",
-      "change_percent": "+20.93%",
-      "pct": 20.93
+      "name": "삼성공조",
+      "price": "12,440",
+      "change_percent": "+16.70%",
+      "pct": 16.7
     }
   ],
   "top_losers": [
@@ -3072,15 +3108,15 @@
     },
     {
       "name": "STX그린로지스",
-      "price": "1,766",
-      "change_percent": "-12.14%",
-      "pct": 12.14
+      "price": "1,733",
+      "change_percent": "-13.78%",
+      "pct": 13.78
     },
     {
       "name": "TIGER 미국필라델피아반도체레버리지(합성)",
-      "price": "35,580",
-      "change_percent": "-9.36%",
-      "pct": 9.36
+      "price": "35,640",
+      "change_percent": "-9.21%",
+      "pct": 9.21
     },
     {
       "name": "MH에탄올",
@@ -3090,98 +3126,98 @@
     },
     {
       "name": "KODEX 미국AI광통신네트워크",
-      "price": "6,950",
-      "change_percent": "-7.21%",
-      "pct": 7.21
+      "price": "6,965",
+      "change_percent": "-7.01%",
+      "pct": 7.01
     }
   ],
   "sector_performance": [
     {
       "name": "자동차부품",
-      "change_value": "+5.45%",
-      "pct": 5.45
+      "change_value": "+5.17%",
+      "pct": 5.17
     },
     {
-      "name": "출판",
+      "name": "가정용기기와용품",
       "change_value": "+3.79%",
       "pct": 3.79
     },
     {
-      "name": "가정용기기와용품",
-      "change_value": "+3.60%",
-      "pct": 3.6
+      "name": "출판",
+      "change_value": "+3.65%",
+      "pct": 3.65
     },
     {
       "name": "해운사",
-      "change_value": "+3.01%",
-      "pct": 3.01
+      "change_value": "+3.40%",
+      "pct": 3.4
     },
     {
-      "name": "항공사",
-      "change_value": "+2.62%",
-      "pct": 2.62
+      "name": "항공화물운송과물류",
+      "change_value": "+2.59%",
+      "pct": 2.59
     }
   ],
   "sector_heatmap": [
     {
       "name": "자동차부품",
-      "change_value": "+5.45%",
-      "pct": 5.45
+      "change_value": "+5.17%",
+      "pct": 5.17
     },
     {
-      "name": "출판",
+      "name": "가정용기기와용품",
       "change_value": "+3.79%",
       "pct": 3.79
     },
     {
-      "name": "가정용기기와용품",
-      "change_value": "+3.60%",
-      "pct": 3.6
+      "name": "출판",
+      "change_value": "+3.65%",
+      "pct": 3.65
     },
     {
       "name": "해운사",
-      "change_value": "+3.01%",
-      "pct": 3.01
-    },
-    {
-      "name": "항공사",
-      "change_value": "+2.62%",
-      "pct": 2.62
+      "change_value": "+3.40%",
+      "pct": 3.4
     },
     {
       "name": "항공화물운송과물류",
-      "change_value": "+2.61%",
-      "pct": 2.61
+      "change_value": "+2.59%",
+      "pct": 2.59
     },
     {
-      "name": "소프트웨어",
-      "change_value": "-1.89%",
-      "pct": -1.89
+      "name": "항공사",
+      "change_value": "+2.52%",
+      "pct": 2.52
     },
     {
-      "name": "건설",
-      "change_value": "-2.01%",
-      "pct": -2.01
+      "name": "복합기업",
+      "change_value": "-1.61%",
+      "pct": -1.61
+    },
+    {
+      "name": "에너지장비및서비스",
+      "change_value": "-1.69%",
+      "pct": -1.69
+    },
+    {
+      "name": "비철금속",
+      "change_value": "-1.71%",
+      "pct": -1.71
     },
     {
       "name": "전자장비와기기",
-      "change_value": "-2.03%",
-      "pct": -2.03
-    },
-    {
-      "name": "통신장비",
-      "change_value": "-2.19%",
-      "pct": -2.19
+      "change_value": "-1.74%",
+      "pct": -1.74
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "-2.57%",
-      "pct": -2.57
+      "change_value": "-2.46%",
+      "pct": -2.46
     },
     {
       "name": "전기장비",
-      "change_value": "-2.90%",
-      "pct": -2.9
+      "change_value": "-2.47%",
+      "pct": -2.47
     }
   ],
   "article_counts": {
