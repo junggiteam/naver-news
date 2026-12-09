@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-09 12:01:59",
+  "updated_at": "2026-12-09 12:31:06",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": -1.17,
-    "kosdaq_change": -0.44,
-    "kospi_value": 5266.02,
-    "kosdaq_value": 726.34
+    "kospi_change": -1.03,
+    "kosdaq_change": -0.35,
+    "kospi_value": 5273.36,
+    "kosdaq_value": 726.96
   },
   "heroes": {
     "종합": {
@@ -87,7 +87,7 @@
       "rcept_dt": "20261209",
       "rcept_no": "20261209000099",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000099",
-      "ai_explanation": "회사가 자사 주식을 시장에서 매입하기로 한 계획을 수정했음을 의미합니다."
+      "ai_explanation": "회사가 자사주를 매입하기로 한 기존 계획의 내용을 수정했습니다."
     },
     {
       "corp_name": "코오롱",
@@ -96,7 +96,7 @@
       "rcept_dt": "20261209",
       "rcept_no": "20261209000069",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000069",
-      "ai_explanation": "회사가 보유한 주식을 담보로 자금을 조달하는 채권을 발행하기로 결정했음을 의미합니다."
+      "ai_explanation": "보유 중인 주식을 담보로 자금을 조달하는 교환사채를 발행합니다."
     },
     {
       "corp_name": "프리티",
@@ -105,7 +105,7 @@
       "rcept_dt": "20261209",
       "rcept_no": "20261209000074",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000074",
-      "ai_explanation": "회사 운영 자금 등을 마련하기 위해 주식을 새로 발행하여 투자자를 모집하는 계획의 수정입니다."
+      "ai_explanation": "회사 운영 자금 등을 조달하기 위해 신주를 발행하는 계획을 수정했습니다."
     },
     {
       "corp_name": "코오롱티슈진",
@@ -114,7 +114,7 @@
       "rcept_dt": "20261209",
       "rcept_no": "20261209000047",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000047",
-      "ai_explanation": "회사 운영 자금 등을 마련하기 위해 주식을 새로 발행하여 투자자를 모집하기로 결정했음을 의미합니다."
+      "ai_explanation": "회사 운영 자금 조달 등을 목적으로 제3자 배정 유상증자를 결정했습니다."
     },
     {
       "corp_name": "포스코인재창조원",
@@ -123,7 +123,7 @@
       "rcept_dt": "20261209",
       "rcept_no": "20261209000003",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000003",
-      "ai_explanation": "회사가 보유한 자산이나 지분을 무상으로 특정 대상에게 이전하기로 결정했음을 의미합니다."
+      "ai_explanation": "특정 대상에게 자산이나 주식 등을 무상으로 이전하기로 결정했습니다."
     }
   ],
   "macro_indicators": [
@@ -3037,21 +3037,21 @@
     },
     {
       "name": "깨끗한나라",
-      "price": "1,649",
-      "change_percent": "+24.83%",
-      "pct": 24.83
+      "price": "1,650",
+      "change_percent": "+24.91%",
+      "pct": 24.91
     },
     {
       "name": "현대약품",
-      "price": "7,710",
-      "change_percent": "+19.53%",
-      "pct": 19.53
+      "price": "7,880",
+      "change_percent": "+22.17%",
+      "pct": 22.17
     },
     {
-      "name": "이월드",
-      "price": "2,395",
-      "change_percent": "+12.18%",
-      "pct": 12.18
+      "name": "한진칼우",
+      "price": "90,600",
+      "change_percent": "+16.45%",
+      "pct": 16.45
     }
   ],
   "top_losers": [
@@ -3062,117 +3062,117 @@
       "pct": 20.19
     },
     {
+      "name": "STX그린로지스",
+      "price": "1,810",
+      "change_percent": "-9.95%",
+      "pct": 9.95
+    },
+    {
       "name": "TIGER 미국필라델피아반도체레버리지(합성)",
-      "price": "35,460",
-      "change_percent": "-9.67%",
-      "pct": 9.67
+      "price": "35,455",
+      "change_percent": "-9.68%",
+      "pct": 9.68
     },
     {
       "name": "MH에탄올",
-      "price": "2,070",
-      "change_percent": "-8.00%",
-      "pct": 8.0
+      "price": "2,065",
+      "change_percent": "-8.22%",
+      "pct": 8.22
     },
     {
       "name": "KODEX 미국AI광통신네트워크",
-      "price": "6,960",
-      "change_percent": "-7.08%",
-      "pct": 7.08
-    },
-    {
-      "name": "STX그린로지스",
-      "price": "1,830",
-      "change_percent": "-8.96%",
-      "pct": 8.96
+      "price": "6,970",
+      "change_percent": "-6.94%",
+      "pct": 6.94
     }
   ],
   "sector_performance": [
     {
       "name": "자동차부품",
-      "change_value": "+5.59%",
-      "pct": 5.59
+      "change_value": "+6.21%",
+      "pct": 6.21
     },
     {
       "name": "항공화물운송과물류",
-      "change_value": "+3.72%",
-      "pct": 3.72
-    },
-    {
-      "name": "해운사",
-      "change_value": "+3.60%",
-      "pct": 3.6
-    },
-    {
-      "name": "출판",
-      "change_value": "+3.54%",
-      "pct": 3.54
+      "change_value": "+3.49%",
+      "pct": 3.49
     },
     {
       "name": "가정용기기와용품",
-      "change_value": "+3.16%",
-      "pct": 3.16
+      "change_value": "+3.34%",
+      "pct": 3.34
+    },
+    {
+      "name": "해운사",
+      "change_value": "+3.25%",
+      "pct": 3.25
+    },
+    {
+      "name": "출판",
+      "change_value": "+3.03%",
+      "pct": 3.03
     }
   ],
   "sector_heatmap": [
     {
       "name": "자동차부품",
-      "change_value": "+5.59%",
-      "pct": 5.59
+      "change_value": "+6.21%",
+      "pct": 6.21
     },
     {
       "name": "항공화물운송과물류",
-      "change_value": "+3.72%",
-      "pct": 3.72
-    },
-    {
-      "name": "해운사",
-      "change_value": "+3.60%",
-      "pct": 3.6
-    },
-    {
-      "name": "출판",
-      "change_value": "+3.54%",
-      "pct": 3.54
+      "change_value": "+3.49%",
+      "pct": 3.49
     },
     {
       "name": "가정용기기와용품",
-      "change_value": "+3.16%",
-      "pct": 3.16
+      "change_value": "+3.34%",
+      "pct": 3.34
+    },
+    {
+      "name": "해운사",
+      "change_value": "+3.25%",
+      "pct": 3.25
+    },
+    {
+      "name": "출판",
+      "change_value": "+3.03%",
+      "pct": 3.03
     },
     {
       "name": "항공사",
-      "change_value": "+2.70%",
-      "pct": 2.7
+      "change_value": "+2.86%",
+      "pct": 2.86
     },
     {
       "name": "전자장비와기기",
-      "change_value": "-1.63%",
-      "pct": -1.63
+      "change_value": "-1.81%",
+      "pct": -1.81
     },
     {
-      "name": "비철금속",
+      "name": "건설",
       "change_value": "-1.91%",
       "pct": -1.91
     },
     {
-      "name": "건설",
-      "change_value": "-1.96%",
-      "pct": -1.96
+      "name": "비철금속",
+      "change_value": "-1.99%",
+      "pct": -1.99
     },
     {
       "name": "통신장비",
-      "change_value": "-2.06%",
-      "pct": -2.06
+      "change_value": "-2.08%",
+      "pct": -2.08
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "-2.76%",
-      "pct": -2.76
+      "change_value": "-2.49%",
+      "pct": -2.49
     },
     {
       "name": "전기장비",
-      "change_value": "-2.91%",
-      "pct": -2.91
+      "change_value": "-2.92%",
+      "pct": -2.92
     }
   ],
   "article_counts": {
