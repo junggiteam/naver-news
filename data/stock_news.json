@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 07:01:09",
+  "updated_at": "2026-12-10 07:31:00",
   "indices": [
     {
       "name": "코스피",
@@ -34,14 +34,14 @@
       "value": "24,063.38",
       "change_percent": "▲0.16%",
       "direction": "up",
-      "as_of": "2026-12-09 17:01:00"
+      "as_of": "2026-12-09 17:15:59"
     },
     {
       "name": "나스닥100",
       "value": "26,852.44",
       "change_percent": "▲0.60%",
       "direction": "up",
-      "as_of": "2026-12-09 17:01:00"
+      "as_of": "2026-12-09 17:15:59"
     },
     {
       "name": "S&P500",
@@ -101,10 +101,10 @@
     },
     {
       "name": "WTI(국제유가)",
-      "value": "82.29",
-      "change_percent": "▲0.00%",
-      "direction": "up",
-      "as_of": "2026-12-09 15:50:23"
+      "value": "82.01",
+      "change_percent": "▼0.34%",
+      "direction": "down",
+      "as_of": "2026-12-09 16:00:00"
     },
     {
       "name": "국고채(3년)",
@@ -122,17 +122,17 @@
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "67,400,000",
-      "change_percent": "▲5.66%",
+      "value": "67,599,000",
+      "change_percent": "▲5.97%",
       "direction": "up",
-      "as_of": "2026-12-10 07:01:08"
+      "as_of": "2026-12-10 07:30:59"
     },
     {
       "name": "이더리움(원/코인)",
-      "value": "2,024,000",
-      "change_percent": "▲4.98%",
+      "value": "2,029,000",
+      "change_percent": "▲5.24%",
       "direction": "up",
-      "as_of": "2026-12-10 07:01:09"
+      "as_of": "2026-12-10 07:30:58"
     }
   ],
   "news_categories": [
@@ -140,8 +140,24 @@
       "category": "시황·전망",
       "items": [
         {
-          "press_name": "연합뉴스TV",
+          "press_name": "이데일리",
           "rank": 1,
+          "title": "외부감사인 선임절차 위반에 감사인 지정 2년 새 3.4배…금감원, 주의 당부",
+          "link": "https://n.news.naver.com/mnews/article/018/0006423118?sid=101258401",
+          "upload_time": "20261210071406",
+          "published_at": "2026-12-10T07:14:06+09:00"
+        },
+        {
+          "press_name": "이데일리",
+          "rank": 2,
+          "title": "[MUST KNOW5]FOMC·브로드컴 호실적·엔비디아 분기보고서 제출…증시 안개 걷혔나",
+          "link": "https://n.news.naver.com/mnews/article/018/0006423117?sid=101258401",
+          "upload_time": "20261210071210",
+          "published_at": "2026-12-10T07:12:10+09:00"
+        },
+        {
+          "press_name": "연합뉴스TV",
+          "rank": 3,
           "title": "[글로벌증시] 뉴욕증시 혼조 마감…금리인상에도 장 막판 '반등'",
           "link": "https://n.news.naver.com/mnews/article/422/0000934779?sid=101258401",
           "upload_time": "20261210065213",
@@ -149,7 +165,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 2,
+          "rank": 4,
           "title": "9% 급등한 현대모비스…회사에 팔면 3만 원 더 받는다? [이런국장 저런주식]",
           "link": "https://n.news.naver.com/mnews/article/011/0004691294?sid=101258401",
           "upload_time": "20261210062115",
@@ -157,7 +173,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 3,
+          "rank": 5,
           "title": "시장 조사부터 홍보까지 AI로…코트라, 청년기업 수출 지원",
           "link": "https://n.news.naver.com/mnews/article/011/0004691288?sid=101258401",
           "upload_time": "20261210060119",
@@ -165,7 +181,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 4,
+          "rank": 6,
           "title": "보험사 지급여력비율 2분기 연속 하락…생·손보 동반 하락",
           "link": "https://n.news.naver.com/mnews/article/001/0016490181?sid=101258401",
           "upload_time": "20261210060001",
@@ -173,7 +189,7 @@
         },
         {
           "press_name": "연합뉴스TV",
-          "rank": 5,
+          "rank": 7,
           "title": "공정위, '퇴직연금 수익률 담합 의혹' 증권사 조사",
           "link": "https://n.news.naver.com/mnews/article/422/0000934769?sid=101258401",
           "upload_time": "20261210053814",
@@ -181,7 +197,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 6,
+          "rank": 8,
           "title": "주민 반대에 막힌 '4GW 전력길'…시험대 오른 '전략망 특별법'",
           "link": "https://n.news.naver.com/mnews/article/018/0006423075?sid=101258401",
           "upload_time": "20261210050317",
@@ -189,7 +205,7 @@
         },
         {
           "press_name": "머니투데이",
-          "rank": 7,
+          "rank": 9,
           "title": "\"외인 팔만큼 다 판 상황\" 괴로워도 버텨라?...내년 상반기 7500 보는 이유[부꾸미]",
           "link": "https://n.news.naver.com/mnews/article/008/0005453228?sid=101258401",
           "upload_time": "20261210033000",
@@ -197,7 +213,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 8,
+          "rank": 10,
           "title": "“삼전닉스, 지금은 꽉 붙들어야?”…전문가가 꼽은 매도 시점은",
           "link": "https://n.news.naver.com/mnews/article/018/0006423050?sid=101258401",
           "upload_time": "20261209234012",
@@ -205,7 +221,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 9,
+          "rank": 11,
           "title": "2027 코스피, 그래서 어디로? 증권가 전망 한 번에 읽기",
           "link": "https://n.news.naver.com/mnews/article/018/0006423044?sid=101258401",
           "upload_time": "20261209224307",
@@ -213,7 +229,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 10,
+          "rank": 12,
           "title": "사이버 공격에 멈췄던 LG엔솔…87시간 만에 글로벌 공장 15곳 전면 재가동",
           "link": "https://n.news.naver.com/mnews/article/011/0004691252?sid=101258401",
           "upload_time": "20261209224015",
@@ -221,7 +237,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 11,
+          "rank": 13,
           "title": "'그 남자의 입만 본다'…코스피 폭락에 울던 개미들 '초긴장' [분석+]",
           "link": "https://n.news.naver.com/mnews/article/015/0005363978?sid=101258401",
           "upload_time": "20261209220115",
@@ -229,7 +245,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 12,
+          "rank": 14,
           "title": "대한항공·아시아나 예약·발권 차질… 항공 시스템 전산 장애",
           "link": "https://n.news.naver.com/mnews/article/011/0004691245?sid=101258401",
           "upload_time": "20261209213510",
@@ -237,27 +253,11 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 13,
+          "rank": 15,
           "title": "조원태, 한진칼 최대주주 복귀 임박… 지분 0.49% 매입 권리 확보",
           "link": "https://n.news.naver.com/mnews/article/011/0004691236?sid=101258401",
           "upload_time": "20261209210510",
           "published_at": "2026-12-09T21:05:10+09:00"
-        },
-        {
-          "press_name": "서울경제",
-          "rank": 14,
-          "title": "원안위, 한울 6호기 재가동 허용… 정기검사 완료",
-          "link": "https://n.news.naver.com/mnews/article/011/0004691231?sid=101258401",
-          "upload_time": "20261209203412",
-          "published_at": "2026-12-09T20:34:12+09:00"
-        },
-        {
-          "press_name": "연합뉴스TV",
-          "rank": 15,
-          "title": "코스피, 1%대 하락 마감…'슈퍼 목요일' 경계감",
-          "link": "https://n.news.naver.com/mnews/article/422/0000934691?sid=101258401",
-          "upload_time": "20261209201712",
-          "published_at": "2026-12-09T20:17:12+09:00"
         }
       ]
     },
@@ -267,7 +267,7 @@
         {
           "press_name": "한국경제",
           "rank": 1,
-          "title": "삼성전자랑 무슨 관계길래…3분 만에 상한가 찍은 회사 [종목+]",
+          "title": "삼성전자 19조 빅딜 소식에…3분 만에 상한가 찍은 '이 회사' [종목+]",
           "link": "https://n.news.naver.com/mnews/article/015/0005364020?sid=101258402",
           "upload_time": "20261210063121",
           "published_at": "2026-12-10T06:31:21+09:00"
@@ -390,16 +390,56 @@
       "category": "해외증시",
       "items": [
         {
-          "press_name": "한국경제TV",
+          "press_name": "이데일리",
           "rank": 1,
-          "title": "엔비디아, 10-Q 분기보고서 제출…\"젠슨 황, 연봉 1달러\"",
+          "title": "마이크론 자사주 매입 기대에 11% 폭등..\"한도 넘을수도\"",
+          "link": "https://n.news.naver.com/mnews/article/018/0006423120?sid=101258403",
+          "upload_time": "20261210072106",
+          "published_at": "2026-12-10T07:21:06+09:00"
+        },
+        {
+          "press_name": "한국경제TV",
+          "rank": 2,
+          "title": "JP모간 \"시장 바닥 종 울려주지 않는다\"…변동성 장세 속 3가지 반등 시그널 포착 [ 글로벌 IB리포트 ]",
+          "link": "https://n.news.naver.com/mnews/article/215/0001275664?sid=101258403",
+          "upload_time": "20261210071647",
+          "published_at": "2026-12-10T07:16:47+09:00"
+        },
+        {
+          "press_name": "아시아경제",
+          "rank": 3,
+          "title": "[뉴욕증시]Fed, 기준금리 0.25%P 인상…혼조 마감",
+          "link": "https://n.news.naver.com/mnews/article/277/0005854365?sid=101258403",
+          "upload_time": "20261210070803",
+          "published_at": "2026-12-10T07:08:03+09:00"
+        },
+        {
+          "press_name": "한국경제TV",
+          "rank": 4,
+          "title": "연준 추가 인상 예고에 뉴욕증시 하락 전환…마이크론·브로드컴 선전 속 빅테크 AI·보안 이슈 엇갈려 [ 美증시 특징주]",
+          "link": "https://n.news.naver.com/mnews/article/215/0001275663?sid=101258403",
+          "upload_time": "20261210070635",
+          "published_at": "2026-12-10T07:06:35+09:00"
+        },
+        {
+          "press_name": "한국경제",
+          "rank": 5,
+          "title": "美 금리 인상에도 워시 발언에 낙폭 만회…반도체지수 3.29%↑ [뉴욕증시 브리핑]",
+          "link": "https://n.news.naver.com/mnews/article/015/0005364026?sid=101258403",
+          "upload_time": "20261210070412",
+          "published_at": "2026-12-10T07:04:12+09:00"
+        },
+        {
+          "press_name": "한국경제TV",
+          "rank": 6,
+          "title": "엔비디아, 10-Q 분기보고서 제출…\"젠슨 황 연봉 1달러\"",
           "link": "https://n.news.naver.com/mnews/article/215/0001275661?sid=101258403",
           "upload_time": "20261210070006",
           "published_at": "2026-12-10T07:00:06+09:00"
         },
         {
           "press_name": "한국경제TV",
-          "rank": 2,
+          "rank": 7,
           "title": "신약 임상에 바이오주 희비…삼성전자 냉각업체 인수에 관련주 강세-[美증시 특징주]",
           "link": "https://n.news.naver.com/mnews/article/215/0001275660?sid=101258403",
           "upload_time": "20261210065552",
@@ -407,7 +447,7 @@
         },
         {
           "press_name": "한국경제TV",
-          "rank": 3,
+          "rank": 8,
           "title": "워시 “물가 여전히 높아”…내년 2차례 추가 인상 시사 [글로벌 머니플로우]",
           "link": "https://n.news.naver.com/mnews/article/215/0001275659?sid=101258403",
           "upload_time": "20261210065537",
@@ -415,7 +455,7 @@
         },
         {
           "press_name": "한국경제TV",
-          "rank": 4,
+          "rank": 9,
           "title": "뉴욕증시 혼조 마감…매파 연준에도 장 막판 반등-[글로벌 마감 시황]",
           "link": "https://n.news.naver.com/mnews/article/215/0001275658?sid=101258403",
           "upload_time": "20261210065523",
@@ -423,7 +463,7 @@
         },
         {
           "press_name": "한국경제TV",
-          "rank": 5,
+          "rank": 10,
           "title": "美 연준, 금리인상 사이클 재개...\"내년 2차례 추가 금리 인상 전망\"-[굿모닝 글로벌 이슈]",
           "link": "https://n.news.naver.com/mnews/article/215/0001275657?sid=101258403",
           "upload_time": "20261210065505",
@@ -431,7 +471,7 @@
         },
         {
           "press_name": "한국경제TV",
-          "rank": 6,
+          "rank": 11,
           "title": "워시가 절묘했다! 베선트도 모처럼 잘했다!! | 하지만 대발산! 달러빚 함정 국가, 주의 요망 | 한상춘 한국경제신문 논설위원",
           "link": "https://n.news.naver.com/mnews/article/215/0001275656?sid=101258403",
           "upload_time": "20261210065451",
@@ -439,7 +479,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 7,
+          "rank": 12,
           "title": "연준 '매파 인상'에 출렁인 뉴욕증시…워시 한마디에 진정[월스트리트in]",
           "link": "https://n.news.naver.com/mnews/article/018/0006423113?sid=101258403",
           "upload_time": "20261210065413",
@@ -447,7 +487,7 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 8,
+          "rank": 13,
           "title": "앤스로픽, 로봇 개발 뛰어드나…AI 넘어 하드웨어로",
           "link": "https://n.news.naver.com/mnews/article/277/0005854360?sid=101258403",
           "upload_time": "20261210065050",
@@ -455,7 +495,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 9,
+          "rank": 14,
           "title": "[속보]매파 연준에 출렁인 美증시…낙폭 모두 만회하며 보합권 마감",
           "link": "https://n.news.naver.com/mnews/article/018/0006423101?sid=101258403",
           "upload_time": "20261210060809",
@@ -463,51 +503,11 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 10,
+          "rank": 15,
           "title": "[속보]Fed 내년 추가 긴축 전망에 혼조 마감",
           "link": "https://n.news.naver.com/mnews/article/277/0005854356?sid=101258403",
           "upload_time": "20261210060757",
           "published_at": "2026-12-10T06:07:57+09:00"
-        },
-        {
-          "press_name": "아시아경제",
-          "rank": 11,
-          "title": "Fed, 기준금리 0.25%P 인상…내년 두 차례 추가 인상 시사",
-          "link": "https://n.news.naver.com/mnews/article/277/0005854348?sid=101258403",
-          "upload_time": "20261210052126",
-          "published_at": "2026-12-10T05:21:26+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 12,
-          "title": "'내년 두 차례 추가 금리 인상' 신호에…뉴욕증시, 일제히 하락",
-          "link": "https://n.news.naver.com/mnews/article/018/0006423063?sid=101258403",
-          "upload_time": "20261210042814",
-          "published_at": "2026-12-10T04:28:14+09:00"
-        },
-        {
-          "press_name": "한국경제",
-          "rank": 13,
-          "title": "美 Fed, 기준금리 0.25%P 인상…내년 두 차례 더 올린다 [Fed 워치]",
-          "link": "https://n.news.naver.com/mnews/article/015/0005364010?sid=101258403",
-          "upload_time": "20261210042512",
-          "published_at": "2026-12-10T04:25:12+09:00"
-        },
-        {
-          "press_name": "아시아경제",
-          "rank": 14,
-          "title": "Fed, 기준금리 0.25%P 인상…만장일치 긴축 결정(상보)",
-          "link": "https://n.news.naver.com/mnews/article/277/0005854346?sid=101258403",
-          "upload_time": "20261210042059",
-          "published_at": "2026-12-10T04:20:59+09:00"
-        },
-        {
-          "press_name": "아시아경제",
-          "rank": 15,
-          "title": "[속보]Fed, 기준금리 4.00~4.25%로 인상",
-          "link": "https://n.news.naver.com/mnews/article/277/0005854345?sid=101258403",
-          "upload_time": "20261210041045",
-          "published_at": "2026-12-10T04:10:45+09:00"
         }
       ]
     },
