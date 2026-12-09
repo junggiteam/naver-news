@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-09 09:01:12",
+  "updated_at": "2026-12-09 09:31:08",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": 0.0,
-    "kosdaq_change": 0.0,
-    "kospi_value": 5328.41,
-    "kosdaq_value": 729.53
+    "kospi_change": -0.64,
+    "kosdaq_change": -1.19,
+    "kospi_value": 5294.09,
+    "kosdaq_value": 720.82
   },
   "heroes": {
     "종합": {
@@ -87,7 +87,7 @@
       "rcept_dt": "20261209",
       "rcept_no": "20261209000003",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000003",
-      "ai_explanation": "기업이 특수관계인 등에게 주식이나 자산을 무상으로 이전하기로 결정했음을 의미합니다."
+      "ai_explanation": "회사가 보유한 재산이나 주식 등을 무상으로 타인에게 넘겨주기로 결정했다는 의미입니다."
     }
   ],
   "macro_indicators": [
@@ -2988,150 +2988,162 @@
   },
   "top_gainers": [
     {
-      "name": "KPX홀딩스",
-      "price": "88,900",
-      "change_percent": "+3.37%",
-      "pct": 3.37
+      "name": "삼성공조",
+      "price": "13,850",
+      "change_percent": "+29.92%",
+      "pct": 29.92
     },
     {
-      "name": "국도화학",
-      "price": "30,250",
-      "change_percent": "+1.00%",
-      "pct": 1.0
+      "name": "동양2우B",
+      "price": "6,470",
+      "change_percent": "+24.42%",
+      "pct": 24.42
     },
     {
-      "name": "KPX케미칼",
-      "price": "54,900",
-      "change_percent": "+0.37%",
-      "pct": 0.37
+      "name": "코오롱",
+      "price": "24,100",
+      "change_percent": "+15.04%",
+      "pct": 15.04
+    },
+    {
+      "name": "HS효성",
+      "price": "57,400",
+      "change_percent": "+12.11%",
+      "pct": 12.11
+    },
+    {
+      "name": "F&F홀딩스",
+      "price": "18,010",
+      "change_percent": "+12.56%",
+      "pct": 12.56
     }
   ],
   "top_losers": [
     {
-      "name": "KoAct 글로벌양자컴퓨팅액티브",
-      "price": "14,815",
-      "change_percent": "-4.91%",
-      "pct": 4.91
+      "name": "STX그린로지스",
+      "price": "1,775",
+      "change_percent": "-11.69%",
+      "pct": 11.69
     },
     {
-      "name": "대한전선",
-      "price": "20,900",
-      "change_percent": "-3.46%",
-      "pct": 3.46
+      "name": "MH에탄올",
+      "price": "2,010",
+      "change_percent": "-10.67%",
+      "pct": 10.67
     },
     {
-      "name": "PLUS 200선물레버리지",
-      "price": "103,825",
-      "change_percent": "-3.44%",
-      "pct": 3.44
+      "name": "NHN",
+      "price": "60,800",
+      "change_percent": "-6.17%",
+      "pct": 6.17
     },
     {
-      "name": "디아이",
-      "price": "25,700",
-      "change_percent": "-3.38%",
-      "pct": 3.38
+      "name": "TIGER 미국필라델피아반도체레버리지(합성)",
+      "price": "36,970",
+      "change_percent": "-5.82%",
+      "pct": 5.82
     },
     {
-      "name": "두산우",
-      "price": "232,000",
-      "change_percent": "-3.33%",
-      "pct": 3.33
+      "name": "삼성 레버리지 코스닥150 선물 ETN",
+      "price": "14,515",
+      "change_percent": "-5.41%",
+      "pct": 5.41
     }
   ],
   "sector_performance": [
     {
-      "name": "음료",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "자동차부품",
+      "change_value": "+4.82%",
+      "pct": 4.82
     },
     {
-      "name": "종이와목재",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "항공화물운송과물류",
+      "change_value": "+4.15%",
+      "pct": 4.15
     },
     {
-      "name": "호텔,레스토랑,레저",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "해운사",
+      "change_value": "+3.18%",
+      "pct": 3.18
     },
     {
-      "name": "건강관리업체및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "자동차",
+      "change_value": "+2.88%",
+      "pct": 2.88
     },
     {
-      "name": "손해보험",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "식품과기본식료품소매",
+      "change_value": "+2.58%",
+      "pct": 2.58
     }
   ],
   "sector_heatmap": [
     {
-      "name": "음료",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "자동차부품",
+      "change_value": "+4.82%",
+      "pct": 4.82
     },
     {
-      "name": "종이와목재",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "항공화물운송과물류",
+      "change_value": "+4.15%",
+      "pct": 4.15
     },
     {
-      "name": "호텔,레스토랑,레저",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "해운사",
+      "change_value": "+3.18%",
+      "pct": 3.18
     },
     {
-      "name": "건강관리업체및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "자동차",
+      "change_value": "+2.88%",
+      "pct": 2.88
     },
     {
-      "name": "손해보험",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "식품과기본식료품소매",
+      "change_value": "+2.58%",
+      "pct": 2.58
     },
     {
-      "name": "출판",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "IT서비스",
+      "change_value": "+2.43%",
+      "pct": 2.43
+    },
+    {
+      "name": "반도체와반도체장비",
+      "change_value": "-1.77%",
+      "pct": -1.77
+    },
+    {
+      "name": "통신장비",
+      "change_value": "-2.05%",
+      "pct": -2.05
+    },
+    {
+      "name": "비철금속",
+      "change_value": "-2.25%",
+      "pct": -2.25
+    },
+    {
+      "name": "건강관리기술",
+      "change_value": "-2.26%",
+      "pct": -2.26
+    },
+    {
+      "name": "전기장비",
+      "change_value": "-2.38%",
+      "pct": -2.38
     },
     {
       "name": "생물공학",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "방송과엔터테인먼트",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "우주항공과국방",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "전기제품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "전자장비와기기",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "건강관리장비와용품",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "change_value": "-3.02%",
+      "pct": -3.02
     }
   ],
   "article_counts": {
     "종합": 412,
     "경제": 30,
     "부동산": 30,
-    "증권": 85
+    "증권": 86
   },
   "article_count_trend": {
     "종합": {
@@ -3153,9 +3165,9 @@
       "surge": false
     },
     "증권": {
-      "today": 85,
+      "today": 86,
       "yesterday": 90,
-      "change_pct": -5.6,
+      "change_pct": -4.4,
       "surge": false
     }
   }
