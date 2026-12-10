@@ -18329,6 +18329,15 @@
   "2026-12-10": {
     "합병_분할": [
       {
+        "corp_name": "샘표",
+        "corp_code": "00130091",
+        "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+        "rcept_dt": "20261210",
+        "rcept_no": "20261210000717",
+        "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000717",
+        "action": "회사합병결정"
+      },
+      {
         "corp_name": "샘표식품",
         "corp_code": "01167056",
         "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
@@ -18338,8 +18347,28 @@
         "action": "회사합병결정"
       }
     ],
-    "지분인수": [],
-    "영업양수도": [],
+    "지분인수": [
+      {
+        "corp_name": "DL케미칼",
+        "corp_code": "01524817",
+        "report_nm": "타법인주식및출자증권취득결정",
+        "rcept_dt": "20261210",
+        "rcept_no": "20261210000730",
+        "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000730",
+        "action": "타법인주식및출자증권양수결정"
+      }
+    ],
+    "영업양수도": [
+      {
+        "corp_name": "DL케미칼",
+        "corp_code": "01524817",
+        "report_nm": "영업양도결정",
+        "rcept_dt": "20261210",
+        "rcept_no": "20261210000736",
+        "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000736",
+        "action": "영업양도결정"
+      }
+    ],
     "주식교환_이전": [
       {
         "corp_name": "에스케이에코플랜트",
@@ -18368,6 +18397,15 @@
     ],
     "경영권이동_최대주주변경": [],
     "자기주식": [
+      {
+        "corp_name": "SK하이닉스",
+        "corp_code": "00164779",
+        "report_nm": "주요사항보고서(자기주식처분결정)",
+        "rcept_dt": "20261210",
+        "rcept_no": "20261210000762",
+        "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000762",
+        "action": "자기주식처분결정"
+      },
       {
         "corp_name": "CJ ENM",
         "corp_code": "00265324",
@@ -18414,6 +18452,6 @@
         "action": "자기주식취득결정"
       }
     ],
-    "_updated_at": "2026-12-10 17:31:42"
+    "_updated_at": "2026-12-10 18:01:36"
   }
 }
