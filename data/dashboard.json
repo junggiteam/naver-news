@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11 13:15:38",
+  "updated_at": "2026-12-11 13:31:09",
   "market_mood": {
     "label": "급락",
     "emoji": "🔴",
-    "kospi_change": -4.43,
-    "kosdaq_change": -2.86,
-    "kospi_value": 5114.03,
-    "kosdaq_value": 712.76
+    "kospi_change": -4.32,
+    "kosdaq_change": -2.88,
+    "kospi_value": 5119.84,
+    "kosdaq_value": 712.66
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "미국 증시의 불안감이 국내 시장으로 번지며 외국인의 대규모 매도세가 이어져 코스피와 코스닥이 큰 폭으로 하락했다. 시가총액 비중이 큰 반도체 종목이 급락세를 보인 가운데 업종 전반에 걸쳐 하방 압력이 작용했다."
+      "text": "미국 증시의 불안한 흐름이 국내 시장 투자 심리에 부정적인 영향을 미치며 코스피와 코스닥 지수가 동반 하락했다. 외국인 투자자들이 지속적으로 국내 주식을 매도하며 자금이 유출되는 가운데, 반도체를 비롯한 대부분 업종에서 하락세가 나타났다."
     }
   ],
   "daily_term": {
@@ -85,13 +85,22 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "SK",
+      "corp_code": "00181712",
+      "report_nm": "주요사항보고서(자기주식처분결정)",
+      "rcept_dt": "20261211",
+      "rcept_no": "20261211000200",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000200",
+      "ai_explanation": "회사가 보유하고 있던 자사주를 시장에 내다 팔기로 결정했다는 의미입니다."
+    },
+    {
       "corp_name": "한미반도체",
       "corp_code": "00161383",
       "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
       "rcept_dt": "20261211",
       "rcept_no": "20261211000130",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000130",
-      "ai_explanation": "회사가 주가 안정 및 주주 가치 제고를 목적으로 신탁을 통해 자사 주식을 매입하는 것입니다."
+      "ai_explanation": "회사가 자사주를 매입하기 위해 신탁회사와 계약을 맺기로 결정했다는 의미입니다."
     },
     {
       "corp_name": "한화모멘텀",
@@ -100,7 +109,7 @@
       "rcept_dt": "20261211",
       "rcept_no": "20261211000135",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000135",
-      "ai_explanation": "회사가 자금을 조달하기 위해 신주를 발행하여 기존 주주나 제3자에게 배정하는 것입니다."
+      "ai_explanation": "회사가 운영자금 등을 확보하기 위해 새로운 주식을 발행해 자본을 늘리기로 결정했다는 의미입니다."
     },
     {
       "corp_name": "아셈스",
@@ -109,7 +118,7 @@
       "rcept_dt": "20261211",
       "rcept_no": "20261211000085",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000085",
-      "ai_explanation": "회사가 주가 안정 및 주주 가치 제고를 목적으로 신탁을 통해 자사 주식을 매입하는 것입니다."
+      "ai_explanation": "회사가 자사주를 매입하기 위해 신탁회사와 계약을 맺기로 결정했다는 의미입니다."
     },
     {
       "corp_name": "KC그린홀딩스",
@@ -118,7 +127,7 @@
       "rcept_dt": "20261211",
       "rcept_no": "20261211000081",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000081",
-      "ai_explanation": "채권단의 관리 절차를 밟게 된 사실에 대해 이전 공시 내용을 수정하여 다시 알리는 것입니다."
+      "ai_explanation": "채권은행 등으로부터 경영 및 재무 관리를 받는 절차가 시작되어 관련 내용을 정정했다는 의미입니다."
     },
     {
       "corp_name": "아미코젠",
@@ -127,7 +136,7 @@
       "rcept_dt": "20261211",
       "rcept_no": "20261211000003",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000003",
-      "ai_explanation": "회사가 운영자금 등을 마련하기 위해 주주를 대상으로 새 주식을 발행하여 자본을 확충하는 것입니다."
+      "ai_explanation": "회사가 운영자금 등을 확보하기 위해 새로운 주식을 발행해 자본을 늘리기로 결정했다는 의미입니다."
     }
   ],
   "macro_indicators": [
@@ -3020,21 +3029,21 @@
     },
     {
       "name": "미래에셋 1.5X S&P500 VIX S/T선물 ETN",
-      "price": "11,890",
-      "change_percent": "+20.16%",
-      "pct": 20.16
+      "price": "11,850",
+      "change_percent": "+19.76%",
+      "pct": 19.76
     },
     {
       "name": "한투 레버리지천연가스선물 ETN C",
-      "price": "15,495",
-      "change_percent": "+19.01%",
-      "pct": 19.01
+      "price": "15,530",
+      "change_percent": "+19.28%",
+      "pct": 19.28
     },
     {
       "name": "삼성 레버리지 천연가스 선물 ETN D",
-      "price": "12,255",
-      "change_percent": "+18.58%",
-      "pct": 18.58
+      "price": "12,290",
+      "change_percent": "+18.92%",
+      "pct": 18.92
     },
     {
       "name": "N2 레버리지 천연가스 선물 ETN",
@@ -3045,123 +3054,123 @@
   ],
   "top_losers": [
     {
+      "name": "KB 인버스 2X 천연가스 선물 ETN B",
+      "price": "7,720",
+      "change_percent": "-17.96%",
+      "pct": 17.96
+    },
+    {
       "name": "하나 인버스 2X 천연가스 선물 ETN(H)",
-      "price": "9,235",
-      "change_percent": "-17.58%",
-      "pct": 17.58
+      "price": "9,195",
+      "change_percent": "-17.94%",
+      "pct": 17.94
     },
     {
       "name": "메리츠 인버스 2X 천연가스 선물 ETN(H)",
-      "price": "9,290",
-      "change_percent": "-17.42%",
-      "pct": 17.42
-    },
-    {
-      "name": "KB 인버스 2X 천연가스 선물 ETN B",
-      "price": "7,780",
-      "change_percent": "-17.32%",
-      "pct": 17.32
-    },
-    {
-      "name": "한투 인버스2X천연가스선물 ETN B",
-      "price": "7,815",
-      "change_percent": "-16.73%",
-      "pct": 16.73
+      "price": "9,285",
+      "change_percent": "-17.47%",
+      "pct": 17.47
     },
     {
       "name": "삼성 인버스 2X 천연가스 선물 ETN D",
-      "price": "10,685",
-      "change_percent": "-16.65%",
-      "pct": 16.65
+      "price": "10,660",
+      "change_percent": "-16.85%",
+      "pct": 16.85
+    },
+    {
+      "name": "한투 인버스2X천연가스선물 ETN B",
+      "price": "7,845",
+      "change_percent": "-16.41%",
+      "pct": 16.41
     }
   ],
   "sector_performance": [
     {
       "name": "소프트웨어",
-      "change_value": "+10.98%",
-      "pct": 10.98
-    },
-    {
-      "name": "부동산",
-      "change_value": "+0.59%",
-      "pct": 0.59
-    },
-    {
-      "name": "식품",
-      "change_value": "+0.28%",
-      "pct": 0.28
-    },
-    {
-      "name": "자동차부품",
-      "change_value": "+0.14%",
-      "pct": 0.14
+      "change_value": "+13.24%",
+      "pct": 13.24
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "-0.01%",
-      "pct": -0.01
+      "change_value": "+0.52%",
+      "pct": 0.52
+    },
+    {
+      "name": "부동산",
+      "change_value": "+0.46%",
+      "pct": 0.46
+    },
+    {
+      "name": "가정용품",
+      "change_value": "+0.04%",
+      "pct": 0.04
+    },
+    {
+      "name": "식품",
+      "change_value": "+0.02%",
+      "pct": 0.02
     }
   ],
   "sector_heatmap": [
     {
       "name": "소프트웨어",
-      "change_value": "+10.98%",
-      "pct": 10.98
-    },
-    {
-      "name": "부동산",
-      "change_value": "+0.59%",
-      "pct": 0.59
-    },
-    {
-      "name": "식품",
-      "change_value": "+0.28%",
-      "pct": 0.28
-    },
-    {
-      "name": "자동차부품",
-      "change_value": "+0.14%",
-      "pct": 0.14
+      "change_value": "+13.24%",
+      "pct": 13.24
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "-0.01%",
-      "pct": -0.01
+      "change_value": "+0.52%",
+      "pct": 0.52
+    },
+    {
+      "name": "부동산",
+      "change_value": "+0.46%",
+      "pct": 0.46
     },
     {
       "name": "가정용품",
-      "change_value": "-0.10%",
-      "pct": -0.1
+      "change_value": "+0.04%",
+      "pct": 0.04
+    },
+    {
+      "name": "식품",
+      "change_value": "+0.02%",
+      "pct": 0.02
+    },
+    {
+      "name": "담배",
+      "change_value": "+0.00%",
+      "pct": 0.0
     },
     {
       "name": "전기장비",
-      "change_value": "-4.69%",
-      "pct": -4.69
-    },
-    {
-      "name": "은행",
-      "change_value": "-5.04%",
-      "pct": -5.04
+      "change_value": "-4.31%",
+      "pct": -4.31
     },
     {
       "name": "생명보험",
-      "change_value": "-5.04%",
-      "pct": -5.04
+      "change_value": "-4.90%",
+      "pct": -4.9
+    },
+    {
+      "name": "은행",
+      "change_value": "-5.07%",
+      "pct": -5.07
     },
     {
       "name": "전자제품",
-      "change_value": "-5.06%",
-      "pct": -5.06
+      "change_value": "-5.49%",
+      "pct": -5.49
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "-6.22%",
-      "pct": -6.22
+      "change_value": "-6.10%",
+      "pct": -6.1
     },
     {
       "name": "전자장비와기기",
-      "change_value": "-6.67%",
-      "pct": -6.67
+      "change_value": "-6.62%",
+      "pct": -6.62
     }
   ],
   "article_counts": {
