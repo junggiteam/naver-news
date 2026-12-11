@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 08:45:51",
+  "updated_at": "2026-12-11 09:01:34",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
@@ -87,7 +87,7 @@
       "rcept_dt": "20261211",
       "rcept_no": "20261211000003",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000003",
-      "ai_explanation": "회사가 주주 등을 대상으로 신주를 발행하여 자금을 조달하겠다는 결정입니다."
+      "ai_explanation": "회사가 주주 등을 대상으로 신주를 발행해 자본금을 늘리고 운영자금 등을 조달하겠다는 의미입니다."
     }
   ],
   "macro_indicators": [
@@ -2972,94 +2972,125 @@
     "labor": "일반 규정 기준 안내 (공식 오픈 API 없음)"
   },
   "top_gainers": [],
-  "top_losers": [],
+  "top_losers": [
+    {
+      "name": "가온전선",
+      "price": "242,500",
+      "change_percent": "-8.66%",
+      "pct": 8.66
+    },
+    {
+      "name": "두산",
+      "price": "599,000",
+      "change_percent": "-7.70%",
+      "pct": 7.7
+    },
+    {
+      "name": "코오롱",
+      "price": "21,550",
+      "change_percent": "-6.51%",
+      "pct": 6.51
+    },
+    {
+      "name": "디아이",
+      "price": "25,800",
+      "change_percent": "-6.35%",
+      "pct": 6.35
+    },
+    {
+      "name": "SK하이닉스",
+      "price": "1,188,000",
+      "change_percent": "-6.31%",
+      "pct": 6.31
+    }
+  ],
   "sector_performance": [
     {
-      "name": "음료",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "소프트웨어",
+      "change_value": "+4.28%",
+      "pct": 4.28
     },
     {
-      "name": "종이와목재",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "도로와철도운송",
+      "change_value": "+0.74%",
+      "pct": 0.74
     },
     {
-      "name": "호텔,레스토랑,레저",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "사무용전자제품",
+      "change_value": "+0.45%",
+      "pct": 0.45
     },
     {
-      "name": "건강관리업체및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "판매업체",
+      "change_value": "+0.05%",
+      "pct": 0.05
     },
     {
-      "name": "손해보험",
+      "name": "기타",
       "change_value": "+0.00%",
       "pct": 0.0
     }
   ],
   "sector_heatmap": [
     {
-      "name": "음료",
+      "name": "소프트웨어",
+      "change_value": "+4.28%",
+      "pct": 4.28
+    },
+    {
+      "name": "도로와철도운송",
+      "change_value": "+0.74%",
+      "pct": 0.74
+    },
+    {
+      "name": "사무용전자제품",
+      "change_value": "+0.45%",
+      "pct": 0.45
+    },
+    {
+      "name": "판매업체",
+      "change_value": "+0.05%",
+      "pct": 0.05
+    },
+    {
+      "name": "기타",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "종이와목재",
+      "name": "생명과학도구및서비스",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "호텔,레스토랑,레저",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "디스플레이패널",
+      "change_value": "-2.75%",
+      "pct": -2.75
     },
     {
-      "name": "건강관리업체및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "석유와가스",
+      "change_value": "-2.94%",
+      "pct": -2.94
     },
     {
-      "name": "손해보험",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "전기장비",
+      "change_value": "-3.15%",
+      "pct": -3.15
     },
     {
-      "name": "출판",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "생명보험",
+      "change_value": "-4.76%",
+      "pct": -4.76
     },
     {
-      "name": "생물공학",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "방송과엔터테인먼트",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "우주항공과국방",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "전기제품",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "반도체와반도체장비",
+      "change_value": "-4.93%",
+      "pct": -4.93
     },
     {
       "name": "전자장비와기기",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "건강관리장비와용품",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "change_value": "-5.44%",
+      "pct": -5.44
     }
   ],
   "article_counts": {
