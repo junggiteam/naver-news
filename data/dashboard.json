@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11 09:01:34",
+  "updated_at": "2026-12-11 09:31:06",
   "market_mood": {
-    "label": "보합",
-    "emoji": "⚪",
-    "kospi_change": 0.0,
-    "kosdaq_change": 0.0,
-    "kospi_value": 5351.09,
-    "kosdaq_value": 733.78
+    "label": "급락",
+    "emoji": "🔴",
+    "kospi_change": -3.71,
+    "kosdaq_change": -2.76,
+    "kospi_value": 5152.69,
+    "kosdaq_value": 713.53
   },
   "heroes": {
     "종합": {
@@ -64,6 +64,10 @@
     {
       "category": "부동산",
       "text": "빌딩 매각 시도와 임대주택 처분 등 고금리 기조 속 자산 관리 변화 기류"
+    },
+    {
+      "category": "증권",
+      "text": "미국 증시가 급락하면서 투자 심리가 위축된 여파로 코스피와 코스닥 지수가 큰 폭으로 하락하며 장 초반 매도 사이드카가 발동되었다. 미국 내 긴축 우려와 인공지능 관련 자금 불안감이 겹치며 반도체를 비롯한 주요 종목들이 동반 약세를 보였다."
     }
   ],
   "daily_term": {
@@ -87,7 +91,7 @@
       "rcept_dt": "20261211",
       "rcept_no": "20261211000003",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000003",
-      "ai_explanation": "회사가 주주 등을 대상으로 신주를 발행해 자본금을 늘리고 운영자금 등을 조달하겠다는 의미입니다."
+      "ai_explanation": "회사가 신주를 발행하여 자본금을 확충하고 운영 자금 등을 조달하기로 결정했다는 공시입니다."
     }
   ],
   "macro_indicators": [
@@ -2971,126 +2975,157 @@
     "holiday": "한국천문연구원 특일정보 API 실시간 연동",
     "labor": "일반 규정 기준 안내 (공식 오픈 API 없음)"
   },
-  "top_gainers": [],
+  "top_gainers": [
+    {
+      "name": "미래에셋 1.5X S&P500 VIX S/T선물 ETN",
+      "price": "11,900",
+      "change_percent": "+20.26%",
+      "pct": 20.26
+    },
+    {
+      "name": "한투 인버스2X은선물 ETN",
+      "price": "80,560",
+      "change_percent": "+20.07%",
+      "pct": 20.07
+    },
+    {
+      "name": "서연이화",
+      "price": "11,130",
+      "change_percent": "+19.42%",
+      "pct": 19.42
+    },
+    {
+      "name": "한투 레버리지천연가스선물 ETN C",
+      "price": "15,345",
+      "change_percent": "+17.86%",
+      "pct": 17.86
+    },
+    {
+      "name": "신한 블룸버그 2X 천연가스 선물 ETN B",
+      "price": "15,320",
+      "change_percent": "+17.80%",
+      "pct": 17.8
+    }
+  ],
   "top_losers": [
     {
-      "name": "가온전선",
-      "price": "242,500",
-      "change_percent": "-8.66%",
-      "pct": 8.66
+      "name": "메리츠 인버스 2X 천연가스 선물 ETN(H)",
+      "price": "9,405",
+      "change_percent": "-16.40%",
+      "pct": 16.4
     },
     {
-      "name": "두산",
-      "price": "599,000",
-      "change_percent": "-7.70%",
-      "pct": 7.7
+      "name": "하나 인버스 2X 천연가스 선물 ETN(H)",
+      "price": "9,370",
+      "change_percent": "-16.38%",
+      "pct": 16.38
     },
     {
-      "name": "코오롱",
-      "price": "21,550",
-      "change_percent": "-6.51%",
-      "pct": 6.51
+      "name": "KB 인버스 2X 천연가스 선물 ETN B",
+      "price": "7,895",
+      "change_percent": "-16.10%",
+      "pct": 16.1
     },
     {
-      "name": "디아이",
-      "price": "25,800",
-      "change_percent": "-6.35%",
-      "pct": 6.35
+      "name": "삼성 인버스 2X 천연가스 선물 ETN D",
+      "price": "10,815",
+      "change_percent": "-15.64%",
+      "pct": 15.64
     },
     {
-      "name": "SK하이닉스",
-      "price": "1,188,000",
-      "change_percent": "-6.31%",
-      "pct": 6.31
+      "name": "한투 인버스2X천연가스선물 ETN B",
+      "price": "7,925",
+      "change_percent": "-15.56%",
+      "pct": 15.56
     }
   ],
   "sector_performance": [
     {
       "name": "소프트웨어",
-      "change_value": "+4.28%",
-      "pct": 4.28
+      "change_value": "+8.61%",
+      "pct": 8.61
     },
     {
-      "name": "도로와철도운송",
-      "change_value": "+0.74%",
-      "pct": 0.74
+      "name": "창업투자",
+      "change_value": "+0.37%",
+      "pct": 0.37
     },
     {
-      "name": "사무용전자제품",
-      "change_value": "+0.45%",
-      "pct": 0.45
+      "name": "담배",
+      "change_value": "+0.06%",
+      "pct": 0.06
     },
     {
-      "name": "판매업체",
-      "change_value": "+0.05%",
-      "pct": 0.05
+      "name": "가정용품",
+      "change_value": "-0.04%",
+      "pct": -0.04
     },
     {
-      "name": "기타",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "식품",
+      "change_value": "-0.05%",
+      "pct": -0.05
     }
   ],
   "sector_heatmap": [
     {
       "name": "소프트웨어",
-      "change_value": "+4.28%",
-      "pct": 4.28
+      "change_value": "+8.61%",
+      "pct": 8.61
+    },
+    {
+      "name": "창업투자",
+      "change_value": "+0.37%",
+      "pct": 0.37
+    },
+    {
+      "name": "담배",
+      "change_value": "+0.06%",
+      "pct": 0.06
+    },
+    {
+      "name": "가정용품",
+      "change_value": "-0.04%",
+      "pct": -0.04
+    },
+    {
+      "name": "식품",
+      "change_value": "-0.05%",
+      "pct": -0.05
     },
     {
       "name": "도로와철도운송",
-      "change_value": "+0.74%",
-      "pct": 0.74
-    },
-    {
-      "name": "사무용전자제품",
-      "change_value": "+0.45%",
-      "pct": 0.45
-    },
-    {
-      "name": "판매업체",
-      "change_value": "+0.05%",
-      "pct": 0.05
-    },
-    {
-      "name": "기타",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "change_value": "-0.09%",
+      "pct": -0.09
     },
     {
       "name": "생명과학도구및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "change_value": "-3.50%",
+      "pct": -3.5
     },
     {
-      "name": "디스플레이패널",
-      "change_value": "-2.75%",
-      "pct": -2.75
-    },
-    {
-      "name": "석유와가스",
-      "change_value": "-2.94%",
-      "pct": -2.94
+      "name": "생물공학",
+      "change_value": "-3.95%",
+      "pct": -3.95
     },
     {
       "name": "전기장비",
-      "change_value": "-3.15%",
-      "pct": -3.15
+      "change_value": "-4.31%",
+      "pct": -4.31
     },
     {
-      "name": "생명보험",
-      "change_value": "-4.76%",
-      "pct": -4.76
+      "name": "전자제품",
+      "change_value": "-5.29%",
+      "pct": -5.29
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "-4.93%",
-      "pct": -4.93
+      "change_value": "-5.42%",
+      "pct": -5.42
     },
     {
       "name": "전자장비와기기",
-      "change_value": "-5.44%",
-      "pct": -5.44
+      "change_value": "-6.20%",
+      "pct": -6.2
     }
   ],
   "article_counts": {
