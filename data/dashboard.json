@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-14 15:31:16",
+  "updated_at": "2026-12-14 16:01:24",
   "market_mood": {
     "label": "상승",
     "emoji": "🔵",
-    "kospi_change": 1.45,
-    "kosdaq_change": 3.67,
-    "kospi_value": 5137.63,
-    "kosdaq_value": 733.85
+    "kospi_change": 1.32,
+    "kosdaq_change": 3.71,
+    "kospi_value": 5131.24,
+    "kosdaq_value": 734.17
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "최근 낙폭이 과했다는 인식에 따른 반발 매수세가 유입되며 코스피와 코스닥 지수가 동반 상승했다. 이와 함께 인공지능 관련 보안주와 반도체 투자 관련주, 유가 하락 및 엔저 현상으로 수혜가 기대되는 항공주 등으로 매수세가 확산하며 지수 상승을 견인했다."
+      "text": "미국 기술주 반등으로 인한 투자 심리 개선과 환율 하락세가 시장에 긍정적인 영향을 미쳤다. 기관의 매수세가 유입되면서 코스피와 코스닥 지수 모두 상승 마감했다. 특히 AI 보안 관련주가 강세를 보였으며 외국인의 매도세에도 불구하고 지수 반등이 이루어졌다."
     }
   ],
   "daily_term": {
@@ -84,13 +84,31 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "유디엠텍",
+      "corp_code": "01498576",
+      "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+      "rcept_dt": "20261214",
+      "rcept_no": "20261214000270",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000270",
+      "ai_explanation": "기존에 발표한 유상증자 계획의 세부 내용이나 일정을 변경한다는 의미입니다."
+    },
+    {
+      "corp_name": "멤레이비티",
+      "corp_code": "00583026",
+      "report_nm": "주요사항보고서(자기전환사채만기전취득결정)",
+      "rcept_dt": "20261214",
+      "rcept_no": "20261214000262",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000262",
+      "ai_explanation": "회사가 발행한 전환사채를 만기 전에 미리 되사서 소각하거나 보유하겠다는 의미입니다."
+    },
+    {
       "corp_name": "멤레이비티",
       "corp_code": "00583026",
       "report_nm": "[기재정정]주요사항보고서(유형자산양수결정)",
       "rcept_dt": "20261214",
       "rcept_no": "20261214000260",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000260",
-      "ai_explanation": "회사가 건물이나 토지 등 유형자산을 사들이기로 한 계획을 수정하여 공시함."
+      "ai_explanation": "기존에 발표한 건물, 토지 등 유형자산 매입 계획의 내용을 수정한다는 의미입니다."
     },
     {
       "corp_name": "휘라포토닉스",
@@ -99,7 +117,7 @@
       "rcept_dt": "20261214",
       "rcept_no": "20261214000245",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000245",
-      "ai_explanation": "회사가 새로운 주식을 발행해 자금을 조달하려는 계획을 수정하여 공시함."
+      "ai_explanation": "기존에 발표한 유상증자 계획의 세부 내용이나 일정을 변경한다는 의미입니다."
     },
     {
       "corp_name": "LB세미콘",
@@ -108,7 +126,7 @@
       "rcept_dt": "20261214",
       "rcept_no": "20261214000223",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000223",
-      "ai_explanation": "회사가 발행했던 전환사채를 만기 전에 직접 사들여 소각하거나 보유하기로 결정함."
+      "ai_explanation": "회사가 발행한 전환사채를 만기 전에 미리 되사서 소각하거나 보유하겠다는 의미입니다."
     },
     {
       "corp_name": "바이브컴퍼니",
@@ -117,7 +135,7 @@
       "rcept_dt": "20261214",
       "rcept_no": "20261214000213",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000213",
-      "ai_explanation": "회사가 새로운 주식을 발행해 자금을 조달하려는 계획을 수정하여 공시함."
+      "ai_explanation": "기존에 발표한 유상증자 계획의 세부 내용이나 일정을 변경한다는 의미입니다."
     },
     {
       "corp_name": "보락",
@@ -126,7 +144,7 @@
       "rcept_dt": "20261214",
       "rcept_no": "20261214000142",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000142",
-      "ai_explanation": "회사가 신탁 방식으로 진행하던 자기주식 취득 계약을 종료하기로 결정함."
+      "ai_explanation": "자사주를 사들이기 위해 증권사와 맺었던 신탁 계약을 중도 종료한다는 의미입니다."
     },
     {
       "corp_name": "지피씨",
@@ -135,7 +153,7 @@
       "rcept_dt": "20261214",
       "rcept_no": "20261214000061",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000061",
-      "ai_explanation": "회사가 영업활동 등에 필요한 건물, 설비 등 비유동자산을 매입하기로 결정함."
+      "ai_explanation": "영업활동 등을 위해 건물, 기계장치 등 큰 규모의 자산을 새로 매입한다는 의미입니다."
     },
     {
       "corp_name": "녹십자홀딩스",
@@ -144,7 +162,7 @@
       "rcept_dt": "20261214",
       "rcept_no": "20261214000002",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000002",
-      "ai_explanation": "회사가 보유하고 있던 자기주식을 시장에 팔거나 특정 대상에게 넘기기로 결정함."
+      "ai_explanation": "회사가 보유하고 있던 자사주를 시장에 내다 팔거나 특정인에게 양도한다는 의미입니다."
     }
   ],
   "macro_indicators": [
@@ -3093,129 +3111,129 @@
   "top_losers": [
     {
       "name": "미래에셋 1.5X S&P500 VIX S/T선물 ETN",
-      "price": "10,845",
-      "change_percent": "-9.40%",
-      "pct": 9.4
+      "price": "10,805",
+      "change_percent": "-9.73%",
+      "pct": 9.73
     },
     {
-      "name": "MH에탄올",
-      "price": "1,872",
-      "change_percent": "-8.24%",
-      "pct": 8.24
-    },
-    {
-      "name": "신한 인버스 2X 코스닥 150 선물 ETN",
-      "price": "1,898",
-      "change_percent": "-9.19%",
-      "pct": 9.19
-    },
-    {
-      "name": "미래에셋 인버스 2X 코스닥150 선물 ETN",
-      "price": "1,881",
-      "change_percent": "-9.13%",
-      "pct": 9.13
+      "name": "한투 인버스2X코스닥150선물 ETN",
+      "price": "1,903",
+      "change_percent": "-9.38%",
+      "pct": 9.38
     },
     {
       "name": "KB 인버스 2X KOSDAQ 150 선물 ETN",
       "price": "1,881",
       "change_percent": "-9.13%",
       "pct": 9.13
+    },
+    {
+      "name": "신한 인버스 2X 코스닥 150 선물 ETN",
+      "price": "1,902",
+      "change_percent": "-9.00%",
+      "pct": 9.0
+    },
+    {
+      "name": "미래에셋 인버스 2X 코스닥150 선물 ETN",
+      "price": "1,884",
+      "change_percent": "-8.99%",
+      "pct": 8.99
     }
   ],
   "sector_performance": [
     {
       "name": "소프트웨어",
-      "change_value": "+13.30%",
-      "pct": 13.3
+      "change_value": "+13.35%",
+      "pct": 13.35
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "+8.78%",
-      "pct": 8.78
+      "change_value": "+8.77%",
+      "pct": 8.77
     },
     {
       "name": "생물공학",
-      "change_value": "+8.14%",
-      "pct": 8.14
+      "change_value": "+8.22%",
+      "pct": 8.22
     },
     {
       "name": "창업투자",
-      "change_value": "+6.43%",
-      "pct": 6.43
+      "change_value": "+6.60%",
+      "pct": 6.6
     },
     {
-      "name": "전기유틸리티",
-      "change_value": "+6.36%",
-      "pct": 6.36
+      "name": "생명과학도구및서비스",
+      "change_value": "+6.29%",
+      "pct": 6.29
     }
   ],
   "sector_heatmap": [
     {
       "name": "소프트웨어",
-      "change_value": "+13.30%",
-      "pct": 13.3
+      "change_value": "+13.35%",
+      "pct": 13.35
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "+8.78%",
-      "pct": 8.78
+      "change_value": "+8.77%",
+      "pct": 8.77
     },
     {
       "name": "생물공학",
-      "change_value": "+8.14%",
-      "pct": 8.14
+      "change_value": "+8.22%",
+      "pct": 8.22
     },
     {
       "name": "창업투자",
-      "change_value": "+6.43%",
-      "pct": 6.43
+      "change_value": "+6.60%",
+      "pct": 6.6
     },
     {
-      "name": "전기유틸리티",
-      "change_value": "+6.36%",
-      "pct": 6.36
+      "name": "생명과학도구및서비스",
+      "change_value": "+6.29%",
+      "pct": 6.29
     },
     {
       "name": "레저용장비와제품",
-      "change_value": "+6.34%",
-      "pct": 6.34
+      "change_value": "+6.23%",
+      "pct": 6.23
     },
     {
-      "name": "가스유틸리티",
-      "change_value": "-0.32%",
-      "pct": -0.32
+      "name": "운송인프라",
+      "change_value": "-0.20%",
+      "pct": -0.2
     },
     {
       "name": "복합기업",
-      "change_value": "-0.44%",
-      "pct": -0.44
+      "change_value": "-0.58%",
+      "pct": -0.58
     },
     {
       "name": "전문소매",
-      "change_value": "-0.69%",
-      "pct": -0.69
+      "change_value": "-0.61%",
+      "pct": -0.61
     },
     {
       "name": "생명보험",
-      "change_value": "-1.53%",
-      "pct": -1.53
-    },
-    {
-      "name": "손해보험",
-      "change_value": "-2.65%",
-      "pct": -2.65
+      "change_value": "-1.38%",
+      "pct": -1.38
     },
     {
       "name": "해운사",
-      "change_value": "-2.87%",
-      "pct": -2.87
+      "change_value": "-2.35%",
+      "pct": -2.35
+    },
+    {
+      "name": "손해보험",
+      "change_value": "-2.50%",
+      "pct": -2.5
     }
   ],
   "article_counts": {
     "종합": 401,
     "경제": 30,
     "부동산": 30,
-    "증권": 74
+    "증권": 76
   },
   "article_count_trend": {
     "종합": {
@@ -3237,9 +3255,9 @@
       "surge": false
     },
     "증권": {
-      "today": 74,
+      "today": 76,
       "yesterday": 61,
-      "change_pct": 21.3,
+      "change_pct": 24.6,
       "surge": false
     }
   }
