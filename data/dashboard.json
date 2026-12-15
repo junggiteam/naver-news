@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-15 13:31:19",
+  "updated_at": "2026-12-15 14:01:32",
   "market_mood": {
-    "label": "급락",
-    "emoji": "🔴",
-    "kospi_change": -4.49,
-    "kosdaq_change": -2.47,
-    "kospi_value": 4900.74,
-    "kosdaq_value": 716.03
+    "label": "하락",
+    "emoji": "🟠",
+    "kospi_change": -4.08,
+    "kosdaq_change": -1.32,
+    "kospi_value": 4921.89,
+    "kosdaq_value": 724.49
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "미국발 금리 인상 기조와 강달러 현상이 지속되는 가운데, 인공지능 관련 규제 우려와 물가 경계심이 맞물리며 외국인 투자자의 대규모 매도세가 이어졌다. 삼성전자를 비롯한 주요 대형주가 약세를 보인 영향으로 코스피와 코스닥 지수가 동반 하락했다."
+      "text": "외국인 투자자가 2조 원 규모의 주식을 대거 매도하면서 코스피가 4%대 급락세를 보였고 코스닥 또한 하락 마감했다. 글로벌 시장 내 강달러 현상이 지속되는 가운데 미중 무역 갈등 등 대외적 불확실성이 커지며 투자 심리가 위축된 결과로 풀이된다."
     }
   ],
   "daily_term": {
@@ -85,13 +85,31 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "농업회사법인팜스코바이오인티",
+      "corp_code": "01025282",
+      "report_nm": "타인을위한채무보증결정",
+      "rcept_dt": "20261215",
+      "rcept_no": "20261215000129",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000129",
+      "ai_explanation": "회사가 타인(계열사 등)의 채무에 대해 보증을 서기로 결정했다는 공시입니다."
+    },
+    {
+      "corp_name": "광무",
+      "corp_code": "00186452",
+      "report_nm": "주요사항보고서(자기주식취득신탁계약해지결정)",
+      "rcept_dt": "20261215",
+      "rcept_no": "20261215000104",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000104",
+      "ai_explanation": "회사가 자기주식을 사들이기로 했던 신탁 계약을 중도 해지한다는 공시입니다."
+    },
+    {
       "corp_name": "우양에이치씨",
       "corp_code": "00450931",
       "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
       "rcept_dt": "20261215",
       "rcept_no": "20261215000089",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000089",
-      "ai_explanation": "회사가 주가 안정 및 주주 가치 제고를 목적으로 신탁기관을 통해 자사주를 매입하기로 결정한 것입니다."
+      "ai_explanation": "회사가 자기주식을 사들이기 위해 신탁 계약을 새로 체결한다는 공시입니다."
     }
   ],
   "macro_indicators": [
@@ -3029,30 +3047,42 @@
       "pct": 29.89
     },
     {
-      "name": "크라운해태홀딩스우",
-      "price": "5,990",
-      "change_percent": "+20.77%",
-      "pct": 20.77
+      "name": "오리엔트바이오",
+      "price": "1,536",
+      "change_percent": "+27.36%",
+      "pct": 27.36
     },
     {
-      "name": "오리엔트바이오",
-      "price": "1,539",
-      "change_percent": "+27.61%",
-      "pct": 27.61
+      "name": "크라운해태홀딩스우",
+      "price": "6,260",
+      "change_percent": "+26.21%",
+      "pct": 26.21
     },
     {
       "name": "깨끗한나라",
-      "price": "1,840",
-      "change_percent": "+19.95%",
-      "pct": 19.95
+      "price": "1,827",
+      "change_percent": "+19.10%",
+      "pct": 19.1
     }
   ],
   "top_losers": [
     {
+      "name": "KIWOOM SK하이닉스선물단일종목레버리지",
+      "price": "3,005",
+      "change_percent": "-12.52%",
+      "pct": 12.52
+    },
+    {
+      "name": "SOL SK하이닉스단일종목레버리지",
+      "price": "3,050",
+      "change_percent": "-12.36%",
+      "pct": 12.36
+    },
+    {
       "name": "미래에셋 레버리지 SK하이닉스 단일종목ETN",
-      "price": "3,670",
-      "change_percent": "-13.14%",
-      "pct": 13.14
+      "price": "3,715",
+      "change_percent": "-12.07%",
+      "pct": 12.07
     },
     {
       "name": "인디에프",
@@ -3061,76 +3091,64 @@
       "pct": 11.99
     },
     {
-      "name": "SOL SK하이닉스단일종목레버리지",
-      "price": "3,045",
-      "change_percent": "-12.50%",
-      "pct": 12.5
-    },
-    {
-      "name": "KODEX SK하이닉스단일종목레버리지",
-      "price": "3,625",
-      "change_percent": "-12.23%",
-      "pct": 12.23
-    },
-    {
-      "name": "TIGER SK하이닉스단일종목레버리지",
-      "price": "3,080",
-      "change_percent": "-12.25%",
-      "pct": 12.25
+      "name": "ACE SK하이닉스단일종목레버리지",
+      "price": "3,170",
+      "change_percent": "-10.33%",
+      "pct": 10.33
     }
   ],
   "sector_performance": [
     {
       "name": "건강관리기술",
-      "change_value": "+3.24%",
-      "pct": 3.24
+      "change_value": "+4.72%",
+      "pct": 4.72
     },
     {
       "name": "판매업체",
+      "change_value": "+1.87%",
+      "pct": 1.87
+    },
+    {
+      "name": "다각화된소비자서비스",
       "change_value": "+0.94%",
       "pct": 0.94
     },
     {
-      "name": "가정용품",
+      "name": "인터넷과카탈로그소매",
       "change_value": "+0.85%",
       "pct": 0.85
     },
     {
-      "name": "다각화된소비자서비스",
-      "change_value": "+0.64%",
-      "pct": 0.64
-    },
-    {
-      "name": "인터넷과카탈로그소매",
-      "change_value": "+0.55%",
-      "pct": 0.55
+      "name": "가정용품",
+      "change_value": "+0.56%",
+      "pct": 0.56
     }
   ],
   "sector_heatmap": [
     {
       "name": "건강관리기술",
-      "change_value": "+3.24%",
-      "pct": 3.24
+      "change_value": "+4.72%",
+      "pct": 4.72
     },
     {
       "name": "판매업체",
+      "change_value": "+1.87%",
+      "pct": 1.87
+    },
+    {
+      "name": "다각화된소비자서비스",
       "change_value": "+0.94%",
       "pct": 0.94
     },
     {
-      "name": "가정용품",
+      "name": "인터넷과카탈로그소매",
       "change_value": "+0.85%",
       "pct": 0.85
     },
     {
-      "name": "다각화된소비자서비스",
-      "change_value": "+0.64%",
-      "pct": 0.64
-    },
-    {
-      "name": "인터넷과카탈로그소매",
-      "change_value": "+0.55%",
-      "pct": 0.55
+      "name": "가정용품",
+      "change_value": "+0.56%",
+      "pct": 0.56
     },
     {
       "name": "다각화된통신서비스",
@@ -3138,34 +3156,34 @@
       "pct": 0.31
     },
     {
-      "name": "가정용기기와용품",
-      "change_value": "-5.58%",
-      "pct": -5.58
-    },
-    {
       "name": "증권",
-      "change_value": "-5.84%",
-      "pct": -5.84
+      "change_value": "-5.38%",
+      "pct": -5.38
     },
     {
       "name": "제약",
-      "change_value": "-5.88%",
-      "pct": -5.88
+      "change_value": "-5.40%",
+      "pct": -5.4
+    },
+    {
+      "name": "가정용기기와용품",
+      "change_value": "-5.49%",
+      "pct": -5.49
     },
     {
       "name": "항공사",
-      "change_value": "-5.96%",
-      "pct": -5.96
+      "change_value": "-5.78%",
+      "pct": -5.78
     },
     {
       "name": "생명보험",
-      "change_value": "-7.19%",
-      "pct": -7.19
+      "change_value": "-7.12%",
+      "pct": -7.12
     },
     {
       "name": "은행",
-      "change_value": "-8.33%",
-      "pct": -8.33
+      "change_value": "-8.47%",
+      "pct": -8.47
     }
   ],
   "article_counts": {
