@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-15 15:01:33",
+  "updated_at": "2026-12-15 15:31:20",
   "market_mood": {
-    "label": "하락",
-    "emoji": "🟠",
-    "kospi_change": -2.81,
-    "kosdaq_change": 0.52,
-    "kospi_value": 4986.82,
-    "kosdaq_value": 738.01
+    "label": "보합",
+    "emoji": "⚪",
+    "kospi_change": -2.68,
+    "kosdaq_change": 0.88,
+    "kospi_value": 4993.61,
+    "kosdaq_value": 740.61
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "외국인이 코스피 시장에서 2조 6천억 원 규모의 대규모 매도세를 보이면서 지수가 2.81% 하락했다. 인공지능 관련 종목에서 시작된 투자 심리 위축이 시장 전반으로 확산하며 코스피는 침체 국면을 보였으나, 코스닥은 개별 종목의 영향으로 0.52% 상승하며 엇갈린 흐름을 나타냈다."
+      "text": "코스피는 외국인 투자자의 2조 6천억 원 규모 매도세가 집중되면서 2.68% 하락 마감했다. 반면 코스닥은 하이브 등 특정 종목의 움직임과 시장 내 개별 재료들이 맞물리며 지수 차별화 양상을 보였다."
     }
   ],
   "daily_term": {
@@ -85,13 +85,31 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "인산가",
+      "corp_code": "01243161",
+      "report_nm": "주요사항보고서(유상증자결정)",
+      "rcept_dt": "20261215",
+      "rcept_no": "20261215000210",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000210",
+      "ai_explanation": "회사가 주주로부터 자금을 조달하기 위해 신주를 발행하는 결정입니다."
+    },
+    {
+      "corp_name": "APS",
+      "corp_code": "00296078",
+      "report_nm": "주요사항보고서(자기주식취득신탁계약해지결정)",
+      "rcept_dt": "20261215",
+      "rcept_no": "20261215000201",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000201",
+      "ai_explanation": "회사가 자사주 매입을 위해 은행 등과 맺었던 신탁 계약을 종료하는 결정입니다."
+    },
+    {
       "corp_name": "삼천리자전거",
       "corp_code": "00128607",
       "report_nm": "주요사항보고서(자기주식취득신탁계약해지결정)",
       "rcept_dt": "20261215",
       "rcept_no": "20261215000177",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000177",
-      "ai_explanation": "회사 자금을 맡겨 자사주를 사들이던 신탁 계약을 종료한다는 공시입니다."
+      "ai_explanation": "회사가 자사주 매입을 위해 은행 등과 맺었던 신탁 계약을 종료하는 결정입니다."
     },
     {
       "corp_name": "오건에코텍",
@@ -100,7 +118,7 @@
       "rcept_dt": "20261215",
       "rcept_no": "20261215000151",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000151",
-      "ai_explanation": "기존에 공시한 유상증자 내용 중 일부 항목을 수정하여 다시 알리는 공시입니다."
+      "ai_explanation": "기존에 공시한 유상증자 결정 내용 중 일부 항목을 수정하는 공시입니다."
     },
     {
       "corp_name": "오건에코텍",
@@ -109,7 +127,7 @@
       "rcept_dt": "20261215",
       "rcept_no": "20261215000148",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000148",
-      "ai_explanation": "기존에 공시한 유상증자 내용 중 일부 항목을 수정하여 다시 알리는 공시입니다."
+      "ai_explanation": "기존에 공시한 유상증자 결정 내용 중 일부 항목을 수정하는 공시입니다."
     },
     {
       "corp_name": "농업회사법인팜스코바이오인티",
@@ -118,7 +136,7 @@
       "rcept_dt": "20261215",
       "rcept_no": "20261215000129",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000129",
-      "ai_explanation": "회사가 다른 법인의 채무를 대신 갚아주기로 약속하여 보증을 서는 공시입니다."
+      "ai_explanation": "계열사나 타인의 채무에 대해 회사가 대신 갚을 책임을 지기로 결정한 것입니다."
     },
     {
       "corp_name": "광무",
@@ -127,7 +145,7 @@
       "rcept_dt": "20261215",
       "rcept_no": "20261215000104",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000104",
-      "ai_explanation": "회사 자금을 맡겨 자사주를 사들이던 신탁 계약을 종료한다는 공시입니다."
+      "ai_explanation": "회사가 자사주 매입을 위해 은행 등과 맺었던 신탁 계약을 종료하는 결정입니다."
     },
     {
       "corp_name": "우양에이치씨",
@@ -136,7 +154,7 @@
       "rcept_dt": "20261215",
       "rcept_no": "20261215000089",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000089",
-      "ai_explanation": "회사 자금을 맡겨 자사주를 새로 사들이기로 신탁 계약을 맺는 공시입니다."
+      "ai_explanation": "회사가 자사주를 사들이기 위해 은행 등과 신탁 계약을 새로 체결하는 결정입니다."
     }
   ],
   "macro_indicators": [
@@ -3075,142 +3093,142 @@
     },
     {
       "name": "오리엔트바이오",
-      "price": "1,565",
-      "change_percent": "+29.77%",
-      "pct": 29.77
+      "price": "1,567",
+      "change_percent": "+29.93%",
+      "pct": 29.93
     },
     {
       "name": "크라운해태홀딩스우",
-      "price": "6,400",
-      "change_percent": "+29.03%",
-      "pct": 29.03
+      "price": "6,440",
+      "change_percent": "+29.84%",
+      "pct": 29.84
     },
     {
       "name": "깨끗한나라",
-      "price": "1,799",
-      "change_percent": "+17.28%",
-      "pct": 17.28
+      "price": "1,792",
+      "change_percent": "+16.82%",
+      "pct": 16.82
     }
   ],
   "top_losers": [
     {
-      "name": "MH에탄올",
-      "price": "1,659",
-      "change_percent": "-11.38%",
-      "pct": 11.38
+      "name": "인디에프",
+      "price": "2,930",
+      "change_percent": "-11.08%",
+      "pct": 11.08
     },
     {
-      "name": "인디에프",
-      "price": "2,945",
-      "change_percent": "-10.62%",
-      "pct": 10.62
+      "name": "MH에탄올",
+      "price": "1,668",
+      "change_percent": "-10.90%",
+      "pct": 10.9
     },
     {
       "name": "롯데쇼핑",
-      "price": "71,900",
-      "change_percent": "-10.57%",
-      "pct": 10.57
+      "price": "72,100",
+      "change_percent": "-10.32%",
+      "pct": 10.32
     },
     {
-      "name": "GS",
-      "price": "75,400",
-      "change_percent": "-8.83%",
-      "pct": 8.83
+      "name": "한화머시너리앤서비스홀딩스",
+      "price": "6,510",
+      "change_percent": "-8.18%",
+      "pct": 8.18
     },
     {
       "name": "하나금융지주",
-      "price": "104,700",
-      "change_percent": "-8.56%",
-      "pct": 8.56
+      "price": "105,600",
+      "change_percent": "-7.77%",
+      "pct": 7.77
     }
   ],
   "sector_performance": [
     {
       "name": "건강관리기술",
-      "change_value": "+6.95%",
-      "pct": 6.95
+      "change_value": "+7.52%",
+      "pct": 7.52
     },
     {
       "name": "판매업체",
-      "change_value": "+3.08%",
-      "pct": 3.08
+      "change_value": "+3.48%",
+      "pct": 3.48
     },
     {
-      "name": "생명과학도구및서비스",
-      "change_value": "+2.34%",
-      "pct": 2.34
+      "name": "다각화된통신서비스",
+      "change_value": "+2.48%",
+      "pct": 2.48
     },
     {
       "name": "IT서비스",
-      "change_value": "+2.19%",
-      "pct": 2.19
+      "change_value": "+2.27%",
+      "pct": 2.27
     },
     {
-      "name": "소프트웨어",
-      "change_value": "+1.58%",
-      "pct": 1.58
+      "name": "생명과학도구및서비스",
+      "change_value": "+2.13%",
+      "pct": 2.13
     }
   ],
   "sector_heatmap": [
     {
       "name": "건강관리기술",
-      "change_value": "+6.95%",
-      "pct": 6.95
+      "change_value": "+7.52%",
+      "pct": 7.52
     },
     {
       "name": "판매업체",
-      "change_value": "+3.08%",
-      "pct": 3.08
+      "change_value": "+3.48%",
+      "pct": 3.48
     },
     {
-      "name": "생명과학도구및서비스",
-      "change_value": "+2.34%",
-      "pct": 2.34
+      "name": "다각화된통신서비스",
+      "change_value": "+2.48%",
+      "pct": 2.48
     },
     {
       "name": "IT서비스",
-      "change_value": "+2.19%",
-      "pct": 2.19
+      "change_value": "+2.27%",
+      "pct": 2.27
     },
     {
-      "name": "소프트웨어",
-      "change_value": "+1.58%",
-      "pct": 1.58
+      "name": "생명과학도구및서비스",
+      "change_value": "+2.13%",
+      "pct": 2.13
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "+1.05%",
-      "pct": 1.05
+      "change_value": "+1.21%",
+      "pct": 1.21
+    },
+    {
+      "name": "백화점과일반상점",
+      "change_value": "-4.18%",
+      "pct": -4.18
+    },
+    {
+      "name": "증권",
+      "change_value": "-4.21%",
+      "pct": -4.21
     },
     {
       "name": "가정용기기와용품",
-      "change_value": "-4.63%",
-      "pct": -4.63
+      "change_value": "-4.59%",
+      "pct": -4.59
     },
     {
-      "name": "손해보험",
+      "name": "항공사",
+      "change_value": "-4.82%",
+      "pct": -4.82
+    },
+    {
+      "name": "생명보험",
       "change_value": "-4.94%",
       "pct": -4.94
     },
     {
-      "name": "해운사",
-      "change_value": "-5.11%",
-      "pct": -5.11
-    },
-    {
-      "name": "항공사",
-      "change_value": "-5.61%",
-      "pct": -5.61
-    },
-    {
-      "name": "생명보험",
-      "change_value": "-5.99%",
-      "pct": -5.99
-    },
-    {
       "name": "은행",
-      "change_value": "-7.62%",
-      "pct": -7.62
+      "change_value": "-7.10%",
+      "pct": -7.1
     }
   ],
   "article_counts": {
