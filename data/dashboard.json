@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16 13:15:42",
+  "updated_at": "2026-12-16 13:31:15",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": 0.98,
-    "kosdaq_change": -0.55,
-    "kospi_value": 5059.3,
-    "kosdaq_value": 736.45
+    "kospi_change": 0.8,
+    "kosdaq_change": -0.85,
+    "kospi_value": 5050.11,
+    "kosdaq_value": 734.25
   },
   "heroes": {
     "종합": {
@@ -80,13 +80,22 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "울산에너루트2호",
+      "corp_code": "01712944",
+      "report_nm": "유상증자결정",
+      "rcept_dt": "20261216",
+      "rcept_no": "20261216000167",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000167",
+      "ai_explanation": "회사가 주식을 새로 발행하여 자금을 조달하겠다는 의미입니다."
+    },
+    {
       "corp_name": "캠시스",
       "corp_code": "00330044",
       "report_nm": "[첨부정정]주요사항보고서(자기전환사채만기전취득결정)",
       "rcept_dt": "20261216",
       "rcept_no": "20261216000069",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000069",
-      "ai_explanation": "회사가 발행했던 전환사채를 만기 전에 되사들여 소각하거나 보유하겠다는 결정입니다."
+      "ai_explanation": "회사가 발행했던 전환사채를 만기 전에 미리 되사서 소각하거나 보유하겠다는 의미입니다."
     },
     {
       "corp_name": "엘에스이모빌리티솔루션",
@@ -95,7 +104,7 @@
       "rcept_dt": "20261216",
       "rcept_no": "20261216000063",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000063",
-      "ai_explanation": "회사가 계열사나 관계사의 채무에 대해 보증을 서주기로 결정했다는 의미입니다."
+      "ai_explanation": "회사가 타인이나 계열사의 채무에 대해 보증을 서주기로 결정했다는 의미입니다."
     },
     {
       "corp_name": "에스케이인텔릭스서비스",
@@ -104,7 +113,7 @@
       "rcept_dt": "20261216",
       "rcept_no": "20261216000058",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000058",
-      "ai_explanation": "회사가 신주를 발행하여 자본금을 확충하고 운영 자금 등을 조달하겠다는 계획입니다."
+      "ai_explanation": "회사가 주식을 새로 발행하여 운영 자금 등을 조달하겠다는 의미입니다."
     },
     {
       "corp_name": "포스코플로우",
@@ -113,7 +122,7 @@
       "rcept_dt": "20261216",
       "rcept_no": "20261216000041",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000041",
-      "ai_explanation": "회사가 계열사나 관계사의 채무에 대해 보증을 서주기로 결정했다는 의미입니다."
+      "ai_explanation": "회사가 타인이나 계열사의 채무에 대해 보증을 서주기로 결정했다는 의미입니다."
     },
     {
       "corp_name": "고려아연",
@@ -122,7 +131,7 @@
       "rcept_dt": "20261216",
       "rcept_no": "20261216000019",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000019",
-      "ai_explanation": "회사와 관련된 소송 제기 사실 및 그 내용에 대해 정정 사항을 공시한 것입니다."
+      "ai_explanation": "회사가 관련된 소송 내용이 변경되어 이를 수정하여 다시 공시했다는 의미입니다."
     },
     {
       "corp_name": "한미글로벌",
@@ -131,7 +140,7 @@
       "rcept_dt": "20261216",
       "rcept_no": "20261216000003",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000003",
-      "ai_explanation": "회사가 보유하고 있던 다른 회사의 주식을 매각하여 자산을 처분하기로 결정한 것입니다."
+      "ai_explanation": "회사가 보유하고 있던 다른 회사의 주식을 매각하기로 결정했다는 의미입니다."
     },
     {
       "corp_name": "고려아연",
@@ -140,7 +149,7 @@
       "rcept_dt": "20261216",
       "rcept_no": "20261216000001",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000001",
-      "ai_explanation": "회사와 관련된 소송 제기 사실 및 그 내용에 대해 정정 사항을 공시한 것입니다."
+      "ai_explanation": "회사가 관련된 소송 내용이 변경되어 이를 수정하여 다시 공시했다는 의미입니다."
     }
   ],
   "macro_indicators": [
@@ -3038,143 +3047,143 @@
       "pct": 20.63
     },
     {
-      "name": "미래산업",
-      "price": "5,990",
-      "change_percent": "+13.45%",
-      "pct": 13.45
-    },
-    {
-      "name": "디아이",
-      "price": "31,500",
-      "change_percent": "+12.50%",
-      "pct": 12.5
-    },
-    {
       "name": "KBI동양철관",
-      "price": "1,258",
-      "change_percent": "+11.92%",
-      "pct": 11.92
+      "price": "1,338",
+      "change_percent": "+19.04%",
+      "pct": 19.04
+    },
+    {
+      "name": "미래산업",
+      "price": "5,950",
+      "change_percent": "+12.69%",
+      "pct": 12.69
+    },
+    {
+      "name": "유니퀘스트",
+      "price": "13,000",
+      "change_percent": "+12.17%",
+      "pct": 12.17
     }
   ],
   "top_losers": [
     {
       "name": "오리엔트바이오",
-      "price": "1,322",
-      "change_percent": "-15.63%",
-      "pct": 15.63
-    },
-    {
-      "name": "포스코인터내셔널",
-      "price": "48,600",
-      "change_percent": "-8.82%",
-      "pct": 8.82
+      "price": "1,319",
+      "change_percent": "-15.83%",
+      "pct": 15.83
     },
     {
       "name": "다이나맥",
-      "price": "1,177",
-      "change_percent": "-7.61%",
-      "pct": 7.61
+      "price": "1,148",
+      "change_percent": "-9.89%",
+      "pct": 9.89
+    },
+    {
+      "name": "포스코인터내셔널",
+      "price": "48,500",
+      "change_percent": "-9.01%",
+      "pct": 9.01
     },
     {
       "name": "S-Oil",
-      "price": "90,000",
-      "change_percent": "-7.31%",
-      "pct": 7.31
+      "price": "89,700",
+      "change_percent": "-7.62%",
+      "pct": 7.62
     },
     {
       "name": "디아이씨",
-      "price": "5,770",
-      "change_percent": "-7.23%",
-      "pct": 7.23
+      "price": "5,750",
+      "change_percent": "-7.56%",
+      "pct": 7.56
     }
   ],
   "sector_performance": [
     {
       "name": "전자장비와기기",
-      "change_value": "+3.12%",
-      "pct": 3.12
+      "change_value": "+2.75%",
+      "pct": 2.75
     },
     {
       "name": "화학",
-      "change_value": "+2.65%",
-      "pct": 2.65
-    },
-    {
-      "name": "전기제품",
-      "change_value": "+2.41%",
-      "pct": 2.41
+      "change_value": "+2.48%",
+      "pct": 2.48
     },
     {
       "name": "전기장비",
-      "change_value": "+2.25%",
-      "pct": 2.25
+      "change_value": "+2.21%",
+      "pct": 2.21
+    },
+    {
+      "name": "전기제품",
+      "change_value": "+2.09%",
+      "pct": 2.09
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "+2.12%",
-      "pct": 2.12
+      "change_value": "+1.74%",
+      "pct": 1.74
     }
   ],
   "sector_heatmap": [
     {
       "name": "전자장비와기기",
-      "change_value": "+3.12%",
-      "pct": 3.12
+      "change_value": "+2.75%",
+      "pct": 2.75
     },
     {
       "name": "화학",
-      "change_value": "+2.65%",
-      "pct": 2.65
-    },
-    {
-      "name": "전기제품",
-      "change_value": "+2.41%",
-      "pct": 2.41
+      "change_value": "+2.48%",
+      "pct": 2.48
     },
     {
       "name": "전기장비",
-      "change_value": "+2.25%",
-      "pct": 2.25
+      "change_value": "+2.21%",
+      "pct": 2.21
+    },
+    {
+      "name": "전기제품",
+      "change_value": "+2.09%",
+      "pct": 2.09
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "+2.12%",
-      "pct": 2.12
+      "change_value": "+1.74%",
+      "pct": 1.74
     },
     {
       "name": "창업투자",
-      "change_value": "+1.59%",
-      "pct": 1.59
-    },
-    {
-      "name": "게임엔터테인먼트",
-      "change_value": "-3.17%",
-      "pct": -3.17
-    },
-    {
-      "name": "IT서비스",
-      "change_value": "-3.32%",
-      "pct": -3.32
+      "change_value": "+1.39%",
+      "pct": 1.39
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "-3.72%",
-      "pct": -3.72
+      "change_value": "-3.27%",
+      "pct": -3.27
+    },
+    {
+      "name": "게임엔터테인먼트",
+      "change_value": "-3.39%",
+      "pct": -3.39
+    },
+    {
+      "name": "IT서비스",
+      "change_value": "-3.91%",
+      "pct": -3.91
     },
     {
       "name": "방송과엔터테인먼트",
-      "change_value": "-3.94%",
-      "pct": -3.94
+      "change_value": "-4.08%",
+      "pct": -4.08
     },
     {
       "name": "양방향미디어와서비스",
-      "change_value": "-4.81%",
-      "pct": -4.81
+      "change_value": "-5.48%",
+      "pct": -5.48
     },
     {
       "name": "무역회사와판매업체",
-      "change_value": "-6.06%",
-      "pct": -6.06
+      "change_value": "-6.31%",
+      "pct": -6.31
     }
   ],
   "article_counts": {
