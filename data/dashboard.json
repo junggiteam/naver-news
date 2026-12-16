@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16 09:01:25",
+  "updated_at": "2026-12-16 09:31:17",
   "market_mood": {
-    "label": "보합",
-    "emoji": "⚪",
-    "kospi_change": 0.0,
-    "kosdaq_change": 0.0,
-    "kospi_value": 5010.04,
-    "kosdaq_value": 740.52
+    "label": "하락",
+    "emoji": "🟠",
+    "kospi_change": -2.21,
+    "kosdaq_change": -1.48,
+    "kospi_value": 4899.2,
+    "kosdaq_value": 729.56
   },
   "heroes": {
     "종합": {
@@ -64,6 +64,10 @@
     {
       "category": "부동산",
       "text": "강남권 하락세 확산과 지방 부동산 경기 침체 지속"
+    },
+    {
+      "category": "증권",
+      "text": "미국 긴축 정책에 대한 우려로 투자 심리가 위축되면서 외국인 자금이 이탈하고 달러 대비 원화 환율이 상승하며 지수가 하락했다. 미국 인공지능 기술주가 약세를 보인 여파로 삼성전자와 SK하이닉스 등 대형주가 동반 하락하며 코스피는 4800선까지 밀려났다."
     }
   ],
   "daily_term": {
@@ -81,13 +85,31 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "포스코플로우",
+      "corp_code": "00459297",
+      "report_nm": "타인을위한채무보증결정",
+      "rcept_dt": "20261216",
+      "rcept_no": "20261216000041",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000041",
+      "ai_explanation": "회사가 타인의 채무를 대신 갚아주겠다고 보증하는 것을 의미합니다."
+    },
+    {
+      "corp_name": "고려아연",
+      "corp_code": "00102858",
+      "report_nm": "[기재정정]주요사항보고서(소송등의제기)",
+      "rcept_dt": "20261216",
+      "rcept_no": "20261216000019",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000019",
+      "ai_explanation": "기존에 공시한 소송 관련 내용 중 일부를 정정하여 다시 알리는 것입니다."
+    },
+    {
       "corp_name": "한미글로벌",
       "corp_code": "00413523",
       "report_nm": "주요사항보고서(타법인주식및출자증권양도결정)",
       "rcept_dt": "20261216",
       "rcept_no": "20261216000003",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000003",
-      "ai_explanation": "보유하고 있던 다른 회사의 주식이나 출자지분을 매각하기로 결정했다는 공시입니다."
+      "ai_explanation": "회사가 보유한 다른 회사의 지분을 매각하기로 결정했다는 의미입니다."
     },
     {
       "corp_name": "고려아연",
@@ -96,7 +118,7 @@
       "rcept_dt": "20261216",
       "rcept_no": "20261216000001",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000001",
-      "ai_explanation": "기존에 공시했던 소송 관련 내용에 정정 사항이 발생하여 다시 알리는 공시입니다."
+      "ai_explanation": "기존에 공시한 소송 관련 내용 중 일부를 정정하여 다시 알리는 것입니다."
     }
   ],
   "macro_indicators": [
@@ -2982,162 +3004,162 @@
   },
   "top_gainers": [
     {
-      "name": "동양우",
-      "price": "7,000",
-      "change_percent": "+5.26%",
-      "pct": 5.26
+      "name": "깨끗한나라우",
+      "price": "8,240",
+      "change_percent": "+28.55%",
+      "pct": 28.55
     },
     {
-      "name": "KG케미칼",
-      "price": "3,325",
-      "change_percent": "+4.40%",
-      "pct": 4.4
+      "name": "유수홀딩스",
+      "price": "12,835",
+      "change_percent": "+20.63%",
+      "pct": 20.63
     },
     {
-      "name": "SK증권우",
-      "price": "3,900",
-      "change_percent": "+3.04%",
-      "pct": 3.04
+      "name": "유니켐",
+      "price": "7,720",
+      "change_percent": "+15.22%",
+      "pct": 15.22
     },
     {
-      "name": "천일고속",
-      "price": "208,000",
-      "change_percent": "+2.72%",
-      "pct": 2.72
+      "name": "깨끗한나라",
+      "price": "2,015",
+      "change_percent": "+12.44%",
+      "pct": 12.44
     },
     {
-      "name": "전방",
-      "price": "31,250",
-      "change_percent": "+2.63%",
-      "pct": 2.63
+      "name": "미래에셋 1.5X S&P500 VIX S/T선물 ETN",
+      "price": "12,570",
+      "change_percent": "+11.39%",
+      "pct": 11.39
     }
   ],
   "top_losers": [
     {
-      "name": "두산",
-      "price": "544,000",
-      "change_percent": "-6.37%",
-      "pct": 6.37
+      "name": "하나 레버리지 K방산TOP10 ETN",
+      "price": "4,380",
+      "change_percent": "-9.50%",
+      "pct": 9.5
     },
     {
-      "name": "현대건설",
-      "price": "74,100",
-      "change_percent": "-4.26%",
-      "pct": 4.26
+      "name": "오리엔트바이오",
+      "price": "1,417",
+      "change_percent": "-9.57%",
+      "pct": 9.57
     },
     {
-      "name": "SK하이닉스",
-      "price": "1,106,000",
-      "change_percent": "-4.24%",
-      "pct": 4.24
+      "name": "ACE SK하이닉스단일종목레버리지",
+      "price": "3,085",
+      "change_percent": "-7.91%",
+      "pct": 7.91
     },
     {
-      "name": "삼화콘덴서",
-      "price": "86,800",
-      "change_percent": "-3.77%",
-      "pct": 3.77
+      "name": "LG이노텍",
+      "price": "294,500",
+      "change_percent": "-6.66%",
+      "pct": 6.66
     },
     {
-      "name": "삼성화재",
-      "price": "492,000",
-      "change_percent": "-3.72%",
-      "pct": 3.72
+      "name": "KODEX SK하이닉스단일종목레버리지",
+      "price": "3,640",
+      "change_percent": "-6.79%",
+      "pct": 6.79
     }
   ],
   "sector_performance": [
     {
-      "name": "레저용장비와제품",
-      "change_value": "+0.22%",
-      "pct": 0.22
+      "name": "소프트웨어",
+      "change_value": "+1.56%",
+      "pct": 1.56
     },
     {
-      "name": "건강관리기술",
-      "change_value": "+0.06%",
-      "pct": 0.06
+      "name": "항공사",
+      "change_value": "+1.25%",
+      "pct": 1.25
     },
     {
-      "name": "건강관리장비와용품",
-      "change_value": "+0.01%",
-      "pct": 0.01
+      "name": "인터넷과카탈로그소매",
+      "change_value": "+1.08%",
+      "pct": 1.08
     },
     {
-      "name": "건설",
-      "change_value": "+0.01%",
-      "pct": 0.01
+      "name": "창업투자",
+      "change_value": "+0.81%",
+      "pct": 0.81
     },
     {
-      "name": "디스플레이장비및부품",
-      "change_value": "+0.01%",
-      "pct": 0.01
+      "name": "전기장비",
+      "change_value": "+0.70%",
+      "pct": 0.7
     }
   ],
   "sector_heatmap": [
     {
-      "name": "레저용장비와제품",
-      "change_value": "+0.22%",
-      "pct": 0.22
+      "name": "소프트웨어",
+      "change_value": "+1.56%",
+      "pct": 1.56
     },
     {
-      "name": "건강관리기술",
-      "change_value": "+0.06%",
-      "pct": 0.06
+      "name": "항공사",
+      "change_value": "+1.25%",
+      "pct": 1.25
     },
     {
-      "name": "건강관리장비와용품",
-      "change_value": "+0.01%",
-      "pct": 0.01
+      "name": "인터넷과카탈로그소매",
+      "change_value": "+1.08%",
+      "pct": 1.08
     },
     {
-      "name": "건설",
-      "change_value": "+0.01%",
-      "pct": 0.01
+      "name": "창업투자",
+      "change_value": "+0.81%",
+      "pct": 0.81
     },
     {
-      "name": "디스플레이장비및부품",
-      "change_value": "+0.01%",
-      "pct": 0.01
+      "name": "전기장비",
+      "change_value": "+0.70%",
+      "pct": 0.7
     },
     {
-      "name": "기타",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "사무용전자제품",
+      "change_value": "+0.56%",
+      "pct": 0.56
+    },
+    {
+      "name": "생물공학",
+      "change_value": "-3.26%",
+      "pct": -3.26
+    },
+    {
+      "name": "양방향미디어와서비스",
+      "change_value": "-3.30%",
+      "pct": -3.3
+    },
+    {
+      "name": "복합기업",
+      "change_value": "-3.40%",
+      "pct": -3.4
+    },
+    {
+      "name": "우주항공과국방",
+      "change_value": "-3.77%",
+      "pct": -3.77
+    },
+    {
+      "name": "무역회사와판매업체",
+      "change_value": "-4.40%",
+      "pct": -4.4
     },
     {
       "name": "석유와가스",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "자동차부품",
-      "change_value": "-0.01%",
-      "pct": -0.01
-    },
-    {
-      "name": "식품",
-      "change_value": "-0.01%",
-      "pct": -0.01
-    },
-    {
-      "name": "섬유,의류,신발,호화품",
-      "change_value": "-0.01%",
-      "pct": -0.01
-    },
-    {
-      "name": "건축자재",
-      "change_value": "-0.01%",
-      "pct": -0.01
-    },
-    {
-      "name": "교육서비스",
-      "change_value": "-0.01%",
-      "pct": -0.01
+      "change_value": "-4.49%",
+      "pct": -4.49
     }
   ],
   "article_counts": {
     "종합": 407,
     "경제": 30,
     "부동산": 30,
-    "증권": 73
+    "증권": 75
   },
   "article_count_trend": {
     "종합": {
@@ -3159,9 +3181,9 @@
       "surge": false
     },
     "증권": {
-      "today": 73,
+      "today": 75,
       "yesterday": 90,
-      "change_pct": -18.9,
+      "change_pct": -16.7,
       "surge": false
     }
   }
