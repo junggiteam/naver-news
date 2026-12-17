@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17 09:31:14",
+  "updated_at": "2026-12-17 10:01:19",
   "market_mood": {
     "label": "상승",
     "emoji": "🔵",
-    "kospi_change": 1.72,
-    "kosdaq_change": 0.83,
-    "kospi_value": 5126.41,
-    "kosdaq_value": 738.6
+    "kospi_change": 2.0,
+    "kosdaq_change": 0.98,
+    "kospi_value": 5140.63,
+    "kosdaq_value": 739.71
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "미국 시장에서 인공지능 관련 반도체 종목이 강세를 보이면서 국내 증시에서도 반도체 대형주가 상승세를 주도했다. 이에 힘입어 코스피와 코스닥 지수는 모두 오름세로 마감했다."
+      "text": "미국 반도체 기업들의 주가 반등과 그에 따른 투자 심리 회복이 국내 증시의 상승세를 이끌었다. 달러 대비 원화 환율이 1350원 아래로 내려가며 외국인 투자자의 위험 선호도가 높아진 점도 지수 상승에 영향을 미쳤다."
     }
   ],
   "daily_term": {
@@ -83,7 +83,17 @@
     "교통약자 이동권",
     "고금리 금융환경"
   ],
-  "dart_filings": [],
+  "dart_filings": [
+    {
+      "corp_name": "티이엠씨",
+      "corp_code": "01301252",
+      "report_nm": "주요사항보고서(자기주식취득신탁계약해지결정)",
+      "rcept_dt": "20261217",
+      "rcept_no": "20261217000041",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000041",
+      "ai_explanation": "회사가 신탁 방식으로 위탁해두었던 자기주식 취득 계약을 중도에 해지하기로 결정함."
+    }
+  ],
   "macro_indicators": [
     {
       "class": "시장금리",
@@ -2947,155 +2957,155 @@
   },
   "top_gainers": [
     {
+      "name": "크라운해태홀딩스우",
+      "price": "8,000",
+      "change_percent": "+25.59%",
+      "pct": 25.59
+    },
+    {
       "name": "자화전자",
-      "price": "19,730",
-      "change_percent": "+19.14%",
-      "pct": 19.14
+      "price": "21,500",
+      "change_percent": "+29.83%",
+      "pct": 29.83
     },
     {
       "name": "현대해상",
-      "price": "43,950",
-      "change_percent": "+13.71%",
-      "pct": 13.71
-    },
-    {
-      "name": "크라운해태홀딩스우",
-      "price": "8,280",
-      "change_percent": "+29.98%",
-      "pct": 29.98
+      "price": "45,050",
+      "change_percent": "+16.56%",
+      "pct": 16.56
     },
     {
       "name": "한화손해보험",
-      "price": "7,240",
-      "change_percent": "+10.87%",
-      "pct": 10.87
+      "price": "7,410",
+      "change_percent": "+13.48%",
+      "pct": 13.48
     },
     {
-      "name": "인디에프",
-      "price": "3,285",
-      "change_percent": "+8.24%",
-      "pct": 8.24
+      "name": "천일고속",
+      "price": "229,000",
+      "change_percent": "+10.36%",
+      "pct": 10.36
     }
   ],
   "top_losers": [
     {
+      "name": "깨끗한나라우",
+      "price": "6,830",
+      "change_percent": "-18.01%",
+      "pct": 18.01
+    },
+    {
       "name": "SOL SK하이닉스선물단일종목인버스2X",
-      "price": "7,675",
-      "change_percent": "-6.74%",
-      "pct": 6.74
+      "price": "7,640",
+      "change_percent": "-7.17%",
+      "pct": 7.17
     },
     {
-      "name": "깨끗한나라",
-      "price": "1,685",
-      "change_percent": "-6.34%",
-      "pct": 6.34
+      "name": "키움 인버스 2X 전력 TOP5 ETN",
+      "price": "4,935",
+      "change_percent": "-7.15%",
+      "pct": 7.15
     },
     {
-      "name": "한투 S&P500 VIX S/T선물 ETN(H) B",
-      "price": "9,535",
+      "name": "CJ CGV",
+      "price": "4,980",
       "change_percent": "-6.57%",
       "pct": 6.57
     },
     {
-      "name": "신한 블룸버그 인버스2X WTI원유선물 ETN B",
-      "price": "2,110",
-      "change_percent": "-6.43%",
-      "pct": 6.43
-    },
-    {
-      "name": "하나 인버스 2X 반도체 ETN",
-      "price": "2,850",
-      "change_percent": "-6.40%",
-      "pct": 6.4
+      "name": "한투 S&P500 VIX S/T선물 ETN(H) B",
+      "price": "9,520",
+      "change_percent": "-6.71%",
+      "pct": 6.71
     }
   ],
   "sector_performance": [
     {
-      "name": "소프트웨어",
-      "change_value": "+6.77%",
-      "pct": 6.77
+      "name": "생명보험",
+      "change_value": "+6.79%",
+      "pct": 6.79
     },
     {
       "name": "손해보험",
-      "change_value": "+4.06%",
-      "pct": 4.06
+      "change_value": "+5.79%",
+      "pct": 5.79
+    },
+    {
+      "name": "소프트웨어",
+      "change_value": "+4.34%",
+      "pct": 4.34
+    },
+    {
+      "name": "전기장비",
+      "change_value": "+3.12%",
+      "pct": 3.12
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "+3.05%",
-      "pct": 3.05
-    },
-    {
-      "name": "전자제품",
-      "change_value": "+2.78%",
-      "pct": 2.78
-    },
-    {
-      "name": "전자장비와기기",
-      "change_value": "+2.45%",
-      "pct": 2.45
+      "change_value": "+3.03%",
+      "pct": 3.03
     }
   ],
   "sector_heatmap": [
     {
-      "name": "소프트웨어",
-      "change_value": "+6.77%",
-      "pct": 6.77
+      "name": "생명보험",
+      "change_value": "+6.79%",
+      "pct": 6.79
     },
     {
       "name": "손해보험",
-      "change_value": "+4.06%",
-      "pct": 4.06
+      "change_value": "+5.79%",
+      "pct": 5.79
+    },
+    {
+      "name": "소프트웨어",
+      "change_value": "+4.34%",
+      "pct": 4.34
+    },
+    {
+      "name": "전기장비",
+      "change_value": "+3.12%",
+      "pct": 3.12
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "+3.05%",
-      "pct": 3.05
+      "change_value": "+3.03%",
+      "pct": 3.03
     },
     {
-      "name": "전자제품",
-      "change_value": "+2.78%",
-      "pct": 2.78
+      "name": "복합기업",
+      "change_value": "+3.03%",
+      "pct": 3.03
     },
     {
-      "name": "전자장비와기기",
-      "change_value": "+2.45%",
-      "pct": 2.45
+      "name": "방송과엔터테인먼트",
+      "change_value": "-1.26%",
+      "pct": -1.26
     },
     {
-      "name": "생명보험",
-      "change_value": "+2.42%",
-      "pct": 2.42
-    },
-    {
-      "name": "자동차",
-      "change_value": "-0.85%",
-      "pct": -0.85
-    },
-    {
-      "name": "종이와목재",
-      "change_value": "-0.92%",
-      "pct": -0.92
-    },
-    {
-      "name": "우주항공과국방",
-      "change_value": "-1.10%",
-      "pct": -1.1
+      "name": "다각화된통신서비스",
+      "change_value": "-1.36%",
+      "pct": -1.36
     },
     {
       "name": "건강관리장비와용품",
-      "change_value": "-1.40%",
-      "pct": -1.4
+      "change_value": "-1.38%",
+      "pct": -1.38
     },
     {
-      "name": "게임엔터테인먼트",
-      "change_value": "-1.40%",
-      "pct": -1.4
+      "name": "자동차",
+      "change_value": "-1.58%",
+      "pct": -1.58
+    },
+    {
+      "name": "항공사",
+      "change_value": "-1.70%",
+      "pct": -1.7
     },
     {
       "name": "판매업체",
-      "change_value": "-1.87%",
-      "pct": -1.87
+      "change_value": "-1.91%",
+      "pct": -1.91
     }
   ],
   "article_counts": {
