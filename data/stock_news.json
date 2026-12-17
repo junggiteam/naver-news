@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 07:01:03",
+  "updated_at": "2026-12-18 07:31:08",
   "indices": [
     {
       "name": "코스피",
@@ -27,28 +27,28 @@
       "value": "48,973.79",
       "change_percent": "▲2.21%",
       "direction": "up",
-      "as_of": "2026-12-17 16:20:01"
+      "as_of": "2026-12-17 17:04:58"
     },
     {
       "name": "나스닥",
       "value": "24,420.18",
       "change_percent": "▲4.14%",
       "direction": "up",
-      "as_of": "2026-12-17 17:00:51"
+      "as_of": "2026-12-17 17:15:59"
     },
     {
       "name": "나스닥100",
       "value": "27,406.30",
       "change_percent": "▲4.39%",
       "direction": "up",
-      "as_of": "2026-12-17 17:00:54"
+      "as_of": "2026-12-17 17:15:59"
     },
     {
       "name": "S&P500",
       "value": "7,196.60",
       "change_percent": "▲3.19%",
       "direction": "up",
-      "as_of": "2026-12-17 16:20:01"
+      "as_of": "2026-12-17 17:04:54"
     },
     {
       "name": "국내금(원/돈)",
@@ -66,24 +66,24 @@
     },
     {
       "name": "원/달러 환율",
-      "value": "1,341.30",
-      "change_percent": "▼1.12%",
+      "value": "1,341.80",
+      "change_percent": "▼1.08%",
       "direction": "down",
-      "as_of": "2026-12-18 06:03:13"
+      "as_of": "2026-12-18 07:05:41"
     },
     {
       "name": "원/엔 환율(100엔)",
       "value": "830.42",
       "change_percent": "▼0.71%",
       "direction": "down",
-      "as_of": "2026-12-18 06:03:13"
+      "as_of": "2026-12-18 07:05:41"
     },
     {
       "name": "원/유로 환율",
-      "value": "1,438.88",
-      "change_percent": "▼0.63%",
+      "value": "1,439.21",
+      "change_percent": "▼0.60%",
       "direction": "down",
-      "as_of": "2026-12-18 06:03:13"
+      "as_of": "2026-12-18 07:05:41"
     },
     {
       "name": "USD/JPY",
@@ -115,17 +115,17 @@
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "62,134,000",
-      "change_percent": "▲2.70%",
+      "value": "61,688,000",
+      "change_percent": "▲1.96%",
       "direction": "up",
-      "as_of": "2026-12-18 07:01:01"
+      "as_of": "2026-12-18 07:31:04"
     },
     {
       "name": "이더리움(원/코인)",
-      "value": "2,012,000",
-      "change_percent": "▲7.71%",
+      "value": "1,991,000",
+      "change_percent": "▲6.58%",
       "direction": "up",
-      "as_of": "2026-12-18 07:01:02"
+      "as_of": "2026-12-18 07:31:02"
     }
   ],
   "news_categories": [
@@ -133,8 +133,24 @@
       "category": "시황·전망",
       "items": [
         {
-          "press_name": "연합뉴스TV",
+          "press_name": "한국경제",
           "rank": 1,
+          "title": "중동 유조선 피격에…국제유가 4% 넘게 급등",
+          "link": "https://n.news.naver.com/mnews/article/015/0005367169?sid=101258401",
+          "upload_time": "20261218072214",
+          "published_at": "2026-12-18T07:22:14+09:00"
+        },
+        {
+          "press_name": "서울경제",
+          "rank": 2,
+          "title": "“하루 9000억 매수세 사라져”…SK하닉 ‘자사주 공백’ 코스피 향방은[코주부]",
+          "link": "https://n.news.naver.com/mnews/article/011/0004694149?sid=101258401",
+          "upload_time": "20261218070112",
+          "published_at": "2026-12-18T07:01:12+09:00"
+        },
+        {
+          "press_name": "연합뉴스TV",
+          "rank": 3,
           "title": "[글로벌증시] 뉴욕증시 상승마감…엔비디아 12% 급등",
           "link": "https://n.news.naver.com/mnews/article/422/0000937516?sid=101258401",
           "upload_time": "20261218065113",
@@ -142,7 +158,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 2,
+          "rank": 4,
           "title": "마이크론 호실적 발표·스페이스X 자체 AI칩 개발...투자자가 알아야 할 5가지 [MUST KNOW5]",
           "link": "https://n.news.naver.com/mnews/article/018/0006427360?sid=101258401",
           "upload_time": "20261218065111",
@@ -150,7 +166,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 3,
+          "rank": 5,
           "title": "美 사모대출 리스크 커져…아시아 시장, 안전성·수익성 모두 주목할만 [시그널]",
           "link": "https://n.news.naver.com/mnews/article/011/0004694140?sid=101258401",
           "upload_time": "20261218063911",
@@ -158,7 +174,7 @@
         },
         {
           "press_name": "연합뉴스TV",
-          "rank": 4,
+          "rank": 6,
           "title": "외국인, 11월 국내주식 19.9조원 순매도…3개월 연속 '팔자'",
           "link": "https://n.news.naver.com/mnews/article/422/0000937511?sid=101258401",
           "upload_time": "20261218062711",
@@ -166,7 +182,7 @@
         },
         {
           "press_name": "매일경제",
-          "rank": 5,
+          "rank": 7,
           "title": "11월 국내 주식 20조원 가까이…외국인, 3개월째 순매도",
           "link": "https://n.news.naver.com/mnews/article/009/0005779584?sid=101258401",
           "upload_time": "20261218061819",
@@ -174,7 +190,7 @@
         },
         {
           "press_name": "매일경제",
-          "rank": 6,
+          "rank": 8,
           "title": "수억원 ‘예금’ 신고한 공직자…뜯어보니 삼전·닉스 담은 ETF",
           "link": "https://n.news.naver.com/mnews/article/009/0005779581?sid=101258401",
           "upload_time": "20261218061710",
@@ -182,7 +198,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 7,
+          "rank": 9,
           "title": "외국인, 11월 국내 주식 20조 가까이 팔았다…석 달째 '팔자'",
           "link": "https://n.news.naver.com/mnews/article/018/0006427350?sid=101258401",
           "upload_time": "20261218060311",
@@ -190,7 +206,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 8,
+          "rank": 10,
           "title": "SK이노베이션, 비톨과 SK인천석유화학 공동경영",
           "link": "https://n.news.naver.com/mnews/article/011/0004694123?sid=101258401",
           "upload_time": "20261218060116",
@@ -198,7 +214,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 9,
+          "rank": 11,
           "title": "제로금리는 추억으로...빌딩 팔고 사모대출 찾는 일본 기업들",
           "link": "https://n.news.naver.com/mnews/article/018/0006427343?sid=101258401",
           "upload_time": "20261218053216",
@@ -206,7 +222,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 10,
+          "rank": 12,
           "title": "40만원 간다더니 14만원대…네이버의 반전 카드는[종목e슈]",
           "link": "https://n.news.naver.com/mnews/article/018/0006427300?sid=101258401",
           "upload_time": "20261218000216",
@@ -214,7 +230,7 @@
         },
         {
           "press_name": "매일경제",
-          "rank": 11,
+          "rank": 13,
           "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
           "link": "https://n.news.naver.com/mnews/article/009/0005779572?sid=101258401",
           "upload_time": "20261217222706",
@@ -222,7 +238,7 @@
         },
         {
           "press_name": "연합뉴스TV",
-          "rank": 12,
+          "rank": 14,
           "title": "반도체 호재에 코스피 2%대 상승…삼전닉스도 강세",
           "link": "https://n.news.naver.com/mnews/article/422/0000937438?sid=101258401",
           "upload_time": "20261217220709",
@@ -230,27 +246,11 @@
         },
         {
           "press_name": "매일경제",
-          "rank": 13,
+          "rank": 15,
           "title": "19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입",
           "link": "https://n.news.naver.com/mnews/article/009/0005779544?sid=101258401",
           "upload_time": "20261217202815",
           "published_at": "2026-12-17T20:28:15+09:00"
-        },
-        {
-          "press_name": "연합뉴스TV",
-          "rank": 14,
-          "title": "잇단 호재에 반도체주 강세…코스피 5,153 마감",
-          "link": "https://n.news.naver.com/mnews/article/422/0000937386?sid=101258401",
-          "upload_time": "20261217185225",
-          "published_at": "2026-12-17T18:52:25+09:00"
-        },
-        {
-          "press_name": "파이낸셜뉴스",
-          "rank": 15,
-          "title": "자사주 매입 남은 실탄 7000억뿐… 산타랠리 멀어지나 [증시, 자사주 실탄 소진]",
-          "link": "https://n.news.naver.com/mnews/article/014/0005621105?sid=101258401",
-          "upload_time": "20261217183418",
-          "published_at": "2026-12-17T18:34:18+09:00"
         }
       ]
     },
@@ -258,8 +258,40 @@
       "category": "기업·종목분석",
       "items": [
         {
-          "press_name": "한국경제TV",
+          "press_name": "한국경제",
           "rank": 1,
+          "title": "\"삼전닉스, 2년 내 공급과잉 우려 시기상조…신규 팹도 시간 필요\"-KB",
+          "link": "https://n.news.naver.com/mnews/article/015/0005367171?sid=101258402",
+          "upload_time": "20261218073010",
+          "published_at": "2026-12-18T07:30:10+09:00"
+        },
+        {
+          "press_name": "한국경제",
+          "rank": 2,
+          "title": "\"삼성E&A, 2029년까지 계열사 일감만 29조원…목표가↑\"-하나",
+          "link": "https://n.news.naver.com/mnews/article/015/0005367168?sid=101258402",
+          "upload_time": "20261218071109",
+          "published_at": "2026-12-18T07:11:09+09:00"
+        },
+        {
+          "press_name": "파이낸셜뉴스",
+          "rank": 3,
+          "title": "\"18만전자·120만닉스 회복 30년 걸릴 수도\"…또 비관적 전망 쏟아낸 이주완",
+          "link": "https://n.news.naver.com/mnews/article/014/0005621185?sid=101258402",
+          "upload_time": "20261218070413",
+          "published_at": "2026-12-18T07:04:13+09:00"
+        },
+        {
+          "press_name": "서울경제",
+          "rank": 4,
+          "title": "“하루 9000억 매수세 사라져”…SK하닉 ‘자사주 공백’ 코스피 향방은[코주부]",
+          "link": "https://n.news.naver.com/mnews/article/011/0004694149?sid=101258402",
+          "upload_time": "20261218070112",
+          "published_at": "2026-12-18T07:01:12+09:00"
+        },
+        {
+          "press_name": "한국경제TV",
+          "rank": 5,
           "title": "젠슨황 감싼 러트닉…되살아난 AI 투심, 시총 하루 만에 3000억달러 '쑥'",
           "link": "https://n.news.naver.com/mnews/article/215/0001276651?sid=101258402",
           "upload_time": "20261218065245",
@@ -267,7 +299,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 2,
+          "rank": 6,
           "title": "러트닉 \"앨리스 황 곧 기소…'상무부 책임' 베선트 주장 틀려\"",
           "link": "https://n.news.naver.com/mnews/article/015/0005367163?sid=101258402",
           "upload_time": "20261218065019",
@@ -275,7 +307,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 3,
+          "rank": 7,
           "title": "CES 활약 기대로 질주한 '로봇주'…과거 성적표 보니 [이수의 ETF줌인]",
           "link": "https://n.news.naver.com/mnews/article/015/0005367160?sid=101258402",
           "upload_time": "20261218063118",
@@ -283,7 +315,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 4,
+          "rank": 8,
           "title": "\"배당 못한 53조 풀린다\"…현대해상 15% 뛰자 개미 '방긋' [종목+]",
           "link": "https://n.news.naver.com/mnews/article/015/0005367159?sid=101258402",
           "upload_time": "20261218063116",
@@ -291,7 +323,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 5,
+          "rank": 9,
           "title": "외국인, 11월 국내 주식 20조원 순매도…석 달째 '팔자'",
           "link": "https://n.news.naver.com/mnews/article/014/0005621170?sid=101258402",
           "upload_time": "20261218060012",
@@ -299,7 +331,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 6,
+          "rank": 10,
           "title": "AI 신사업으로 승부수 던졌는데…네카오 개미 속 타는 이유 [분석+]",
           "link": "https://n.news.naver.com/mnews/article/015/0005367119?sid=101258402",
           "upload_time": "20261217220106",
@@ -307,7 +339,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 7,
+          "rank": 11,
           "title": "5조 던진 외국인… 그 자리 누가 메우나",
           "link": "https://n.news.naver.com/mnews/article/014/0005621106?sid=101258402",
           "upload_time": "20261217183421",
@@ -315,7 +347,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 8,
+          "rank": 12,
           "title": "신한운용, 美 DTCC '디지털자산 워킹그룹' 참여",
           "link": "https://n.news.naver.com/mnews/article/014/0005621097?sid=101258402",
           "upload_time": "20261217183231",
@@ -323,7 +355,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 9,
+          "rank": 13,
           "title": "증권·파생상품시장 31일 휴장",
           "link": "https://n.news.naver.com/mnews/article/014/0005621095?sid=101258402",
           "upload_time": "20261217183227",
@@ -331,7 +363,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 10,
+          "rank": 14,
           "title": "토큰증권 개막 두 달 남았는데... 조각투자 발행·유통 모두 '난항'",
           "link": "https://n.news.naver.com/mnews/article/014/0005621093?sid=101258402",
           "upload_time": "20261217183223",
@@ -339,43 +371,11 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 11,
+          "rank": 15,
           "title": "'시총미달' 종목, 정리매매 직전가로 복귀한다",
           "link": "https://n.news.naver.com/mnews/article/014/0005621091?sid=101258402",
           "upload_time": "20261217183219",
           "published_at": "2026-12-17T18:32:19+09:00"
-        },
-        {
-          "press_name": "파이낸셜뉴스",
-          "rank": 12,
-          "title": "밤사이 美변수 피하자… 야간선물 일평균 거래액 7兆 육박",
-          "link": "https://n.news.naver.com/mnews/article/014/0005621090?sid=101258402",
-          "upload_time": "20261217183217",
-          "published_at": "2026-12-17T18:32:17+09:00"
-        },
-        {
-          "press_name": "매일경제",
-          "rank": 13,
-          "title": "국민연금 돈 20년 굴린 최광욱…“자사주 소각·배당 확대로 1만피 가능” [한국의 위대한 투자자]",
-          "link": "https://n.news.naver.com/mnews/article/009/0005779507?sid=101258402",
-          "upload_time": "20261217181208",
-          "published_at": "2026-12-17T18:12:08+09:00"
-        },
-        {
-          "press_name": "매일경제",
-          "rank": 14,
-          "title": "희소금속·美 제련소에 꽂힌 증권가…고려아연 성장 잠재력 주목",
-          "link": "https://n.news.naver.com/mnews/article/009/0005779506?sid=101258402",
-          "upload_time": "20261217175910",
-          "published_at": "2026-12-17T17:59:10+09:00"
-        },
-        {
-          "press_name": "매일경제",
-          "rank": 15,
-          "title": "‘도원암귀 크림슨 인페르노’, 日 양대 앱마켓 인기 3위 기록",
-          "link": "https://n.news.naver.com/mnews/article/009/0005779402?sid=101258402",
-          "upload_time": "20261217172434",
-          "published_at": "2026-12-17T17:24:34+09:00"
         }
       ]
     },
@@ -441,7 +441,7 @@
         {
           "press_name": "아시아경제",
           "rank": 8,
-          "title": "\"삼성전자, 美반도체에 더 투자한대\" AI 투심 회복에 랠리…나스닥 4.1% ↑[뉴욕증시]",
+          "title": "\"삼성전자 소식 들고 산타 왔다\" AI 투심 회복에 랠리…나스닥 4.1% ↑[뉴욕증시]",
           "link": "https://n.news.naver.com/mnews/article/277/0005858066?sid=101258403",
           "upload_time": "20261218064655",
           "published_at": "2026-12-18T06:46:55+09:00"
@@ -785,9 +785,9 @@
     }
   ],
   "_debug": [
-    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationCode': 'USA', 'stockType': 'worldstock', 'nationName': '미국', 'name': 'NYMEX'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-17T15:05:00-06:00', 'closePrice': '81.22', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'OPEN', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.16.', 'value': '78.34'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.16.', 'value': '76.10'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.16.', 'value': '78.92'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.16.', 'value': '75.81'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'month': '27.01.', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
+    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationName': '미국', 'name': 'NYMEX', 'stockType': 'worldstock', 'nationCode': 'USA'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-17T16:05:00-06:00', 'closePrice': '81.17', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'CLOSE', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.16.', 'value': '78.34'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.16.', 'value': '76.10'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.16.', 'value': '78.92'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.16.', 'value': '75.81'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.01.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
   ],
-  "ai_commentary": "뉴욕증시에서 엔비디아가 급등하는 등 반도체 관련 호재가 이어지면서 국내 증시에서도 삼성전자와 SK하이닉스를 중심으로 반도체주가 강세를 보였다. 외국인의 순매도세가 지속되는 상황 속에서도 반도체 업종에 대한 투자 심리가 개선되며 코스피와 코스닥 지수가 동반 상승했다.",
+  "ai_commentary": "간밤 뉴욕 증시에서 엔비디아 등 주요 반도체 기업들의 주가가 큰 폭으로 상승하면서 국내 반도체 관련주 전반에 긍정적인 투자 심리가 형성되었다. 이러한 대형 반도체주 중심의 강세 흐름에 힘입어 코스피와 코스닥 지수는 동반 상승세를 보였다.",
   "top_gainers": [
     {
       "name": "자화전자",
