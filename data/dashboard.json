@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18 10:48:18",
+  "updated_at": "2026-12-18 11:16:03",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": 0.56,
-    "kosdaq_change": 1.04,
-    "kospi_value": 5182.36,
-    "kosdaq_value": 751.18
+    "kospi_change": -0.05,
+    "kosdaq_change": 0.91,
+    "kospi_value": 5151.07,
+    "kosdaq_value": 750.24
   },
   "heroes": {
     "종합": {
@@ -81,13 +81,22 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "바이브컴퍼니",
+      "corp_code": "00403793",
+      "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+      "rcept_dt": "20261218",
+      "rcept_no": "20261218000084",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000084",
+      "ai_explanation": "기존에 발표한 유상증자 계획의 내용을 일부 수정하여 공시함."
+    },
+    {
       "corp_name": "현대모비스",
       "corp_code": "00164788",
       "report_nm": "주요사항보고서(자기주식처분결정)",
       "rcept_dt": "20261218",
       "rcept_no": "20261218000058",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000058",
-      "ai_explanation": "회사가 보유하고 있던 자사주를 시장이나 특정인에게 매각하기로 결정한 것입니다."
+      "ai_explanation": "회사가 보유하고 있던 자사주를 시장에 매각하기로 결정함."
     },
     {
       "corp_name": "현대모비스",
@@ -96,7 +105,7 @@
       "rcept_dt": "20261218",
       "rcept_no": "20261218000022",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022",
-      "ai_explanation": "회사의 사업부문을 분리하여 별도 법인으로 설립하는 기존 계획을 수정하는 내용입니다."
+      "ai_explanation": "기존에 발표한 회사 분할 계획의 내용을 일부 수정하여 공시함."
     },
     {
       "corp_name": "에스피성수피에프브이",
@@ -105,7 +114,7 @@
       "rcept_dt": "20261218",
       "rcept_no": "20261218000020",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000020",
-      "ai_explanation": "건물, 토지 등 장기간 보유할 목적의 고정 자산을 매입하기로 결정한 것입니다."
+      "ai_explanation": "건물이나 토지 등 장기 보유 목적의 주요 자산을 새로 매입함."
     },
     {
       "corp_name": "정우신약",
@@ -114,7 +123,7 @@
       "rcept_dt": "20261218",
       "rcept_no": "20261217000600",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000600",
-      "ai_explanation": "경영 위기로 법원에 회생 절차를 신청하여 법원이 이를 받아들여 개시한 상태입니다."
+      "ai_explanation": "법원이 기업의 경영 정상화를 위해 회생 절차를 시작함."
     }
   ],
   "macro_indicators": [
@@ -2970,73 +2979,73 @@
   },
   "top_gainers": [
     {
-      "name": "두산2우B",
-      "price": "224,000",
-      "change_percent": "+27.27%",
-      "pct": 27.27
-    },
-    {
       "name": "한샘",
-      "price": "35,300",
-      "change_percent": "+23.64%",
-      "pct": 23.64
+      "price": "35,200",
+      "change_percent": "+23.29%",
+      "pct": 23.29
     },
     {
-      "name": "삼성 iSelect 레버리지 조선 TOP10 TR ETN",
-      "price": "8,410",
-      "change_percent": "+9.65%",
-      "pct": 9.65
+      "name": "두산2우B",
+      "price": "213,000",
+      "change_percent": "+21.02%",
+      "pct": 21.02
     },
     {
-      "name": "한투 인버스2X천연가스선물 ETN B",
-      "price": "9,325",
-      "change_percent": "+9.51%",
-      "pct": 9.51
+      "name": "깨끗한나라우",
+      "price": "8,000",
+      "change_percent": "+14.29%",
+      "pct": 14.29
     },
     {
-      "name": "SOL 조선TOP3플러스레버리지",
-      "price": "3,825",
-      "change_percent": "+8.97%",
-      "pct": 8.97
+      "name": "KBI동양철관",
+      "price": "1,591",
+      "change_percent": "+12.84%",
+      "pct": 12.84
+    },
+    {
+      "name": "자화전자",
+      "price": "24,050",
+      "change_percent": "+11.86%",
+      "pct": 11.86
     }
   ],
   "top_losers": [
     {
-      "name": "씨티알모빌리티",
-      "price": "2,635",
-      "change_percent": "-9.76%",
-      "pct": 9.76
-    },
-    {
       "name": "신한 블룸버그 2X 천연가스 선물 ETN B",
-      "price": "13,015",
-      "change_percent": "-9.40%",
-      "pct": 9.4
-    },
-    {
-      "name": "N2 레버리지 천연가스 선물 ETN",
-      "price": "8,025",
-      "change_percent": "-9.12%",
-      "pct": 9.12
+      "price": "12,970",
+      "change_percent": "-9.71%",
+      "pct": 9.71
     },
     {
       "name": "한투 레버리지천연가스선물 ETN C",
-      "price": "13,100",
-      "change_percent": "-9.03%",
-      "pct": 9.03
+      "price": "13,045",
+      "change_percent": "-9.41%",
+      "pct": 9.41
     },
     {
-      "name": "퍼시스",
-      "price": "26,400",
-      "change_percent": "-8.97%",
-      "pct": 8.97
+      "name": "삼성 레버리지 천연가스 선물 ETN D",
+      "price": "10,330",
+      "change_percent": "-9.39%",
+      "pct": 9.39
+    },
+    {
+      "name": "N2 레버리지 천연가스 선물 ETN",
+      "price": "8,010",
+      "change_percent": "-9.29%",
+      "pct": 9.29
+    },
+    {
+      "name": "KB 솔랙티브 레버리지 천연가스 선물 ETN",
+      "price": "13,040",
+      "change_percent": "-9.22%",
+      "pct": 9.22
     }
   ],
   "sector_performance": [
     {
       "name": "가구",
-      "change_value": "+9.29%",
-      "pct": 9.29
+      "change_value": "+9.15%",
+      "pct": 9.15
     },
     {
       "name": "건강관리기술",
@@ -3045,25 +3054,25 @@
     },
     {
       "name": "생물공학",
-      "change_value": "+4.32%",
-      "pct": 4.32
+      "change_value": "+4.35%",
+      "pct": 4.35
     },
     {
-      "name": "조선",
-      "change_value": "+4.00%",
-      "pct": 4.0
+      "name": "자동차부품",
+      "change_value": "+3.44%",
+      "pct": 3.44
     },
     {
       "name": "건설",
-      "change_value": "+3.48%",
-      "pct": 3.48
+      "change_value": "+3.32%",
+      "pct": 3.32
     }
   ],
   "sector_heatmap": [
     {
       "name": "가구",
-      "change_value": "+9.29%",
-      "pct": 9.29
+      "change_value": "+9.15%",
+      "pct": 9.15
     },
     {
       "name": "건강관리기술",
@@ -3072,53 +3081,53 @@
     },
     {
       "name": "생물공학",
-      "change_value": "+4.32%",
-      "pct": 4.32
-    },
-    {
-      "name": "조선",
-      "change_value": "+4.00%",
-      "pct": 4.0
-    },
-    {
-      "name": "건설",
-      "change_value": "+3.48%",
-      "pct": 3.48
+      "change_value": "+4.35%",
+      "pct": 4.35
     },
     {
       "name": "자동차부품",
-      "change_value": "+3.47%",
-      "pct": 3.47
+      "change_value": "+3.44%",
+      "pct": 3.44
     },
     {
-      "name": "출판",
+      "name": "건설",
+      "change_value": "+3.32%",
+      "pct": 3.32
+    },
+    {
+      "name": "생명과학도구및서비스",
+      "change_value": "+3.20%",
+      "pct": 3.2
+    },
+    {
+      "name": "가스유틸리티",
       "change_value": "-1.52%",
       "pct": -1.52
     },
     {
       "name": "해운사",
-      "change_value": "-1.53%",
-      "pct": -1.53
-    },
-    {
-      "name": "포장재",
-      "change_value": "-1.61%",
-      "pct": -1.61
-    },
-    {
-      "name": "창업투자",
-      "change_value": "-1.71%",
-      "pct": -1.71
+      "change_value": "-1.58%",
+      "pct": -1.58
     },
     {
       "name": "화장품",
-      "change_value": "-1.84%",
-      "pct": -1.84
+      "change_value": "-1.59%",
+      "pct": -1.59
+    },
+    {
+      "name": "포장재",
+      "change_value": "-1.81%",
+      "pct": -1.81
+    },
+    {
+      "name": "창업투자",
+      "change_value": "-1.82%",
+      "pct": -1.82
     },
     {
       "name": "전기유틸리티",
-      "change_value": "-2.45%",
-      "pct": -2.45
+      "change_value": "-2.60%",
+      "pct": -2.6
     }
   ],
   "article_counts": {
