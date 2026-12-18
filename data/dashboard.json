@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18 09:31:05",
+  "updated_at": "2026-12-18 09:46:10",
   "market_mood": {
-    "label": "보합",
-    "emoji": "⚪",
-    "kospi_change": 0.25,
-    "kosdaq_change": 0.88,
-    "kospi_value": 5166.67,
-    "kosdaq_value": 749.99
+    "label": "상승",
+    "emoji": "🔵",
+    "kospi_change": 0.69,
+    "kosdaq_change": 1.65,
+    "kospi_value": 5189.4,
+    "kosdaq_value": 755.71
   },
   "heroes": {
     "종합": {
@@ -64,6 +64,10 @@
     {
       "category": "부동산",
       "text": "정비사업 수주 경쟁과 별개로 착공 지연 및 하자 소송 등 현장 난항 지속"
+    },
+    {
+      "category": "증권",
+      "text": "미국 반도체 기업 마이크론의 실적 관련 우려로 삼성전자와 SK하이닉스가 보합권에서 등락하며 지수 상승폭이 제한되었습니다. 반면 조선주를 비롯한 주요 종목들이 개별 이슈와 협력 기대감에 힘입어 상승세를 보이며 지수 반등을 이끌었습니다."
     }
   ],
   "daily_term": {
@@ -86,7 +90,7 @@
       "rcept_dt": "20261218",
       "rcept_no": "20261218000022",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022",
-      "ai_explanation": "회사가 사업부를 분할하거나 기존 분할 결정 내용을 수정하여 공시하는 것입니다."
+      "ai_explanation": "회사의 사업 부문을 분리하여 별도 법인을 설립하기로 한 결정을 정정하여 알리는 공시입니다."
     },
     {
       "corp_name": "에스피성수피에프브이",
@@ -95,7 +99,7 @@
       "rcept_dt": "20261218",
       "rcept_no": "20261218000020",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000020",
-      "ai_explanation": "건물, 토지 등 장기간 보유할 목적의 자산을 대규모로 매입하기로 결정한 것입니다."
+      "ai_explanation": "건물, 토지 등 장기간 사용할 목적으로 고가의 자산을 매입하기로 결정했음을 알리는 공시입니다."
     },
     {
       "corp_name": "정우신약",
@@ -104,7 +108,7 @@
       "rcept_dt": "20261218",
       "rcept_no": "20261217000600",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000600",
-      "ai_explanation": "경영 위기로 인해 법원의 관리하에 기업을 정상화하는 절차에 돌입한 것입니다."
+      "ai_explanation": "경영 위기를 겪는 기업이 법원의 관리 하에 채무 조정 등을 통해 재기를 모색하는 절차입니다."
     }
   ],
   "macro_indicators": [
@@ -2960,34 +2964,34 @@
   },
   "top_gainers": [
     {
+      "name": "깨끗한나라우",
+      "price": "8,500",
+      "change_percent": "+21.43%",
+      "pct": 21.43
+    },
+    {
       "name": "한샘",
-      "price": "34,700",
-      "change_percent": "+21.54%",
-      "pct": 21.54
+      "price": "34,400",
+      "change_percent": "+20.49%",
+      "pct": 20.49
+    },
+    {
+      "name": "한국카본",
+      "price": "13,900",
+      "change_percent": "+9.28%",
+      "pct": 9.28
     },
     {
       "name": "자화전자",
-      "price": "23,750",
-      "change_percent": "+10.47%",
-      "pct": 10.47
+      "price": "23,900",
+      "change_percent": "+11.16%",
+      "pct": 11.16
     },
     {
-      "name": "깨끗한나라",
-      "price": "1,831",
-      "change_percent": "+7.45%",
-      "pct": 7.45
-    },
-    {
-      "name": "다우기술",
-      "price": "40,050",
-      "change_percent": "+8.54%",
-      "pct": 8.54
-    },
-    {
-      "name": "한투 인버스2X천연가스선물 ETN B",
-      "price": "9,280",
-      "change_percent": "+8.98%",
-      "pct": 8.98
+      "name": "SOL 조선TOP3플러스레버리지",
+      "price": "3,855",
+      "change_percent": "+9.83%",
+      "pct": 9.83
     }
   ],
   "top_losers": [
@@ -3010,105 +3014,105 @@
       "pct": 9.15
     },
     {
-      "name": "한투 레버리지천연가스선물 ETN C",
-      "price": "13,090",
-      "change_percent": "-9.10%",
-      "pct": 9.1
-    },
-    {
       "name": "신한 블룸버그 2X 천연가스 선물 ETN B",
       "price": "13,055",
       "change_percent": "-9.12%",
       "pct": 9.12
+    },
+    {
+      "name": "한투 레버리지천연가스선물 ETN C",
+      "price": "13,115",
+      "change_percent": "-8.92%",
+      "pct": 8.92
     }
   ],
   "sector_performance": [
     {
       "name": "가구",
-      "change_value": "+8.10%",
-      "pct": 8.1
-    },
-    {
-      "name": "조선",
-      "change_value": "+3.28%",
-      "pct": 3.28
-    },
-    {
-      "name": "자동차부품",
-      "change_value": "+2.99%",
-      "pct": 2.99
+      "change_value": "+7.38%",
+      "pct": 7.38
     },
     {
       "name": "건강관리기술",
-      "change_value": "+2.93%",
-      "pct": 2.93
+      "change_value": "+5.46%",
+      "pct": 5.46
     },
     {
       "name": "생물공학",
-      "change_value": "+2.28%",
-      "pct": 2.28
+      "change_value": "+4.13%",
+      "pct": 4.13
+    },
+    {
+      "name": "조선",
+      "change_value": "+4.00%",
+      "pct": 4.0
+    },
+    {
+      "name": "소프트웨어",
+      "change_value": "+3.68%",
+      "pct": 3.68
     }
   ],
   "sector_heatmap": [
     {
       "name": "가구",
-      "change_value": "+8.10%",
-      "pct": 8.1
-    },
-    {
-      "name": "조선",
-      "change_value": "+3.28%",
-      "pct": 3.28
-    },
-    {
-      "name": "자동차부품",
-      "change_value": "+2.99%",
-      "pct": 2.99
+      "change_value": "+7.38%",
+      "pct": 7.38
     },
     {
       "name": "건강관리기술",
-      "change_value": "+2.93%",
-      "pct": 2.93
+      "change_value": "+5.46%",
+      "pct": 5.46
     },
     {
       "name": "생물공학",
-      "change_value": "+2.28%",
-      "pct": 2.28
+      "change_value": "+4.13%",
+      "pct": 4.13
     },
     {
-      "name": "건설",
-      "change_value": "+2.05%",
-      "pct": 2.05
+      "name": "조선",
+      "change_value": "+4.00%",
+      "pct": 4.0
     },
     {
-      "name": "음료",
+      "name": "소프트웨어",
+      "change_value": "+3.68%",
+      "pct": 3.68
+    },
+    {
+      "name": "생명과학도구및서비스",
+      "change_value": "+3.44%",
+      "pct": 3.44
+    },
+    {
+      "name": "가스유틸리티",
+      "change_value": "-1.31%",
+      "pct": -1.31
+    },
+    {
+      "name": "사무용전자제품",
       "change_value": "-1.31%",
       "pct": -1.31
     },
     {
       "name": "식품",
-      "change_value": "-1.50%",
-      "pct": -1.5
+      "change_value": "-1.64%",
+      "pct": -1.64
     },
     {
       "name": "출판",
-      "change_value": "-1.69%",
-      "pct": -1.69
-    },
-    {
-      "name": "사무용전자제품",
-      "change_value": "-1.74%",
-      "pct": -1.74
+      "change_value": "-1.76%",
+      "pct": -1.76
     },
     {
       "name": "전기유틸리티",
-      "change_value": "-2.33%",
-      "pct": -2.33
+      "change_value": "-1.82%",
+      "pct": -1.82
     },
     {
       "name": "해운사",
-      "change_value": "-2.52%",
-      "pct": -2.52
+      "change_value": "-2.21%",
+      "pct": -2.21
     }
   ],
   "article_counts": {
