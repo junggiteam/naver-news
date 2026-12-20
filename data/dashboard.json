@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 23:54:00",
+  "updated_at": "2026-12-21 00:16:24",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
@@ -78,7 +78,17 @@
     "금리 긴축 기조",
     "주택 공급 정책"
   ],
-  "dart_filings": [],
+  "dart_filings": [
+    {
+      "corp_name": "디아이동일",
+      "corp_code": "00118345",
+      "report_nm": "주요사항보고서(유상증자결정)",
+      "rcept_dt": "20261221",
+      "rcept_no": "20261218000497",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000497",
+      "ai_explanation": "회사가 신주를 발행하여 자본을 확충하고 운영자금 등을 조달하기로 결정했다는 의미입니다."
+    }
+  ],
   "macro_indicators": [
     {
       "class": "시장금리",
@@ -3097,13 +3107,13 @@
     "종합": 393,
     "경제": 30,
     "부동산": 30,
-    "증권": 60
+    "증권": 42
   },
   "article_count_trend": {
     "종합": {
       "today": 393,
-      "yesterday": 406,
-      "change_pct": -3.2,
+      "yesterday": 393,
+      "change_pct": 0.0,
       "surge": false
     },
     "경제": {
@@ -3119,9 +3129,9 @@
       "surge": false
     },
     "증권": {
-      "today": 60,
-      "yesterday": 76,
-      "change_pct": -21.1,
+      "today": 42,
+      "yesterday": 60,
+      "change_pct": -30.0,
       "surge": false
     }
   }
