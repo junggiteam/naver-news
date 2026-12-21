@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21 14:15:45",
+  "updated_at": "2026-12-21 14:31:22",
   "market_mood": {
     "label": "상승",
     "emoji": "🔵",
-    "kospi_change": 2.66,
-    "kosdaq_change": 1.36,
-    "kospi_value": 5287.68,
-    "kosdaq_value": 757.08
+    "kospi_change": 2.76,
+    "kosdaq_change": 1.66,
+    "kospi_value": 5292.82,
+    "kosdaq_value": 759.34
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "미국 증시의 강세가 투자 심리에 긍정적인 영향을 미치며 코스피와 코스닥 지수가 동반 상승했다. 특히 현대차그룹을 중심으로 한 로봇 사업 기대감이 주가 상승을 견인했고, 일부 개별 종목들도 호재성 이슈에 힘입어 강세를 보였다."
+      "text": "미국 증시 강세의 영향으로 투자 심리가 개선되면서 코스피와 코스닥 지수가 모두 상승 마감했다. 특히 삼성전자와 SK하이닉스를 비롯한 주요 대형주가 반등하고 기관 투자자의 대규모 매수세가 유입되면서 코스피는 5200선 위로 올라섰다."
     }
   ],
   "daily_term": {
@@ -86,13 +86,22 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "제테마",
+      "corp_code": "01222867",
+      "report_nm": "주요사항보고서(자기전환사채만기전취득결정)",
+      "rcept_dt": "20261221",
+      "rcept_no": "20261221000106",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000106",
+      "ai_explanation": "회사가 발행한 전환사채를 스스로 사들여 소각하거나 보유하겠다는 결정입니다."
+    },
+    {
       "corp_name": "엠디엠위탁관리부동산투자회사",
       "corp_code": "01871140",
       "report_nm": "유상증자결정",
       "rcept_dt": "20261221",
       "rcept_no": "20261221000089",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000089",
-      "ai_explanation": "회사가 주식을 새로 발행해 자본금을 늘리고 투자금을 조달하는 결정입니다."
+      "ai_explanation": "회사가 자금을 조달하기 위해 기존 주주나 제3자에게 새로 주식을 발행하는 결정입니다."
     },
     {
       "corp_name": "메가스터디교육",
@@ -101,7 +110,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000071",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000071",
-      "ai_explanation": "회사가 자사주를 매입하기 위해 증권사와 신탁 계약을 체결하는 결정입니다."
+      "ai_explanation": "주가 안정이나 주주 가치 제고를 목적으로 신탁을 통해 자사 주식을 사들이기로 한 결정입니다."
     },
     {
       "corp_name": "트리니티에셋매니지먼트",
@@ -110,7 +119,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000062",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000062",
-      "ai_explanation": "건물이나 토지 등 장기간 보유할 자산을 대규모로 매입하는 결정입니다."
+      "ai_explanation": "건물, 토지 등 기업 운영에 필요한 장기 보유 목적의 대규모 자산을 매입하는 결정입니다."
     },
     {
       "corp_name": "브랜드웍스코리아",
@@ -119,7 +128,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000051",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000051",
-      "ai_explanation": "보유한 주식이나 재산을 무상으로 타인에게 넘겨주기로 하는 결정입니다."
+      "ai_explanation": "회사가 보유한 주식이나 재산을 무상으로 타인에게 넘겨주기로 한 결정입니다."
     },
     {
       "corp_name": "디아이동일",
@@ -128,7 +137,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261218000497",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000497",
-      "ai_explanation": "회사가 주식을 새로 발행해 자본금을 늘리고 투자금을 조달하는 결정입니다."
+      "ai_explanation": "운영 자금이나 시설 투자 등을 목적으로 새로 주식을 발행하여 자본을 확충하겠다는 결정입니다."
     }
   ],
   "macro_indicators": [
@@ -3007,149 +3016,149 @@
     },
     {
       "name": "일양약품",
-      "price": "8,120",
-      "change_percent": "+29.92%",
-      "pct": 29.92
-    },
-    {
-      "name": "써니전자",
-      "price": "1,627",
-      "change_percent": "+15.72%",
-      "pct": 15.72
+      "price": "7,960",
+      "change_percent": "+27.36%",
+      "pct": 27.36
     },
     {
       "name": "신풍",
-      "price": "1,118",
-      "change_percent": "+14.20%",
-      "pct": 14.2
+      "price": "1,126",
+      "change_percent": "+15.02%",
+      "pct": 15.02
+    },
+    {
+      "name": "써니전자",
+      "price": "1,612",
+      "change_percent": "+14.65%",
+      "pct": 14.65
     }
   ],
   "top_losers": [
     {
       "name": "미래에셋 1.5X S&P500 VIX S/T선물 ETN",
-      "price": "9,065",
-      "change_percent": "-13.42%",
-      "pct": 13.42
+      "price": "9,135",
+      "change_percent": "-12.75%",
+      "pct": 12.75
     },
     {
       "name": "솔루스첨단소재",
-      "price": "5,840",
-      "change_percent": "-11.92%",
-      "pct": 11.92
+      "price": "5,850",
+      "change_percent": "-11.76%",
+      "pct": 11.76
     },
     {
       "name": "하나 인버스 2X K방산TOP10 ETN",
-      "price": "12,710",
-      "change_percent": "-11.86%",
-      "pct": 11.86
+      "price": "12,795",
+      "change_percent": "-11.27%",
+      "pct": 11.27
+    },
+    {
+      "name": "PLUS 삼성전자선물단일종목인버스2X",
+      "price": "12,460",
+      "change_percent": "-10.07%",
+      "pct": 10.07
     },
     {
       "name": "신한 S&P500 VIX S/T 선물 ETN E",
       "price": "7,100",
       "change_percent": "-9.44%",
       "pct": 9.44
-    },
-    {
-      "name": "인디에프",
-      "price": "2,770",
-      "change_percent": "-9.33%",
-      "pct": 9.33
     }
   ],
   "sector_performance": [
     {
       "name": "자동차",
-      "change_value": "+9.93%",
-      "pct": 9.93
+      "change_value": "+10.94%",
+      "pct": 10.94
     },
     {
       "name": "생명과학도구및서비스",
-      "change_value": "+9.86%",
-      "pct": 9.86
+      "change_value": "+9.76%",
+      "pct": 9.76
     },
     {
       "name": "우주항공과국방",
-      "change_value": "+7.17%",
-      "pct": 7.17
+      "change_value": "+6.84%",
+      "pct": 6.84
     },
     {
-      "name": "건강관리기술",
+      "name": "생명보험",
       "change_value": "+6.50%",
       "pct": 6.5
     },
     {
       "name": "건강관리업체및서비스",
-      "change_value": "+6.46%",
-      "pct": 6.46
+      "change_value": "+6.07%",
+      "pct": 6.07
     }
   ],
   "sector_heatmap": [
     {
       "name": "자동차",
-      "change_value": "+9.93%",
-      "pct": 9.93
+      "change_value": "+10.94%",
+      "pct": 10.94
     },
     {
       "name": "생명과학도구및서비스",
-      "change_value": "+9.86%",
-      "pct": 9.86
+      "change_value": "+9.76%",
+      "pct": 9.76
     },
     {
       "name": "우주항공과국방",
-      "change_value": "+7.17%",
-      "pct": 7.17
+      "change_value": "+6.84%",
+      "pct": 6.84
     },
     {
-      "name": "건강관리기술",
+      "name": "생명보험",
       "change_value": "+6.50%",
       "pct": 6.5
     },
     {
       "name": "건강관리업체및서비스",
-      "change_value": "+6.46%",
-      "pct": 6.46
+      "change_value": "+6.07%",
+      "pct": 6.07
     },
     {
-      "name": "생명보험",
-      "change_value": "+5.83%",
-      "pct": 5.83
+      "name": "건강관리기술",
+      "change_value": "+5.42%",
+      "pct": 5.42
     },
     {
       "name": "광고",
-      "change_value": "-0.88%",
-      "pct": -0.88
+      "change_value": "-1.00%",
+      "pct": -1.0
     },
     {
-      "name": "가구",
-      "change_value": "-0.91%",
-      "pct": -0.91
+      "name": "담배",
+      "change_value": "-1.24%",
+      "pct": -1.24
     },
     {
       "name": "제약",
-      "change_value": "-1.15%",
-      "pct": -1.15
+      "change_value": "-1.28%",
+      "pct": -1.28
     },
     {
       "name": "화장품",
-      "change_value": "-1.54%",
-      "pct": -1.54
+      "change_value": "-1.30%",
+      "pct": -1.3
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "-2.07%",
-      "pct": -2.07
+      "change_value": "-1.88%",
+      "pct": -1.88
     },
     {
       "name": "문구류",
-      "change_value": "-2.15%",
-      "pct": -2.15
+      "change_value": "-2.94%",
+      "pct": -2.94
     }
   ],
   "article_counts": {
     "종합": 391,
     "경제": 30,
     "부동산": 30,
-    "증권": 64
+    "증권": 65
   },
   "article_count_trend": {
     "종합": {
@@ -3171,9 +3180,9 @@
       "surge": false
     },
     "증권": {
-      "today": 64,
+      "today": 65,
       "yesterday": 60,
-      "change_pct": 6.7,
+      "change_pct": 8.3,
       "surge": false
     }
   }
