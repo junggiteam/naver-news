@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21 15:31:15",
+  "updated_at": "2026-12-21 16:01:36",
   "market_mood": {
     "label": "상승",
     "emoji": "🔵",
-    "kospi_change": 2.76,
-    "kosdaq_change": 1.63,
-    "kospi_value": 5292.44,
-    "kosdaq_value": 759.09
+    "kospi_change": 2.72,
+    "kosdaq_change": 1.64,
+    "kospi_value": 5290.34,
+    "kosdaq_value": 759.19
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "미국 물가 지표 발표를 앞두고 달러화가 약보합세를 보이는 가운데, 투자 심리가 회복되며 국내 증시가 상승 마감했다. 나스닥 기술주 중심의 투자 전략이 주목받는 등 시장 내 특정 섹터에 대한 관심이 이어지며 코스피와 코스닥 지수 모두 오름세를 나타냈다."
+      "text": "기관 투자자의 1조 4천억 원 규모 순매수가 유입되면서 코스피와 코스닥 지수가 각각 2.72%와 1.64% 상승했다. 삼성전자를 비롯한 반도체 대형주가 수출 호조에 힘입어 강세를 보였고, 현대차 등 주요 종목이 큰 폭으로 오르며 지수 상승을 견인했다."
     }
   ],
   "daily_term": {
@@ -86,13 +86,22 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "한화오션",
+      "corp_code": "00111704",
+      "report_nm": "주요사항보고서(자기주식처분결정)",
+      "rcept_dt": "20261221",
+      "rcept_no": "20261221000219",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000219",
+      "ai_explanation": "회사가 보유하고 있던 자사주를 시장에 내다 팔기로 결정함."
+    },
+    {
       "corp_name": "카스",
       "corp_code": "00152260",
       "report_nm": "주요사항보고서(자기주식취득결정)",
       "rcept_dt": "20261221",
       "rcept_no": "20261221000149",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000149",
-      "ai_explanation": "회사가 주가 안정 및 주주 가치 제고를 위해 자사 주식을 매입하기로 결정함."
+      "ai_explanation": "회사가 주가 안정 및 주주 가치 제고 등을 위해 자사주를 매입함."
     },
     {
       "corp_name": "코미코",
@@ -101,7 +110,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000155",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000155",
-      "ai_explanation": "회사가 자금을 조달하기 위해 주식으로 전환할 수 있는 권리가 부여된 채권을 발행함."
+      "ai_explanation": "투자자에게 자금을 빌리는 대신 향후 주식으로 전환할 권리를 주는 채권을 발행함."
     },
     {
       "corp_name": "CS",
@@ -110,7 +119,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000108",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000108",
-      "ai_explanation": "회사가 사업 효율성을 높이거나 규모를 키우기 위해 다른 회사와 합병하기로 결정함."
+      "ai_explanation": "회사의 경쟁력 강화나 경영 효율화를 위해 다른 기업과 하나로 합침."
     },
     {
       "corp_name": "알체라",
@@ -119,7 +128,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000097",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000097",
-      "ai_explanation": "회사가 발행했던 전환사채를 만기 전에 미리 사들여 소각하거나 보유하기로 함."
+      "ai_explanation": "회사가 발행했던 전환사채를 만기 전에 미리 되사들여 소각하거나 보유함."
     },
     {
       "corp_name": "한미글로벌",
@@ -128,7 +137,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000168",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000168",
-      "ai_explanation": "회사가 보유 중인 다른 회사의 지분을 매각하기로 한 계획을 수정하여 공시함."
+      "ai_explanation": "다른 회사의 주식이나 지분을 매각하기로 한 기존 결정을 수정함."
     },
     {
       "corp_name": "풍원정밀",
@@ -137,7 +146,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000159",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000159",
-      "ai_explanation": "회사가 자본으로 인정받을 수 있는 성격의 채권을 발행하기로 한 계획을 수정함."
+      "ai_explanation": "자본으로 인정받는 성격의 채권을 발행하기로 한 기존 결정을 수정함."
     },
     {
       "corp_name": "풍원정밀",
@@ -146,7 +155,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000137",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000137",
-      "ai_explanation": "회사가 전환사채 발행을 결정한 기존 공시 내용을 수정하여 다시 발표함."
+      "ai_explanation": "전환사채를 발행하기로 했던 기존 결정을 수정함."
     },
     {
       "corp_name": "메타바이오메드",
@@ -155,7 +164,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000135",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000135",
-      "ai_explanation": "회사가 주가 안정 및 주주 가치 제고를 위해 자사 주식을 매입하기로 결정함."
+      "ai_explanation": "회사가 주가 안정 및 주주 가치 제고 등을 위해 자사주를 매입함."
     },
     {
       "corp_name": "제테마",
@@ -164,7 +173,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000106",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000106",
-      "ai_explanation": "회사가 발행했던 전환사채를 만기 전에 미리 사들여 소각하거나 보유하기로 함."
+      "ai_explanation": "회사가 발행했던 전환사채를 만기 전에 미리 되사들여 소각하거나 보유함."
     },
     {
       "corp_name": "엠디엠위탁관리부동산투자회사",
@@ -173,7 +182,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000089",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000089",
-      "ai_explanation": "회사가 사업 자금 확보 등을 위해 새로 주식을 발행하여 자본을 늘리기로 결정함."
+      "ai_explanation": "신주를 발행하여 회사 운영이나 사업 확장에 필요한 자금을 조달함."
     },
     {
       "corp_name": "메가스터디교육",
@@ -182,7 +191,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000071",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000071",
-      "ai_explanation": "신탁 계약을 통해 금융기관에 자금을 맡기고 자사 주식을 취득하도록 함."
+      "ai_explanation": "신탁기관에 자금을 맡겨 자기주식을 매입하도록 계약을 체결함."
     },
     {
       "corp_name": "트리니티에셋매니지먼트",
@@ -191,7 +200,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000062",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000062",
-      "ai_explanation": "회사가 업무용 부동산 등 장기간 보유할 목적의 자산을 사들이기로 결정함."
+      "ai_explanation": "건물, 토지 등 장기간 보유할 목적의 비유동 자산을 새로 사들임."
     },
     {
       "corp_name": "브랜드웍스코리아",
@@ -200,7 +209,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261221000051",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000051",
-      "ai_explanation": "특정 자산이나 주식을 대가 없이 무상으로 넘겨주는 결정을 함."
+      "ai_explanation": "회사 자산이나 지분을 무상으로 특정 대상에게 넘겨주기로 함."
     },
     {
       "corp_name": "디아이동일",
@@ -209,7 +218,7 @@
       "rcept_dt": "20261221",
       "rcept_no": "20261218000497",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000497",
-      "ai_explanation": "회사가 신규 사업 자금 등을 조달하기 위해 새로 주식을 발행하여 자본을 늘림."
+      "ai_explanation": "신주를 발행하여 회사 운영이나 사업 확장에 필요한 자금을 조달함."
     }
   ],
   "macro_indicators": [
@@ -3088,21 +3097,21 @@
     },
     {
       "name": "신풍",
-      "price": "1,263",
-      "change_percent": "+29.01%",
-      "pct": 29.01
+      "price": "1,272",
+      "change_percent": "+29.93%",
+      "pct": 29.93
     },
     {
       "name": "일양약품",
-      "price": "7,810",
-      "change_percent": "+24.96%",
-      "pct": 24.96
+      "price": "7,980",
+      "change_percent": "+27.68%",
+      "pct": 27.68
     },
     {
-      "name": "진양폴리",
-      "price": "6,080",
-      "change_percent": "+15.15%",
-      "pct": 15.15
+      "name": "현대차",
+      "price": "314,500",
+      "change_percent": "+15.41%",
+      "pct": 15.41
     }
   ],
   "top_losers": [
@@ -3126,99 +3135,99 @@
     },
     {
       "name": "KBI동양철관",
-      "price": "1,309",
-      "change_percent": "-10.59%",
-      "pct": 10.59
+      "price": "1,326",
+      "change_percent": "-9.43%",
+      "pct": 9.43
     },
     {
-      "name": "PLUS 삼성전자선물단일종목인버스2X",
-      "price": "12,585",
-      "change_percent": "-9.17%",
-      "pct": 9.17
+      "name": "신한 S&P500 VIX S/T 선물 ETN E",
+      "price": "7,105",
+      "change_percent": "-9.37%",
+      "pct": 9.37
     }
   ],
   "sector_performance": [
     {
       "name": "자동차",
-      "change_value": "+11.67%",
-      "pct": 11.67
+      "change_value": "+11.81%",
+      "pct": 11.81
     },
     {
       "name": "생명과학도구및서비스",
-      "change_value": "+10.02%",
-      "pct": 10.02
+      "change_value": "+10.13%",
+      "pct": 10.13
     },
     {
       "name": "우주항공과국방",
-      "change_value": "+7.63%",
-      "pct": 7.63
+      "change_value": "+7.57%",
+      "pct": 7.57
     },
     {
       "name": "생명보험",
-      "change_value": "+6.51%",
-      "pct": 6.51
+      "change_value": "+6.66%",
+      "pct": 6.66
     },
     {
-      "name": "건강관리기술",
-      "change_value": "+6.20%",
-      "pct": 6.2
+      "name": "건강관리업체및서비스",
+      "change_value": "+6.24%",
+      "pct": 6.24
     }
   ],
   "sector_heatmap": [
     {
       "name": "자동차",
-      "change_value": "+11.67%",
-      "pct": 11.67
+      "change_value": "+11.81%",
+      "pct": 11.81
     },
     {
       "name": "생명과학도구및서비스",
-      "change_value": "+10.02%",
-      "pct": 10.02
+      "change_value": "+10.13%",
+      "pct": 10.13
     },
     {
       "name": "우주항공과국방",
-      "change_value": "+7.63%",
-      "pct": 7.63
+      "change_value": "+7.57%",
+      "pct": 7.57
     },
     {
       "name": "생명보험",
-      "change_value": "+6.51%",
-      "pct": 6.51
-    },
-    {
-      "name": "건강관리기술",
-      "change_value": "+6.20%",
-      "pct": 6.2
+      "change_value": "+6.66%",
+      "pct": 6.66
     },
     {
       "name": "건강관리업체및서비스",
-      "change_value": "+6.11%",
-      "pct": 6.11
+      "change_value": "+6.24%",
+      "pct": 6.24
     },
     {
-      "name": "가구",
-      "change_value": "-0.73%",
-      "pct": -0.73
-    },
-    {
-      "name": "제약",
-      "change_value": "-0.87%",
-      "pct": -0.87
+      "name": "건강관리기술",
+      "change_value": "+6.24%",
+      "pct": 6.24
     },
     {
       "name": "담배",
-      "change_value": "-0.93%",
-      "pct": -0.93
+      "change_value": "-0.74%",
+      "pct": -0.74
+    },
+    {
+      "name": "가구",
+      "change_value": "-0.77%",
+      "pct": -0.77
+    },
+    {
+      "name": "제약",
+      "change_value": "-0.88%",
+      "pct": -0.88
     },
     {
       "name": "화장품",
-      "change_value": "-1.06%",
-      "pct": -1.06
+      "change_value": "-1.07%",
+      "pct": -1.07
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "-1.62%",
-      "pct": -1.62
+      "change_value": "-1.64%",
+      "pct": -1.64
     },
     {
       "name": "문구류",
@@ -3230,7 +3239,7 @@
     "종합": 391,
     "경제": 30,
     "부동산": 30,
-    "증권": 68
+    "증권": 71
   },
   "article_count_trend": {
     "종합": {
@@ -3252,9 +3261,9 @@
       "surge": false
     },
     "증권": {
-      "today": 68,
+      "today": 71,
       "yesterday": 60,
-      "change_pct": 13.3,
+      "change_pct": 18.3,
       "surge": false
     }
   }
