@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22 15:32:40",
+  "updated_at": "2026-12-22 15:33:39",
   "market_mood": {
     "label": "하락",
     "emoji": "🟠",
-    "kospi_change": -2.5,
-    "kosdaq_change": -2.05,
-    "kospi_value": 5158.14,
-    "kosdaq_value": 743.64
+    "kospi_change": -2.21,
+    "kosdaq_change": -1.97,
+    "kospi_value": 5173.41,
+    "kosdaq_value": 744.27
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "삼성전자와 SK하이닉스 등 주요 반도체 관련주의 약세가 지수 하락을 주도하며 코스피와 코스닥이 동반 하락했다. 연말 기업공개 철회와 시장의 불확실성이 겹치며 투자 심리가 위축된 가운데 반도체 섹터의 부진이 지수 하락 폭을 키웠다."
+      "text": "미국 정부가 반도체 수출 통제를 강화한다는 소식이 전해지면서 투자 심리가 위축되어 코스피와 코스닥 지수가 동반 하락했다. 환율이 오름세를 보인 가운데 반도체 관련 우려가 시장 전반에 영향을 미치며 하락 폭이 확대되었다."
     }
   ],
   "daily_term": {
@@ -85,13 +85,49 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "이수앱지스",
+      "corp_code": "00526872",
+      "report_nm": "주요사항보고서(전환사채매수선택권행사자지정)",
+      "rcept_dt": "20261222",
+      "rcept_no": "20261222000404",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000404",
+      "ai_explanation": "전환사채를 매수할 권리를 특정인에게 부여하는 결정입니다."
+    },
+    {
+      "corp_name": "솔라시도스마트시티",
+      "corp_code": "01762277",
+      "report_nm": "비유동자산취득결정",
+      "rcept_dt": "20261222",
+      "rcept_no": "20261222000388",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000388",
+      "ai_explanation": "건물, 토지, 설비 등 장기간 사용할 자산을 새로 구입하는 결정입니다."
+    },
+    {
+      "corp_name": "프럼파스트",
+      "corp_code": "00356389",
+      "report_nm": "주요사항보고서(자기주식취득신탁계약해지결정)",
+      "rcept_dt": "20261222",
+      "rcept_no": "20261222000283",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000283",
+      "ai_explanation": "증권사를 통한 자기주식 취득 위탁 계약을 종료하는 결정입니다."
+    },
+    {
+      "corp_name": "플럼라인생명과학",
+      "corp_code": "01063237",
+      "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "rcept_dt": "20261222",
+      "rcept_no": "20261222000346",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000346",
+      "ai_explanation": "기존에 공시한 전환사채 발행 계획의 세부 내용을 수정하는 것입니다."
+    },
+    {
       "corp_name": "유니드비티플러스",
       "corp_code": "01702017",
       "report_nm": "주요사항보고서(자기주식취득신탁계약해지결정)",
       "rcept_dt": "20261222",
       "rcept_no": "20261222000326",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000326",
-      "ai_explanation": "금융기관에 맡겨두었던 자사주 매입 신탁 계약을 해지한다는 결정입니다."
+      "ai_explanation": "증권사를 통한 자기주식 취득 위탁 계약을 종료하는 결정입니다."
     },
     {
       "corp_name": "MH머트리얼즈",
@@ -100,7 +136,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261222000335",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000335",
-      "ai_explanation": "회사가 자사 주식을 직접 사들이기로 결정했다는 의미입니다."
+      "ai_explanation": "회사가 직접 자금을 들여 자사 주식을 시장에서 사들이는 결정입니다."
     },
     {
       "corp_name": "씽크풀",
@@ -109,7 +145,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261222000257",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000257",
-      "ai_explanation": "회사가 자사 주식을 직접 사들이기로 결정했다는 의미입니다."
+      "ai_explanation": "회사가 직접 자금을 들여 자사 주식을 시장에서 사들이는 결정입니다."
     },
     {
       "corp_name": "CS",
@@ -118,7 +154,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261222000204",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000204",
-      "ai_explanation": "기업 간의 합병 계획에 대한 기존 공시 내용을 수정했다는 의미입니다."
+      "ai_explanation": "기존에 공시한 두 회사 간의 합병 계획 내용을 수정하는 것입니다."
     },
     {
       "corp_name": "오건에코텍",
@@ -127,7 +163,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261222000185",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000185",
-      "ai_explanation": "회사가 주주를 대상으로 자금을 조달하는 유상증자 계획을 수정했다는 의미입니다."
+      "ai_explanation": "기존에 공시한 유상증자 발행 계획의 세부 내용을 수정하는 것입니다."
     },
     {
       "corp_name": "오건에코텍",
@@ -136,7 +172,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261222000183",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000183",
-      "ai_explanation": "회사가 주주를 대상으로 자금을 조달하는 유상증자 계획을 수정했다는 의미입니다."
+      "ai_explanation": "기존에 공시한 유상증자 발행 계획의 세부 내용을 수정하는 것입니다."
     },
     {
       "corp_name": "DH오토넥스",
@@ -145,7 +181,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261222000175",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000175",
-      "ai_explanation": "기업 간의 합병 계획에 대한 기존 공시 내용을 수정했다는 의미입니다."
+      "ai_explanation": "기존에 공시한 두 회사 간의 합병 계획 내용을 수정하는 것입니다."
     },
     {
       "corp_name": "이랜드스포츠",
@@ -154,7 +190,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261222000164",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000164",
-      "ai_explanation": "회사가 신주를 발행하여 자금을 조달하기로 결정했다는 의미입니다."
+      "ai_explanation": "신주를 발행하여 자금을 조달하겠다는 회사 측의 결정입니다."
     },
     {
       "corp_name": "에이엠시사이언스",
@@ -163,7 +199,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261222000092",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000092",
-      "ai_explanation": "회사가 신주를 발행하여 자금을 조달하기로 결정했다는 의미입니다."
+      "ai_explanation": "신주를 발행하여 자금을 조달하겠다는 회사 측의 결정입니다."
     },
     {
       "corp_name": "이화공영",
@@ -172,7 +208,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261222000001",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000001",
-      "ai_explanation": "회사가 신주를 발행하여 자금을 조달하기로 결정했다는 의미입니다."
+      "ai_explanation": "신주를 발행하여 자금을 조달하겠다는 회사 측의 결정입니다."
     },
     {
       "corp_name": "비트맥스",
@@ -181,7 +217,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261221000400",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000400",
-      "ai_explanation": "회사가 발행한 전환사채를 만기 전에 미리 되사기로 결정했다는 의미입니다."
+      "ai_explanation": "만기 전에 회사가 발행했던 전환사채를 미리 되사오는 결정입니다."
     },
     {
       "corp_name": "비트맥스",
@@ -190,7 +226,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261221000399",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000399",
-      "ai_explanation": "회사가 발행한 전환사채를 만기 전에 미리 되사기로 결정했다는 의미입니다."
+      "ai_explanation": "만기 전에 회사가 발행했던 전환사채를 미리 되사오는 결정입니다."
     },
     {
       "corp_name": "비트맥스",
@@ -199,7 +235,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261221000398",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000398",
-      "ai_explanation": "회사가 신주를 발행하여 자금을 조달하기로 결정했다는 의미입니다."
+      "ai_explanation": "신주를 발행하여 자금을 조달하겠다는 회사 측의 결정입니다."
     },
     {
       "corp_name": "앱튼",
@@ -208,7 +244,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261221000397",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000397",
-      "ai_explanation": "회사가 신주를 발행하여 자금을 조달하는 계획을 수정했다는 의미입니다."
+      "ai_explanation": "기존에 공시한 유상증자 발행 계획의 세부 내용을 수정하는 것입니다."
     },
     {
       "corp_name": "앱튼",
@@ -217,7 +253,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261221000395",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000395",
-      "ai_explanation": "회사가 신주를 발행하여 자금을 조달하기로 결정했다는 의미입니다."
+      "ai_explanation": "신주를 발행하여 자금을 조달하겠다는 회사 측의 결정입니다."
     },
     {
       "corp_name": "KS인더스트리",
@@ -226,7 +262,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261221000389",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000389",
-      "ai_explanation": "전환사채 발행 계획에 대한 기존 공시 내용을 수정했다는 의미입니다."
+      "ai_explanation": "기존에 공시한 전환사채 발행 계획의 세부 내용을 수정하는 것입니다."
     },
     {
       "corp_name": "머니무브",
@@ -235,7 +271,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261221000394",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000394",
-      "ai_explanation": "회사가 신주를 발행하여 자금을 조달하기로 결정했다는 의미입니다."
+      "ai_explanation": "신주를 발행하여 자금을 조달하겠다는 회사 측의 결정입니다."
     },
     {
       "corp_name": "육일씨엔에쓰",
@@ -244,7 +280,7 @@
       "rcept_dt": "20261222",
       "rcept_no": "20261221000391",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000391",
-      "ai_explanation": "전환사채 발행 계획에 대한 기존 공시 내용을 수정했다는 의미입니다."
+      "ai_explanation": "기존에 공시한 전환사채 발행 계획의 세부 내용을 수정하는 것입니다."
     }
   ],
   "macro_indicators": [
@@ -3062,16 +3098,16 @@
       "pct": 14.16
     },
     {
-      "name": "미래에셋 인버스 2X 반도체 ETN",
-      "price": "4,600",
-      "change_percent": "+12.33%",
-      "pct": 12.33
-    },
-    {
       "name": "유니온",
       "price": "2,795",
       "change_percent": "+12.70%",
       "pct": 12.7
+    },
+    {
+      "name": "미래에셋 인버스 2X 반도체 ETN",
+      "price": "4,590",
+      "change_percent": "+12.09%",
+      "pct": 12.09
     },
     {
       "name": "하나 인버스 2X 반도체 ETN",
@@ -3082,123 +3118,123 @@
   ],
   "top_losers": [
     {
+      "name": "KB 레버리지 반도체 TOP10 TR ETN",
+      "price": "8,595",
+      "change_percent": "-12.03%",
+      "pct": 12.03
+    },
+    {
       "name": "1Q SK하이닉스선물단일종목레버리지",
       "price": "3,555",
       "change_percent": "-12.00%",
       "pct": 12.0
     },
     {
-      "name": "KB 레버리지 반도체 TOP10 TR ETN",
-      "price": "8,600",
-      "change_percent": "-11.98%",
-      "pct": 11.98
-    },
-    {
       "name": "KODEX 반도체레버리지",
-      "price": "30,895",
-      "change_percent": "-11.73%",
-      "pct": 11.73
+      "price": "30,915",
+      "change_percent": "-11.67%",
+      "pct": 11.67
     },
     {
       "name": "미래에셋 레버리지 반도체 ETN",
-      "price": "10,375",
-      "change_percent": "-11.59%",
-      "pct": 11.59
+      "price": "10,410",
+      "change_percent": "-11.29%",
+      "pct": 11.29
     },
     {
-      "name": "키움 레버리지 반도체TOP10 ETN",
-      "price": "31,510",
-      "change_percent": "-11.58%",
-      "pct": 11.58
+      "name": "크라운해태홀딩스우",
+      "price": "6,700",
+      "change_percent": "-11.26%",
+      "pct": 11.26
     }
   ],
   "sector_performance": [
     {
       "name": "가구",
-      "change_value": "+3.27%",
-      "pct": 3.27
+      "change_value": "+3.74%",
+      "pct": 3.74
     },
     {
       "name": "우주항공과국방",
-      "change_value": "+2.95%",
-      "pct": 2.95
+      "change_value": "+3.08%",
+      "pct": 3.08
     },
     {
       "name": "백화점과일반상점",
-      "change_value": "+2.70%",
-      "pct": 2.7
-    },
-    {
-      "name": "제약",
-      "change_value": "+2.37%",
-      "pct": 2.37
+      "change_value": "+2.88%",
+      "pct": 2.88
     },
     {
       "name": "방송과엔터테인먼트",
-      "change_value": "+2.25%",
-      "pct": 2.25
+      "change_value": "+2.50%",
+      "pct": 2.5
+    },
+    {
+      "name": "섬유,의류,신발,호화품",
+      "change_value": "+2.45%",
+      "pct": 2.45
     }
   ],
   "sector_heatmap": [
     {
       "name": "가구",
-      "change_value": "+3.27%",
-      "pct": 3.27
+      "change_value": "+3.74%",
+      "pct": 3.74
     },
     {
       "name": "우주항공과국방",
-      "change_value": "+2.95%",
-      "pct": 2.95
+      "change_value": "+3.08%",
+      "pct": 3.08
     },
     {
       "name": "백화점과일반상점",
-      "change_value": "+2.70%",
-      "pct": 2.7
-    },
-    {
-      "name": "제약",
-      "change_value": "+2.37%",
-      "pct": 2.37
+      "change_value": "+2.88%",
+      "pct": 2.88
     },
     {
       "name": "방송과엔터테인먼트",
-      "change_value": "+2.25%",
-      "pct": 2.25
+      "change_value": "+2.50%",
+      "pct": 2.5
     },
     {
       "name": "섬유,의류,신발,호화품",
-      "change_value": "+2.16%",
-      "pct": 2.16
+      "change_value": "+2.45%",
+      "pct": 2.45
     },
     {
-      "name": "생명보험",
-      "change_value": "-2.65%",
-      "pct": -2.65
+      "name": "제약",
+      "change_value": "+2.44%",
+      "pct": 2.44
+    },
+    {
+      "name": "전기제품",
+      "change_value": "-2.27%",
+      "pct": -2.27
     },
     {
       "name": "전기유틸리티",
-      "change_value": "-2.84%",
-      "pct": -2.84
+      "change_value": "-2.76%",
+      "pct": -2.76
     },
     {
       "name": "석유와가스",
-      "change_value": "-3.25%",
-      "pct": -3.25
+      "change_value": "-2.85%",
+      "pct": -2.85
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "-4.73%",
-      "pct": -4.73
-    },
-    {
-      "name": "건강관리기술",
-      "change_value": "-4.93%",
-      "pct": -4.93
+      "change_value": "-4.42%",
+      "pct": -4.42
     },
     {
       "name": "전자장비와기기",
-      "change_value": "-5.11%",
-      "pct": -5.11
+      "change_value": "-4.89%",
+      "pct": -4.89
+    },
+    {
+      "name": "건강관리기술",
+      "change_value": "-4.92%",
+      "pct": -4.92
     }
   ],
   "article_counts": {
