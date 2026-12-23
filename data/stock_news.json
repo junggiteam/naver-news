@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 18:31:09",
+  "updated_at": "2026-12-23 19:01:20",
   "indices": [
     {
       "name": "코스피",
@@ -66,24 +66,24 @@
     },
     {
       "name": "원/달러 환율",
-      "value": "1,340.40",
-      "change_percent": "▲0.14%",
+      "value": "1,339.90",
+      "change_percent": "▲0.10%",
       "direction": "up",
-      "as_of": "2026-12-23 18:29:43"
+      "as_of": "2026-12-23 18:58:04"
     },
     {
       "name": "원/엔 환율(100엔)",
-      "value": "828.84",
-      "change_percent": "▲0.10%",
+      "value": "828.20",
+      "change_percent": "▲0.02%",
       "direction": "up",
-      "as_of": "2026-12-23 18:29:43"
+      "as_of": "2026-12-23 18:58:04"
     },
     {
       "name": "원/유로 환율",
-      "value": "1,432.27",
-      "change_percent": "▲0.01%",
-      "direction": "up",
-      "as_of": "2026-12-23 18:30:03"
+      "value": "1,431.28",
+      "change_percent": "▼0.06%",
+      "direction": "down",
+      "as_of": "2026-12-23 18:58:04"
     },
     {
       "name": "USD/JPY",
@@ -115,17 +115,17 @@
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "63,783,000",
-      "change_percent": "▼1.56%",
+      "value": "63,718,000",
+      "change_percent": "▼1.66%",
       "direction": "down",
-      "as_of": "2026-12-23 18:31:06"
+      "as_of": "2026-12-23 19:01:15"
     },
     {
       "name": "이더리움(원/코인)",
-      "value": "2,055,000",
-      "change_percent": "▼1.53%",
+      "value": "2,051,000",
+      "change_percent": "▼1.72%",
       "direction": "down",
-      "as_of": "2026-12-23 18:31:06"
+      "as_of": "2026-12-23 19:01:13"
     }
   ],
   "news_categories": [
@@ -881,7 +881,7 @@
     }
   ],
   "_debug": [
-    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationCode': 'USA', 'stockType': 'worldstock', 'nationName': '미국', 'name': 'NYMEX'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-23T03:05:00-06:00', 'closePrice': '82.35', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'OPEN', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.21.', 'value': '81.67'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.21.', 'value': '81.26'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.21.', 'value': '81.97'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.21.', 'value': '80.19'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.02.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
+    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationCode': 'USA', 'name': 'NYMEX', 'stockType': 'worldstock', 'nationName': '미국'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-23T03:05:00-06:00', 'closePrice': '82.35', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'OPEN', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.21.', 'value': '81.67'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.21.', 'value': '81.26'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.21.', 'value': '81.97'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.21.', 'value': '80.19'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.02.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
   ],
   "ai_commentary": null,
   "top_gainers": [
@@ -899,41 +899,41 @@
     },
     {
       "name": "유니온",
-      "price": "3,545",
-      "change_percent": "+26.83%",
-      "pct": 26.83
+      "price": "3,625",
+      "change_percent": "+29.70%",
+      "pct": 29.7
     },
     {
       "name": "DB",
-      "price": "2,770",
-      "change_percent": "+23.39%",
-      "pct": 23.39
+      "price": "2,725",
+      "change_percent": "+21.38%",
+      "pct": 21.38
     },
     {
-      "name": "현대비앤지스틸",
-      "price": "13,320",
-      "change_percent": "+17.36%",
-      "pct": 17.36
+      "name": "삼화전자",
+      "price": "2,310",
+      "change_percent": "+21.07%",
+      "pct": 21.07
     }
   ],
   "top_losers": [
     {
       "name": "진양화학",
-      "price": "6,890",
-      "change_percent": "-18.75%",
-      "pct": 18.75
+      "price": "6,900",
+      "change_percent": "-18.63%",
+      "pct": 18.63
     },
     {
       "name": "진양폴리",
-      "price": "5,290",
-      "change_percent": "-15.90%",
-      "pct": 15.9
+      "price": "5,340",
+      "change_percent": "-15.10%",
+      "pct": 15.1
     },
     {
       "name": "진양산업",
-      "price": "8,260",
-      "change_percent": "-13.14%",
-      "pct": 13.14
+      "price": "8,310",
+      "change_percent": "-12.62%",
+      "pct": 12.62
     },
     {
       "name": "동양우",
@@ -951,23 +951,18 @@
   "sector_performance": [
     {
       "name": "무역회사와판매업체",
-      "change_value": "+8.59%",
-      "pct": 8.59
+      "change_value": "+9.03%",
+      "pct": 9.03
     },
     {
       "name": "비철금속",
-      "change_value": "+8.49%",
-      "pct": 8.49
+      "change_value": "+8.42%",
+      "pct": 8.42
     },
     {
       "name": "전기유틸리티",
-      "change_value": "+4.61%",
-      "pct": 4.61
-    },
-    {
-      "name": "기계",
-      "change_value": "+4.32%",
-      "pct": 4.32
+      "change_value": "+4.79%",
+      "pct": 4.79
     },
     {
       "name": "사무용전자제품",
@@ -975,14 +970,19 @@
       "pct": 4.3
     },
     {
+      "name": "기계",
+      "change_value": "+4.16%",
+      "pct": 4.16
+    },
+    {
       "name": "건축자재",
-      "change_value": "+3.78%",
-      "pct": 3.78
+      "change_value": "+3.74%",
+      "pct": 3.74
     },
     {
       "name": "섬유,의류,신발,호화품",
-      "change_value": "+3.36%",
-      "pct": 3.36
+      "change_value": "+3.23%",
+      "pct": 3.23
     },
     {
       "name": "건설",
@@ -991,68 +991,78 @@
     },
     {
       "name": "백화점과일반상점",
-      "change_value": "+3.07%",
-      "pct": 3.07
+      "change_value": "+3.17%",
+      "pct": 3.17
     },
     {
       "name": "손해보험",
-      "change_value": "+2.56%",
-      "pct": 2.56
+      "change_value": "+2.74%",
+      "pct": 2.74
     },
     {
       "name": "식품",
-      "change_value": "+2.47%",
-      "pct": 2.47
+      "change_value": "+2.51%",
+      "pct": 2.51
     },
     {
       "name": "복합기업",
-      "change_value": "+2.31%",
-      "pct": 2.31
-    },
-    {
-      "name": "가구",
-      "change_value": "+2.31%",
-      "pct": 2.31
+      "change_value": "+2.44%",
+      "pct": 2.44
     },
     {
       "name": "생명과학도구및서비스",
-      "change_value": "+2.28%",
-      "pct": 2.28
+      "change_value": "+2.43%",
+      "pct": 2.43
     },
     {
-      "name": "게임엔터테인먼트",
+      "name": "에너지장비및서비스",
       "change_value": "+2.26%",
       "pct": 2.26
     },
     {
-      "name": "증권",
-      "change_value": "+2.20%",
-      "pct": 2.2
+      "name": "가구",
+      "change_value": "+2.25%",
+      "pct": 2.25
     },
     {
-      "name": "에너지장비및서비스",
-      "change_value": "+2.18%",
-      "pct": 2.18
-    },
-    {
-      "name": "석유와가스",
-      "change_value": "+2.11%",
-      "pct": 2.11
-    },
-    {
-      "name": "화장품",
-      "change_value": "+2.07%",
-      "pct": 2.07
+      "name": "게임엔터테인먼트",
+      "change_value": "+2.24%",
+      "pct": 2.24
     },
     {
       "name": "식품과기본식료품소매",
-      "change_value": "+2.02%",
-      "pct": 2.02
+      "change_value": "+2.22%",
+      "pct": 2.22
+    },
+    {
+      "name": "화장품",
+      "change_value": "+2.12%",
+      "pct": 2.12
+    },
+    {
+      "name": "증권",
+      "change_value": "+2.10%",
+      "pct": 2.1
+    },
+    {
+      "name": "철강",
+      "change_value": "+2.04%",
+      "pct": 2.04
     },
     {
       "name": "조선",
-      "change_value": "+1.95%",
-      "pct": 1.95
+      "change_value": "+2.01%",
+      "pct": 2.01
+    },
+    {
+      "name": "석유와가스",
+      "change_value": "+2.01%",
+      "pct": 2.01
+    },
+    {
+      "name": "은행",
+      "change_value": "+1.96%",
+      "pct": 1.96
     },
     {
       "name": "복합유틸리티",
@@ -1060,49 +1070,39 @@
       "pct": 1.93
     },
     {
-      "name": "은행",
-      "change_value": "+1.92%",
-      "pct": 1.92
+      "name": "우주항공과국방",
+      "change_value": "+1.78%",
+      "pct": 1.78
     },
     {
       "name": "해운사",
-      "change_value": "+1.90%",
-      "pct": 1.9
+      "change_value": "+1.72%",
+      "pct": 1.72
     },
     {
-      "name": "철강",
-      "change_value": "+1.88%",
-      "pct": 1.88
+      "name": "운송인프라",
+      "change_value": "+1.62%",
+      "pct": 1.62
     },
     {
-      "name": "우주항공과국방",
-      "change_value": "+1.80%",
-      "pct": 1.8
-    },
-    {
-      "name": "건강관리업체및서비스",
-      "change_value": "+1.80%",
-      "pct": 1.8
-    },
-    {
-      "name": "음료",
-      "change_value": "+1.67%",
-      "pct": 1.67
-    },
-    {
-      "name": "전기장비",
+      "name": "인터넷과카탈로그소매",
       "change_value": "+1.59%",
       "pct": 1.59
     },
     {
-      "name": "담배",
-      "change_value": "+1.57%",
-      "pct": 1.57
+      "name": "전기장비",
+      "change_value": "+1.55%",
+      "pct": 1.55
     },
     {
-      "name": "광고",
-      "change_value": "+1.52%",
-      "pct": 1.52
+      "name": "건강관리업체및서비스",
+      "change_value": "+1.53%",
+      "pct": 1.53
+    },
+    {
+      "name": "담배",
+      "change_value": "+1.51%",
+      "pct": 1.51
     },
     {
       "name": "가스유틸리티",
@@ -1110,14 +1110,19 @@
       "pct": 1.5
     },
     {
-      "name": "인터넷과카탈로그소매",
+      "name": "광고",
+      "change_value": "+1.47%",
+      "pct": 1.47
+    },
+    {
+      "name": "음료",
       "change_value": "+1.46%",
       "pct": 1.46
     },
     {
-      "name": "운송인프라",
-      "change_value": "+1.42%",
-      "pct": 1.42
+      "name": "소프트웨어",
+      "change_value": "+1.34%",
+      "pct": 1.34
     },
     {
       "name": "다각화된통신서비스",
@@ -1126,43 +1131,33 @@
     },
     {
       "name": "생명보험",
-      "change_value": "+1.30%",
-      "pct": 1.3
-    },
-    {
-      "name": "가정용기기와용품",
-      "change_value": "+1.28%",
-      "pct": 1.28
-    },
-    {
-      "name": "소프트웨어",
-      "change_value": "+1.20%",
-      "pct": 1.2
-    },
-    {
-      "name": "부동산",
-      "change_value": "+1.19%",
-      "pct": 1.19
-    },
-    {
-      "name": "포장재",
-      "change_value": "+1.17%",
-      "pct": 1.17
-    },
-    {
-      "name": "자동차",
       "change_value": "+1.16%",
       "pct": 1.16
     },
     {
-      "name": "전자제품",
+      "name": "호텔,레스토랑,레저",
       "change_value": "+1.14%",
       "pct": 1.14
     },
     {
-      "name": "호텔,레스토랑,레저",
-      "change_value": "+1.10%",
-      "pct": 1.1
+      "name": "부동산",
+      "change_value": "+1.11%",
+      "pct": 1.11
+    },
+    {
+      "name": "포장재",
+      "change_value": "+1.08%",
+      "pct": 1.08
+    },
+    {
+      "name": "자동차",
+      "change_value": "+1.05%",
+      "pct": 1.05
+    },
+    {
+      "name": "전자제품",
+      "change_value": "+1.03%",
+      "pct": 1.03
     },
     {
       "name": "디스플레이패널",
@@ -1170,74 +1165,74 @@
       "pct": 1.0
     },
     {
-      "name": "무선통신서비스",
-      "change_value": "+0.97%",
-      "pct": 0.97
+      "name": "가정용기기와용품",
+      "change_value": "+0.99%",
+      "pct": 0.99
     },
     {
       "name": "제약",
-      "change_value": "+0.89%",
-      "pct": 0.89
-    },
-    {
-      "name": "반도체와반도체장비",
-      "change_value": "+0.84%",
-      "pct": 0.84
-    },
-    {
-      "name": "통신장비",
-      "change_value": "+0.74%",
-      "pct": 0.74
+      "change_value": "+0.90%",
+      "pct": 0.9
     },
     {
       "name": "항공화물운송과물류",
-      "change_value": "+0.72%",
-      "pct": 0.72
-    },
-    {
-      "name": "양방향미디어와서비스",
-      "change_value": "+0.71%",
-      "pct": 0.71
+      "change_value": "+0.90%",
+      "pct": 0.9
     },
     {
       "name": "카드",
-      "change_value": "+0.56%",
-      "pct": 0.56
+      "change_value": "+0.90%",
+      "pct": 0.9
     },
     {
-      "name": "도로와철도운송",
-      "change_value": "+0.54%",
-      "pct": 0.54
+      "name": "무선통신서비스",
+      "change_value": "+0.85%",
+      "pct": 0.85
+    },
+    {
+      "name": "반도체와반도체장비",
+      "change_value": "+0.83%",
+      "pct": 0.83
+    },
+    {
+      "name": "양방향미디어와서비스",
+      "change_value": "+0.82%",
+      "pct": 0.82
     },
     {
       "name": "교육서비스",
-      "change_value": "+0.49%",
-      "pct": 0.49
+      "change_value": "+0.68%",
+      "pct": 0.68
     },
     {
-      "name": "가정용품",
+      "name": "통신장비",
+      "change_value": "+0.66%",
+      "pct": 0.66
+    },
+    {
+      "name": "도로와철도운송",
+      "change_value": "+0.52%",
+      "pct": 0.52
+    },
+    {
+      "name": "방송과엔터테인먼트",
       "change_value": "+0.47%",
       "pct": 0.47
     },
     {
-      "name": "건축제품",
-      "change_value": "+0.43%",
-      "pct": 0.43
+      "name": "가정용품",
+      "change_value": "+0.30%",
+      "pct": 0.3
     },
     {
-      "name": "방송과엔터테인먼트",
-      "change_value": "+0.37%",
-      "pct": 0.37
+      "name": "항공사",
+      "change_value": "+0.29%",
+      "pct": 0.29
     },
     {
       "name": "창업투자",
-      "change_value": "+0.29%",
-      "pct": 0.29
-    },
-    {
-      "name": "상업서비스와공급품",
-      "change_value": "+0.29%",
-      "pct": 0.29
+      "change_value": "+0.28%",
+      "pct": 0.28
     },
     {
       "name": "다각화된소비자서비스",
@@ -1245,34 +1240,34 @@
       "pct": 0.24
     },
     {
-      "name": "항공사",
-      "change_value": "+0.19%",
-      "pct": 0.19
+      "name": "건축제품",
+      "change_value": "+0.16%",
+      "pct": 0.16
     },
     {
-      "name": "핸드셋",
+      "name": "상업서비스와공급품",
       "change_value": "+0.14%",
       "pct": 0.14
     },
     {
       "name": "디스플레이장비및부품",
-      "change_value": "+0.06%",
-      "pct": 0.06
+      "change_value": "+0.12%",
+      "pct": 0.12
+    },
+    {
+      "name": "핸드셋",
+      "change_value": "+0.07%",
+      "pct": 0.07
     },
     {
       "name": "자동차부품",
-      "change_value": "+0.05%",
-      "pct": 0.05
+      "change_value": "-0.01%",
+      "pct": -0.01
     },
     {
       "name": "생물공학",
-      "change_value": "-0.03%",
-      "pct": -0.03
-    },
-    {
-      "name": "화학",
-      "change_value": "-0.10%",
-      "pct": -0.1
+      "change_value": "-0.04%",
+      "pct": -0.04
     },
     {
       "name": "기타",
@@ -1280,59 +1275,64 @@
       "pct": -0.11
     },
     {
-      "name": "전자장비와기기",
-      "change_value": "-0.29%",
-      "pct": -0.29
-    },
-    {
-      "name": "출판",
-      "change_value": "-0.34%",
-      "pct": -0.34
-    },
-    {
-      "name": "판매업체",
-      "change_value": "-0.40%",
-      "pct": -0.4
+      "name": "화학",
+      "change_value": "-0.12%",
+      "pct": -0.12
     },
     {
       "name": "종이와목재",
-      "change_value": "-0.46%",
-      "pct": -0.46
+      "change_value": "-0.30%",
+      "pct": -0.3
     },
     {
-      "name": "레저용장비와제품",
-      "change_value": "-0.57%",
-      "pct": -0.57
-    },
-    {
-      "name": "전기제품",
-      "change_value": "-0.60%",
-      "pct": -0.6
+      "name": "전자장비와기기",
+      "change_value": "-0.43%",
+      "pct": -0.43
     },
     {
       "name": "건강관리장비와용품",
-      "change_value": "-0.64%",
-      "pct": -0.64
+      "change_value": "-0.50%",
+      "pct": -0.5
+    },
+    {
+      "name": "판매업체",
+      "change_value": "-0.52%",
+      "pct": -0.52
+    },
+    {
+      "name": "출판",
+      "change_value": "-0.53%",
+      "pct": -0.53
+    },
+    {
+      "name": "전기제품",
+      "change_value": "-0.63%",
+      "pct": -0.63
     },
     {
       "name": "기타금융",
-      "change_value": "-0.68%",
-      "pct": -0.68
+      "change_value": "-0.73%",
+      "pct": -0.73
     },
     {
-      "name": "IT서비스",
+      "name": "레저용장비와제품",
       "change_value": "-0.76%",
       "pct": -0.76
     },
     {
+      "name": "IT서비스",
+      "change_value": "-0.78%",
+      "pct": -0.78
+    },
+    {
       "name": "컴퓨터와주변기기",
-      "change_value": "-0.79%",
-      "pct": -0.79
+      "change_value": "-1.06%",
+      "pct": -1.06
     },
     {
       "name": "전문소매",
-      "change_value": "-1.29%",
-      "pct": -1.29
+      "change_value": "-1.64%",
+      "pct": -1.64
     },
     {
       "name": "문구류",
@@ -1341,8 +1341,8 @@
     },
     {
       "name": "건강관리기술",
-      "change_value": "-4.64%",
-      "pct": -4.64
+      "change_value": "-4.49%",
+      "pct": -4.49
     }
   ],
   "ipo_calendar": [
