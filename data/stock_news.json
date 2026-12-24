@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-24 15:46:11",
+  "updated_at": "2026-12-24 16:01:16",
   "indices": [
     {
       "name": "코스피",
       "value": "5,246.43",
       "change_percent": "▲0.44%",
       "direction": "up",
-      "as_of": "2026-12-24 15:45:00"
+      "as_of": "2026-12-24 16:00:00"
     },
     {
       "name": "코스닥",
       "value": "737.23",
       "change_percent": "▼0.45%",
       "direction": "down",
-      "as_of": "2026-12-24 15:46:00"
+      "as_of": "2026-12-24 16:00:00"
     },
     {
       "name": "코스피200",
       "value": "803.61",
       "change_percent": "▲0.63%",
       "direction": "up",
-      "as_of": "2026-12-24 15:45:00"
+      "as_of": "2026-12-24 16:00:00"
     },
     {
       "name": "다우존스",
@@ -66,24 +66,24 @@
     },
     {
       "name": "원/달러 환율",
-      "value": "1,336.20",
-      "change_percent": "▼0.17%",
+      "value": "1,337.10",
+      "change_percent": "▼0.10%",
       "direction": "down",
-      "as_of": "2026-12-24 15:41:43"
+      "as_of": "2026-12-24 15:59:53"
     },
     {
       "name": "원/엔 환율(100엔)",
-      "value": "825.43",
-      "change_percent": "▼0.23%",
+      "value": "825.98",
+      "change_percent": "▼0.17%",
       "direction": "down",
-      "as_of": "2026-12-24 15:41:43"
+      "as_of": "2026-12-24 15:59:53"
     },
     {
       "name": "원/유로 환율",
-      "value": "1,427.86",
-      "change_percent": "▼0.06%",
-      "direction": "down",
-      "as_of": "2026-12-24 15:41:43"
+      "value": "1,428.76",
+      "change_percent": "▲0.01%",
+      "direction": "up",
+      "as_of": "2026-12-24 15:59:53"
     },
     {
       "name": "USD/JPY",
@@ -101,31 +101,31 @@
     },
     {
       "name": "국고채(3년)",
-      "value": "3.4540",
-      "change_percent": "▼0.35%",
+      "value": "3.4560",
+      "change_percent": "▼0.29%",
       "direction": "down",
-      "as_of": "2026-12-24 15:45:57"
+      "as_of": "2026-12-24 15:49:53"
     },
     {
       "name": "국고채(10년)",
-      "value": "3.6450",
-      "change_percent": "▲0.16%",
+      "value": "3.6440",
+      "change_percent": "▲0.14%",
       "direction": "up",
-      "as_of": "2026-12-24 15:45:32"
+      "as_of": "2026-12-24 15:49:41"
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "64,587,000",
-      "change_percent": "▲1.57%",
+      "value": "64,369,000",
+      "change_percent": "▲1.23%",
       "direction": "up",
-      "as_of": "2026-12-24 15:46:09"
+      "as_of": "2026-12-24 16:01:13"
     },
     {
       "name": "이더리움(원/코인)",
-      "value": "2,090,000",
-      "change_percent": "▲1.46%",
+      "value": "2,083,000",
+      "change_percent": "▲1.12%",
       "direction": "up",
-      "as_of": "2026-12-24 15:46:10"
+      "as_of": "2026-12-24 16:01:11"
     }
   ],
   "news_categories": [
@@ -133,8 +133,104 @@
       "category": "시황·전망",
       "items": [
         {
-          "press_name": "서울경제",
+          "press_name": "이데일리",
           "rank": 1,
+          "title": "제논, 코스닥 데뷔 첫날 185%↑…올해 IPO 마감",
+          "link": "https://n.news.naver.com/mnews/article/018/0006430696?sid=101258401",
+          "upload_time": "20261224155417",
+          "published_at": "2026-12-24T15:54:17+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 2,
+          "title": "[특징주] 방산주, 장중 강세보이다 상승분 반납 마감(종합)",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519616?sid=101258401",
+          "upload_time": "20261224155143",
+          "published_at": "2026-12-24T15:51:43+09:00"
+        },
+        {
+          "press_name": "머니투데이",
+          "rank": 3,
+          "title": "코스피, 기관 1.5조 순매수 전환에 상승 지켜…코스닥은 하락 반전",
+          "link": "https://n.news.naver.com/mnews/article/008/0005460061?sid=101258401",
+          "upload_time": "20261224155124",
+          "published_at": "2026-12-24T15:51:24+09:00"
+        },
+        {
+          "press_name": "아시아경제",
+          "rank": 4,
+          "title": "코스피, 강보합으로 마감…코스닥은 하락 전환",
+          "link": "https://n.news.naver.com/mnews/article/277/0005860863?sid=101258401",
+          "upload_time": "20261224155040",
+          "published_at": "2026-12-24T15:50:40+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 5,
+          "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519611?sid=101258401",
+          "upload_time": "20261224154826",
+          "published_at": "2026-12-24T15:48:26+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 6,
+          "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519610?sid=101258401",
+          "upload_time": "20261224154819",
+          "published_at": "2026-12-24T15:48:19+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 7,
+          "title": "코스피 0.4% 상승 마감",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519609?sid=101258401",
+          "upload_time": "20261224154811",
+          "published_at": "2026-12-24T15:48:11+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 8,
+          "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519608?sid=101258401",
+          "upload_time": "20261224154804",
+          "published_at": "2026-12-24T15:48:04+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 9,
+          "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519607?sid=101258401",
+          "upload_time": "20261224154756",
+          "published_at": "2026-12-24T15:47:56+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 10,
+          "title": "코스피 0.4% 상승 마감",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519605?sid=101258401",
+          "upload_time": "20261224154741",
+          "published_at": "2026-12-24T15:47:41+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 11,
+          "title": "코스피 0.4% 상승 마감",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519603?sid=101258401",
+          "upload_time": "20261224154733",
+          "published_at": "2026-12-24T15:47:33+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 12,
+          "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519594?sid=101258401",
+          "upload_time": "20261224154542",
+          "published_at": "2026-12-24T15:45:42+09:00"
+        },
+        {
+          "press_name": "서울경제",
+          "rank": 13,
           "title": "LIG D&A, ‘사업 정지’ 때린 방사청과 이달만 9000억 공급 계약",
           "link": "https://n.news.naver.com/mnews/article/011/0004696360?sid=101258401",
           "upload_time": "20261224154510",
@@ -142,7 +238,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 2,
+          "rank": 14,
           "title": "크리스마스 이브에도 돌아오지 않은 외국인…코스피 강보합 [fn마감시황]",
           "link": "https://n.news.naver.com/mnews/article/014/0005624409?sid=101258401",
           "upload_time": "20261224154412",
@@ -150,107 +246,11 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 3,
+          "rank": 15,
           "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
           "link": "https://n.news.naver.com/mnews/article/015/0005369480?sid=101258401",
           "upload_time": "20261224154312",
           "published_at": "2026-12-24T15:43:12+09:00"
-        },
-        {
-          "press_name": "뉴스1",
-          "rank": 4,
-          "title": "코스피, 0.44% 상승한 5246.43 마감…코스닥 0.45%↓(2보)",
-          "link": "https://n.news.naver.com/mnews/article/421/0009364273?sid=101258401",
-          "upload_time": "20261224153629",
-          "published_at": "2026-12-24T15:36:29+09:00"
-        },
-        {
-          "press_name": "서울경제",
-          "rank": 5,
-          "title": "[코스피] 22.99포인트(0.44%) 오른 5246.43 마감",
-          "link": "https://n.news.naver.com/mnews/article/011/0004696357?sid=101258401",
-          "upload_time": "20261224153608",
-          "published_at": "2026-12-24T15:36:08+09:00"
-        },
-        {
-          "press_name": "서울경제",
-          "rank": 6,
-          "title": "[코스닥] 3.30포인트(0.45%) 내린 737.23 마감",
-          "link": "https://n.news.naver.com/mnews/article/011/0004696356?sid=101258401",
-          "upload_time": "20261224153606",
-          "published_at": "2026-12-24T15:36:06+09:00"
-        },
-        {
-          "press_name": "연합뉴스",
-          "rank": 7,
-          "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락",
-          "link": "https://n.news.naver.com/mnews/article/001/0016519572?sid=101258401",
-          "upload_time": "20261224153537",
-          "published_at": "2026-12-24T15:35:37+09:00"
-        },
-        {
-          "press_name": "머니투데이",
-          "rank": 8,
-          "title": "[스팟] 코스닥, 3.30포인트(0.45%) 내린 737.23 마감",
-          "link": "https://n.news.naver.com/mnews/article/008/0005460051?sid=101258401",
-          "upload_time": "20261224153514",
-          "published_at": "2026-12-24T15:35:14+09:00"
-        },
-        {
-          "press_name": "연합뉴스TV",
-          "rank": 9,
-          "title": "코스피, 0.44% 오른 5,246.43에 마감…코스닥은 0.45% 하락",
-          "link": "https://n.news.naver.com/mnews/article/422/0000939494?sid=101258401",
-          "upload_time": "20261224153510",
-          "published_at": "2026-12-24T15:35:10+09:00"
-        },
-        {
-          "press_name": "뉴스1",
-          "rank": 10,
-          "title": "[코스닥] 3.30p(0.45%) 내린 737.23 마감",
-          "link": "https://n.news.naver.com/mnews/article/421/0009364269?sid=101258401",
-          "upload_time": "20261224153454",
-          "published_at": "2026-12-24T15:34:54+09:00"
-        },
-        {
-          "press_name": "뉴스1",
-          "rank": 11,
-          "title": "[코스피] 22.99p(0.44%) 오른 5246.43 마감",
-          "link": "https://n.news.naver.com/mnews/article/421/0009364268?sid=101258401",
-          "upload_time": "20261224153444",
-          "published_at": "2026-12-24T15:34:44+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 12,
-          "title": "[속보]산타랠리 기대 무색…코스피 0.44% 올라 5240선",
-          "link": "https://n.news.naver.com/mnews/article/018/0006430685?sid=101258401",
-          "upload_time": "20261224153416",
-          "published_at": "2026-12-24T15:34:16+09:00"
-        },
-        {
-          "press_name": "머니투데이",
-          "rank": 13,
-          "title": "[스팟] 코스피, 22.99포인트(0.44%) 오른 5246.43 마감",
-          "link": "https://n.news.naver.com/mnews/article/008/0005460049?sid=101258401",
-          "upload_time": "20261224153400",
-          "published_at": "2026-12-24T15:34:00+09:00"
-        },
-        {
-          "press_name": "연합뉴스",
-          "rank": 14,
-          "title": "[코스닥] 3.30p(0.45%) 내린 737.23(장종료)",
-          "link": "https://n.news.naver.com/mnews/article/001/0016519566?sid=101258401",
-          "upload_time": "20261224153327",
-          "published_at": "2026-12-24T15:33:27+09:00"
-        },
-        {
-          "press_name": "연합뉴스",
-          "rank": 15,
-          "title": "[코스피] 22.99p(0.44%) 오른 5,246.43(장종료)",
-          "link": "https://n.news.naver.com/mnews/article/001/0016519565?sid=101258401",
-          "upload_time": "20261224153315",
-          "published_at": "2026-12-24T15:33:15+09:00"
         }
       ]
     },
@@ -258,8 +258,24 @@
       "category": "기업·종목분석",
       "items": [
         {
-          "press_name": "서울경제",
+          "press_name": "파이낸셜뉴스",
           "rank": 1,
+          "title": "\"저녁 6시면 닫는다\" 증권가 '웹 셧다운' 확산되는 이유는?",
+          "link": "https://n.news.naver.com/mnews/article/014/0005624414?sid=101258402",
+          "upload_time": "20261224155214",
+          "published_at": "2026-12-24T15:52:14+09:00"
+        },
+        {
+          "press_name": "시대신문",
+          "rank": 2,
+          "title": "현대차·기아 턱밑까지 왔다던 중국차…EU서 이미 40만대 앞서",
+          "link": "https://n.news.naver.com/mnews/article/417/0001169159?sid=101258402",
+          "upload_time": "20261224154914",
+          "published_at": "2026-12-24T15:49:14+09:00"
+        },
+        {
+          "press_name": "서울경제",
+          "rank": 3,
           "title": "기업공시 [12월 24일]",
           "link": "https://n.news.naver.com/mnews/article/011/0004696355?sid=101258402",
           "upload_time": "20261224153312",
@@ -267,7 +283,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 2,
+          "rank": 4,
           "title": "넥스플렉스 인수에 2190억 투입하는 아이텍...자금 조달 어떻게 하나",
           "link": "https://n.news.naver.com/mnews/article/014/0005624392?sid=101258402",
           "upload_time": "20261224152912",
@@ -275,7 +291,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 3,
+          "rank": 5,
           "title": "새해 첫 영업일부터 분배금 받는다…KoAct ETF 지급일 단축",
           "link": "https://n.news.naver.com/mnews/article/014/0005624390?sid=101258402",
           "upload_time": "20261224152810",
@@ -283,7 +299,7 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 4,
+          "rank": 6,
           "title": "이나인페이, 외국인 60만 회원 쇼핑몰로 확장…'톡마켓' 역직구 승부수",
           "link": "https://n.news.naver.com/mnews/article/277/0005860848?sid=101258402",
           "upload_time": "20261224152142",
@@ -291,7 +307,7 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 5,
+          "rank": 7,
           "title": "타임X AI, 부채비율 낮춰 재무구조 개선…\"알츠온 플러스 美 상업화 기대\"",
           "link": "https://n.news.naver.com/mnews/article/277/0005860843?sid=101258402",
           "upload_time": "20261224151851",
@@ -299,7 +315,7 @@
         },
         {
           "press_name": "시대신문",
-          "rank": 6,
+          "rank": 8,
           "title": "신한투자증권 \"엠플러스 방산·로봇·전고체로 수주 확대 전망\"",
           "link": "https://n.news.naver.com/mnews/article/417/0001169154?sid=101258402",
           "upload_time": "20261224151718",
@@ -307,7 +323,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 7,
+          "rank": 9,
           "title": "교보증권, 연 5.94% 수익 추구 월지급식 ELB 공모",
           "link": "https://n.news.naver.com/mnews/article/014/0005624382?sid=101258402",
           "upload_time": "20261224151618",
@@ -315,7 +331,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 8,
+          "rank": 10,
           "title": "한화자산운용, 자립준비청년 금융교육 3년째 이어가",
           "link": "https://n.news.naver.com/mnews/article/014/0005624360?sid=101258402",
           "upload_time": "20261224145311",
@@ -323,7 +339,7 @@
         },
         {
           "press_name": "매일경제",
-          "rank": 9,
+          "rank": 11,
           "title": "“해킹 막고 아이들에 온정”…토스증권, 아동양육시설에 대회 상금 전액 기부",
           "link": "https://n.news.naver.com/mnews/article/009/0005782373?sid=101258402",
           "upload_time": "20261224145211",
@@ -331,7 +347,7 @@
         },
         {
           "press_name": "매일경제",
-          "rank": 10,
+          "rank": 12,
           "title": "에브리봇, 2027년 경영 화두 ‘AI IN MOTION’ 선포…피지컬 AI 사업화 가속",
           "link": "https://n.news.naver.com/mnews/article/009/0005782372?sid=101258402",
           "upload_time": "20261224145208",
@@ -339,7 +355,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 11,
+          "rank": 13,
           "title": "KB·한화·삼성·유진證, 토큰증권 시장 공략 맞손",
           "link": "https://n.news.naver.com/mnews/article/014/0005624357?sid=101258402",
           "upload_time": "20261224145114",
@@ -347,7 +363,7 @@
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 12,
+          "rank": 14,
           "title": "한투운용, ACE ETF 분배금 지급일 하루 앞당긴다",
           "link": "https://n.news.naver.com/mnews/article/014/0005624356?sid=101258402",
           "upload_time": "20261224145112",
@@ -355,27 +371,11 @@
         },
         {
           "press_name": "매일경제",
-          "rank": 13,
+          "rank": 15,
           "title": "“토큰증권 시장 선점하자”…KB·한화·삼성·유진투자증권 손잡았다",
           "link": "https://n.news.naver.com/mnews/article/009/0005782360?sid=101258402",
           "upload_time": "20261224144611",
           "published_at": "2026-12-24T14:46:11+09:00"
-        },
-        {
-          "press_name": "매일경제",
-          "rank": 14,
-          "title": "허그앤멍, ‘2026 지역브랜드 대상’ 성동구 우수애견유치원 선정…얼굴인식 케어 주목",
-          "link": "https://n.news.naver.com/mnews/article/009/0005782345?sid=101258402",
-          "upload_time": "20261224142913",
-          "published_at": "2026-12-24T14:29:13+09:00"
-        },
-        {
-          "press_name": "매일경제",
-          "rank": 15,
-          "title": "샤페론, 경구용 신약 ‘HY310’ 물질특허 日 등록 결정…2042년까지 권리 보호",
-          "link": "https://n.news.naver.com/mnews/article/009/0005782337?sid=101258402",
-          "upload_time": "20261224142508",
-          "published_at": "2026-12-24T14:25:08+09:00"
         }
       ]
     },
@@ -742,8 +742,16 @@
       "category": "환율",
       "items": [
         {
-          "press_name": "서울경제",
+          "press_name": "연합뉴스",
           "rank": 1,
+          "title": "원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519615?sid=101258429",
+          "upload_time": "20261224155138",
+          "published_at": "2026-12-24T15:51:38+09:00"
+        },
+        {
+          "press_name": "서울경제",
+          "rank": 2,
           "title": "프랜차이즈 점포 매출, 한식 3100만원 줄고 치킨 1600만원 늘었다",
           "link": "https://n.news.naver.com/mnews/article/011/0004696340?sid=101258429",
           "upload_time": "20261224145408",
@@ -751,7 +759,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 2,
+          "rank": 3,
           "title": "중소기업 취업 청년 소득세 90% 감면…월세도 최대 17% 공제 [Pick코노미]",
           "link": "https://n.news.naver.com/mnews/article/011/0004696172?sid=101258429",
           "upload_time": "20261224080013",
@@ -759,7 +767,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 3,
+          "rank": 4,
           "title": "전직 금통위원·한은 동우회 \"한은, 금융 중심지에 있어야\"(종합)",
           "link": "https://n.news.naver.com/mnews/article/001/0016517734?sid=101258429",
           "upload_time": "20261223175653",
@@ -767,7 +775,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 4,
+          "rank": 5,
           "title": "국내 증시 반등 vs 글로벌 강달러…환율 1330원대 후반서 줄다리기 [김혜란의 FX]",
           "link": "https://n.news.naver.com/mnews/article/011/0004695968?sid=101258429",
           "upload_time": "20261223161907",
@@ -775,7 +783,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 5,
+          "rank": 6,
           "title": "7600억 의약품 일감 몰아주기… 공정위, 아주대병원 제재 착수",
           "link": "https://n.news.naver.com/mnews/article/011/0004695967?sid=101258429",
           "upload_time": "20261223161813",
@@ -783,7 +791,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 6,
+          "rank": 7,
           "title": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원",
           "link": "https://n.news.naver.com/mnews/article/001/0016517401?sid=101258429",
           "upload_time": "20261223155832",
@@ -791,7 +799,7 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 7,
+          "rank": 8,
           "title": "원·달러 환율, 0.4원 내린 1338.9원 (오후 3시30분)",
           "link": "https://n.news.naver.com/mnews/article/277/0005860324?sid=101258429",
           "upload_time": "20261223153348",
@@ -799,7 +807,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 8,
+          "rank": 9,
           "title": "전직 금통위원 70명 \"한은, 금융·경제 중심지에 있어야\"",
           "link": "https://n.news.naver.com/mnews/article/001/0016517037?sid=101258429",
           "upload_time": "20261223145016",
@@ -807,7 +815,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 9,
+          "rank": 10,
           "title": "‘100만원’ 기다리는 신혼부부들…혼인신고 두 달째 12% 급감",
           "link": "https://n.news.naver.com/mnews/article/011/0004695857?sid=101258429",
           "upload_time": "20261223120120",
@@ -815,7 +823,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 10,
+          "rank": 11,
           "title": "정부, 서민금융 지원 확대에 한은 발권력 활용도 검토",
           "link": "https://n.news.naver.com/mnews/article/001/0016515366?sid=101258429",
           "upload_time": "20261223055000",
@@ -823,7 +831,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 11,
+          "rank": 12,
           "title": "내년 우리 경제 화두는 ‘양극화 완화’...민생 프로젝트 50조 푼다 [Pick코노미]",
           "link": "https://n.news.naver.com/mnews/article/011/0004695669?sid=101258429",
           "upload_time": "20261223053014",
@@ -831,7 +839,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 12,
+          "rank": 13,
           "title": "내년 1인당 GDP 5만달러 보인다…환율 1,388.7원 밑돌면 달성",
           "link": "https://n.news.naver.com/mnews/article/001/0016515360?sid=101258429",
           "upload_time": "20261223051525",
@@ -841,21 +849,21 @@
     }
   ],
   "_debug": [
-    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationName': '미국', 'nationCode': 'USA', 'stockType': 'worldstock', 'name': 'NYMEX'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-24T00:05:00-06:00', 'closePrice': '80.60', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'OPEN', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.22.', 'value': '84.34'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.22.', 'value': '81.79'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.22.', 'value': '85.08'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.22.', 'value': '81.18'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.02.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
+    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationCode': 'USA', 'stockType': 'worldstock', 'nationName': '미국', 'name': 'NYMEX'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-24T00:05:00-06:00', 'closePrice': '80.60', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'OPEN', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.22.', 'value': '84.34'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.22.', 'value': '81.79'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.22.', 'value': '85.08'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.22.', 'value': '81.18'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'month': '27.02.', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
   ],
   "ai_commentary": null,
   "top_gainers": [
     {
       "name": "비에이치",
-      "price": "19,900",
-      "change_percent": "+22.76%",
-      "pct": 22.76
+      "price": "19,860",
+      "change_percent": "+22.52%",
+      "pct": 22.52
     },
     {
       "name": "진흥기업",
-      "price": "6,420",
-      "change_percent": "+22.29%",
-      "pct": 22.29
+      "price": "6,600",
+      "change_percent": "+25.71%",
+      "pct": 25.71
     },
     {
       "name": "씨아이테크",
@@ -871,9 +879,9 @@
     },
     {
       "name": "신풍",
-      "price": "1,299",
-      "change_percent": "+11.98%",
-      "pct": 11.98
+      "price": "1,330",
+      "change_percent": "+14.66%",
+      "pct": 14.66
     }
   ],
   "top_losers": [
@@ -891,9 +899,9 @@
     },
     {
       "name": "삼화전자",
-      "price": "1,873",
-      "change_percent": "-13.49%",
-      "pct": 13.49
+      "price": "1,817",
+      "change_percent": "-16.07%",
+      "pct": 16.07
     },
     {
       "name": "한투 인버스2X플래티넘선물 ETN",
@@ -903,9 +911,9 @@
     },
     {
       "name": "LS에코에너지",
-      "price": "45,000",
-      "change_percent": "-12.45%",
-      "pct": 12.45
+      "price": "44,650",
+      "change_percent": "-13.13%",
+      "pct": 13.13
     }
   ],
   "sector_performance": [
