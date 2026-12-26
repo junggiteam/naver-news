@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 12:01:19",
+  "updated_at": "2026-12-26 12:31:10",
   "indices": [
     {
       "name": "코스피",
@@ -115,17 +115,17 @@
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "66,872,000",
-      "change_percent": "▼0.57%",
+      "value": "66,734,000",
+      "change_percent": "▼0.77%",
       "direction": "down",
-      "as_of": "2026-12-26 12:01:14"
+      "as_of": "2026-12-26 12:31:05"
     },
     {
       "name": "이더리움(원/코인)",
-      "value": "2,121,000",
-      "change_percent": "▼1.03%",
+      "value": "2,122,000",
+      "change_percent": "▼0.98%",
       "direction": "down",
-      "as_of": "2026-12-26 12:01:13"
+      "as_of": "2026-12-26 12:31:00"
     }
   ],
   "news_categories": [
@@ -268,7 +268,7 @@
         {
           "press_name": "한국경제",
           "rank": 2,
-          "title": "삼성전자 주주에 돌려줄 돈 최대 75조라는데…개미들 '두근' [분석+]",
+          "title": "삼성전자가 주주에 돌려줄 돈 얼마길래…개미들 '두근두근' [분석+]",
           "link": "https://n.news.naver.com/mnews/article/015/0005369955?sid=101258402",
           "upload_time": "20261226113415",
           "published_at": "2026-12-26T11:34:15+09:00"
@@ -721,7 +721,7 @@
     }
   ],
   "_debug": [
-    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'stockType': 'worldstock', 'nationName': '미국', 'nationCode': 'USA', 'name': 'NYMEX'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-24T16:00:00-06:00', 'closePrice': '80.93', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'CLOSE', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.24.', 'value': '80.93'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.24.', 'value': '81.18'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.24.', 'value': '81.43'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.24.', 'value': '80.24'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.02.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
+    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'stockType': 'worldstock', 'nationCode': 'USA', 'nationName': '미국', 'name': 'NYMEX'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-24T16:00:00-06:00', 'closePrice': '80.93', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'CLOSE', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.24.', 'value': '80.93'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.24.', 'value': '81.18'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.24.', 'value': '81.43'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.24.', 'value': '80.24'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.02.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
   ],
   "ai_commentary": null,
   "top_gainers": [
