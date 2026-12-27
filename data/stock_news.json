@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 23:31:08",
+  "updated_at": "2026-12-28 00:01:10",
   "indices": [
     {
       "name": "코스피",
@@ -115,17 +115,17 @@
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "67,144,000",
-      "change_percent": "▲0.85%",
+      "value": "67,186,000",
+      "change_percent": "▲0.92%",
       "direction": "up",
-      "as_of": "2026-12-27 23:31:04"
+      "as_of": "2026-12-28 00:01:09"
     },
     {
       "name": "이더리움(원/코인)",
-      "value": "2,151,000",
-      "change_percent": "▲0.89%",
+      "value": "2,149,000",
+      "change_percent": "▲0.80%",
       "direction": "up",
-      "as_of": "2026-12-27 23:31:04"
+      "as_of": "2026-12-28 00:01:07"
     }
   ],
   "news_categories": [
@@ -493,14 +493,6 @@
           "link": "https://n.news.naver.com/mnews/article/001/0016521279?sid=101258403",
           "upload_time": "20261227070205",
           "published_at": "2026-12-27T07:02:05+09:00"
-        },
-        {
-          "press_name": "한국경제",
-          "rank": 15,
-          "title": "한물간 줄 알았는데…일주일 만에 82% 폭등한 기업의 반전",
-          "link": "https://n.news.naver.com/mnews/article/015/0005369981?sid=101258403",
-          "upload_time": "20261226162312",
-          "published_at": "2026-12-26T16:23:12+09:00"
         }
       ]
     },
@@ -514,22 +506,6 @@
           "link": "https://n.news.naver.com/mnews/article/001/0016521282?sid=101258404",
           "upload_time": "20261227070210",
           "published_at": "2026-12-27T07:02:10+09:00"
-        },
-        {
-          "press_name": "아시아경제",
-          "rank": 2,
-          "title": "\"美 디벨로퍼들 오겠다고 줄 서\"…韓 인프라 공기업, 미국에 첫 거점",
-          "link": "https://n.news.naver.com/mnews/article/277/0005860974?sid=101258404",
-          "upload_time": "20261225063000",
-          "published_at": "2026-12-25T06:30:00+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 3,
-          "title": "주담대 금리, 14년 8개월 만에 5%대 진입할까[한은 미리보기]",
-          "link": "https://n.news.naver.com/mnews/article/018/0006430838?sid=101258404",
-          "upload_time": "20261225060221",
-          "published_at": "2026-12-25T06:02:21+09:00"
         }
       ]
     },
@@ -543,14 +519,6 @@
           "link": "https://n.news.naver.com/mnews/article/018/0006431105?sid=101258406",
           "upload_time": "20261227081708",
           "published_at": "2026-12-27T08:17:08+09:00"
-        },
-        {
-          "press_name": "연합뉴스",
-          "rank": 2,
-          "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
-          "link": "https://n.news.naver.com/mnews/article/001/0016520770?sid=101258406",
-          "upload_time": "20261226090001",
-          "published_at": "2026-12-26T09:00:01+09:00"
         }
       ]
     },
@@ -596,28 +564,12 @@
           "link": "https://n.news.naver.com/mnews/article/001/0016521595?sid=101258429",
           "upload_time": "20261227120001",
           "published_at": "2026-12-27T12:00:01+09:00"
-        },
-        {
-          "press_name": "서울경제",
-          "rank": 6,
-          "title": "“이름 공개될라”…고액체납자 421명, 세금 3057억 냈다",
-          "link": "https://n.news.naver.com/mnews/article/011/0004696654?sid=101258429",
-          "upload_time": "20261226091106",
-          "published_at": "2026-12-26T09:11:06+09:00"
-        },
-        {
-          "press_name": "서울경제",
-          "rank": 7,
-          "title": "산지서 300원 깎인 마늘, 소비자는 2100원 비싸게 산 이유는",
-          "link": "https://n.news.naver.com/mnews/article/011/0004696642?sid=101258429",
-          "upload_time": "20261226080027",
-          "published_at": "2026-12-26T08:00:27+09:00"
         }
       ]
     }
   ],
   "_debug": [
-    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'name': 'NYMEX', 'stockType': 'worldstock', 'nationName': '미국', 'nationCode': 'USA'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-24T16:00:00-06:00', 'closePrice': '80.93', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'CLOSE', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.24.', 'value': '80.93'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.24.', 'value': '81.18'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.24.', 'value': '81.43'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.24.', 'value': '80.24'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.02.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
+    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationName': '미국', 'stockType': 'worldstock', 'name': 'NYMEX', 'nationCode': 'USA'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-24T16:00:00-06:00', 'closePrice': '80.93', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'CLOSE', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.24.', 'value': '80.93'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.24.', 'value': '81.18'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.24.', 'value': '81.43'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.24.', 'value': '80.24'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'month': '27.02.', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
   ],
   "ai_commentary": null,
   "top_gainers": [
