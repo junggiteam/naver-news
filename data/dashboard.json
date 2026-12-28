@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28 13:01:26",
+  "updated_at": "2026-12-28 13:31:20",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": -1.02,
-    "kosdaq_change": 0.66,
-    "kospi_value": 5193.17,
-    "kosdaq_value": 742.09
+    "kospi_change": -1.45,
+    "kosdaq_change": 0.23,
+    "kospi_value": 5170.13,
+    "kosdaq_value": 738.92
   },
   "heroes": {
     "종합": {
@@ -81,13 +81,22 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "오늘이엔엠",
+      "corp_code": "00623184",
+      "report_nm": "주요사항보고서(무상증자결정)",
+      "rcept_dt": "20261228",
+      "rcept_no": "20261228000206",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000206",
+      "ai_explanation": "기존 주주들에게 대가 없이 주식을 나누어 주어 자본금을 늘리는 공시입니다."
+    },
+    {
       "corp_name": "발안남양도로",
       "corp_code": "01883242",
       "report_nm": "유상증자결정",
       "rcept_dt": "20261228",
       "rcept_no": "20261228000022",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000022",
-      "ai_explanation": "회사가 운영자금이나 채무상환 등을 위해 주주 등을 대상으로 신주를 발행해 자본을 늘리는 결정입니다."
+      "ai_explanation": "회사가 자금을 조달하기 위해 주주 등으로부터 돈을 받고 신주를 발행하는 공시입니다."
     },
     {
       "corp_name": "발안남양도로",
@@ -96,7 +105,7 @@
       "rcept_dt": "20261228",
       "rcept_no": "20261228000019",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000019",
-      "ai_explanation": "회사가 운영자금이나 채무상환 등을 위해 주주 등을 대상으로 신주를 발행해 자본을 늘리는 결정입니다."
+      "ai_explanation": "회사가 자금을 조달하기 위해 주주 등으로부터 돈을 받고 신주를 발행하는 공시입니다."
     }
   ],
   "macro_indicators": [
@@ -2898,27 +2907,27 @@
     },
     {
       "name": "유니온",
-      "price": "3,540",
-      "change_percent": "+25.75%",
-      "pct": 25.75
-    },
-    {
-      "name": "오리엔트바이오",
-      "price": "1,587",
-      "change_percent": "+22.36%",
-      "pct": 22.36
+      "price": "3,520",
+      "change_percent": "+25.04%",
+      "pct": 25.04
     },
     {
       "name": "LS에코에너지",
-      "price": "53,600",
-      "change_percent": "+19.11%",
-      "pct": 19.11
+      "price": "54,900",
+      "change_percent": "+22.00%",
+      "pct": 22.0
     },
     {
-      "name": "삼화전자",
-      "price": "2,170",
-      "change_percent": "+15.86%",
-      "pct": 15.86
+      "name": "오리엔트바이오",
+      "price": "1,548",
+      "change_percent": "+19.35%",
+      "pct": 19.35
+    },
+    {
+      "name": "신한 인버스2X 천연가스 선물 ETN B",
+      "price": "15,840",
+      "change_percent": "+15.03%",
+      "pct": 15.03
     }
   ],
   "top_losers": [
@@ -2930,116 +2939,116 @@
     },
     {
       "name": "KB 솔랙티브 레버리지 천연가스 선물 ETN",
-      "price": "11,400",
-      "change_percent": "-13.54%",
-      "pct": 13.54
+      "price": "11,420",
+      "change_percent": "-13.39%",
+      "pct": 13.39
     },
     {
       "name": "신한 블룸버그 2X 천연가스 선물 ETN B",
-      "price": "11,385",
-      "change_percent": "-12.39%",
-      "pct": 12.39
-    },
-    {
-      "name": "메리츠 레버리지 천연가스 선물 ETN(H)",
-      "price": "6,660",
-      "change_percent": "-12.25%",
-      "pct": 12.25
+      "price": "11,365",
+      "change_percent": "-12.54%",
+      "pct": 12.54
     },
     {
       "name": "하나 레버리지 천연가스 선물 ETN(H)",
-      "price": "6,640",
-      "change_percent": "-12.11%",
-      "pct": 12.11
+      "price": "6,610",
+      "change_percent": "-12.51%",
+      "pct": 12.51
+    },
+    {
+      "name": "N2 레버리지 천연가스 선물 ETN",
+      "price": "6,995",
+      "change_percent": "-12.12%",
+      "pct": 12.12
     }
   ],
   "sector_performance": [
     {
       "name": "생명과학도구및서비스",
-      "change_value": "+9.23%",
-      "pct": 9.23
+      "change_value": "+8.88%",
+      "pct": 8.88
     },
     {
       "name": "건강관리기술",
-      "change_value": "+8.23%",
-      "pct": 8.23
-    },
-    {
-      "name": "소프트웨어",
-      "change_value": "+4.24%",
-      "pct": 4.24
+      "change_value": "+8.53%",
+      "pct": 8.53
     },
     {
       "name": "제약",
-      "change_value": "+3.80%",
-      "pct": 3.8
+      "change_value": "+3.42%",
+      "pct": 3.42
+    },
+    {
+      "name": "소프트웨어",
+      "change_value": "+2.44%",
+      "pct": 2.44
     },
     {
       "name": "건강관리업체및서비스",
-      "change_value": "+2.03%",
-      "pct": 2.03
+      "change_value": "+1.61%",
+      "pct": 1.61
     }
   ],
   "sector_heatmap": [
     {
       "name": "생명과학도구및서비스",
-      "change_value": "+9.23%",
-      "pct": 9.23
+      "change_value": "+8.88%",
+      "pct": 8.88
     },
     {
       "name": "건강관리기술",
-      "change_value": "+8.23%",
-      "pct": 8.23
-    },
-    {
-      "name": "소프트웨어",
-      "change_value": "+4.24%",
-      "pct": 4.24
+      "change_value": "+8.53%",
+      "pct": 8.53
     },
     {
       "name": "제약",
-      "change_value": "+3.80%",
-      "pct": 3.8
+      "change_value": "+3.42%",
+      "pct": 3.42
+    },
+    {
+      "name": "소프트웨어",
+      "change_value": "+2.44%",
+      "pct": 2.44
     },
     {
       "name": "건강관리업체및서비스",
-      "change_value": "+2.03%",
-      "pct": 2.03
+      "change_value": "+1.61%",
+      "pct": 1.61
     },
     {
-      "name": "창업투자",
-      "change_value": "+1.96%",
-      "pct": 1.96
+      "name": "화학",
+      "change_value": "+1.28%",
+      "pct": 1.28
+    },
+    {
+      "name": "석유와가스",
+      "change_value": "-2.38%",
+      "pct": -2.38
     },
     {
       "name": "건설",
-      "change_value": "-1.98%",
-      "pct": -1.98
-    },
-    {
-      "name": "무선통신서비스",
-      "change_value": "-1.98%",
-      "pct": -1.98
+      "change_value": "-2.48%",
+      "pct": -2.48
     },
     {
       "name": "전자제품",
-      "change_value": "-2.47%",
-      "pct": -2.47
+      "change_value": "-3.11%",
+      "pct": -3.11
     },
     {
       "name": "자동차",
-      "change_value": "-3.22%",
-      "pct": -3.22
+      "change_value": "-3.30%",
+      "pct": -3.3
     },
     {
       "name": "항공화물운송과물류",
-      "change_value": "-4.25%",
-      "pct": -4.25
+      "change_value": "-4.86%",
+      "pct": -4.86
     },
     {
       "name": "사무용전자제품",
-      "change_value": "-4.77%",
-      "pct": -4.77
+      "change_value": "-5.40%",
+      "pct": -5.4
     }
   ],
   "article_counts": {
