@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28 14:03:05",
+  "updated_at": "2026-12-28 14:31:17",
   "market_mood": {
-    "label": "보합",
-    "emoji": "⚪",
-    "kospi_change": -1.55,
-    "kosdaq_change": 0.03,
-    "kospi_value": 5165.13,
-    "kosdaq_value": 737.43
+    "label": "하락",
+    "emoji": "🟠",
+    "kospi_change": -2.01,
+    "kosdaq_change": -0.3,
+    "kospi_value": 5141.06,
+    "kosdaq_value": 735.0
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "미국 반도체 관련 수출 규제 등 정책적 불확실성이 커지며 외국인 투자자의 매도세가 이어져 코스피가 하락했다. 반면 코스닥은 바이오 업종의 강세에 힘입어 소폭 상승하며 장을 마감했다."
+      "text": "미국 반도체법에 따른 수출 규제 우려가 확산하며 반도체 관련주를 중심으로 투자 심리가 위축되어 코스피가 하락했다. 외국인의 매도세가 지수 하락을 이끌었으나 코스닥은 바이오 업종의 반등에 힘입어 상대적으로 낙폭이 제한되었다."
     }
   ],
   "daily_term": {
@@ -85,13 +85,22 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "삼목에스폼",
+      "corp_code": "00125646",
+      "report_nm": "주요사항보고서(자기주식처분결정)",
+      "rcept_dt": "20261228",
+      "rcept_no": "20261228000238",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000238",
+      "ai_explanation": "회사가 보유하고 있던 자사주를 시장에 내다 팔기로 결정했다는 의미입니다."
+    },
+    {
       "corp_name": "케이티에스테이트",
       "corp_code": "00844291",
       "report_nm": "비유동자산취득결정",
       "rcept_dt": "20261228",
       "rcept_no": "20261228000215",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000215",
-      "ai_explanation": "회사 운영을 위해 건물이나 토지 등 장기간 보유할 자산을 사겠다는 결정입니다."
+      "ai_explanation": "건물, 설비 등 규모가 큰 자산이나 부동산을 사들이기로 결정했다는 의미입니다."
     },
     {
       "corp_name": "오늘이엔엠",
@@ -100,7 +109,7 @@
       "rcept_dt": "20261228",
       "rcept_no": "20261228000206",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000206",
-      "ai_explanation": "회사가 주주들에게 공짜로 주식을 나눠주어 주식 수를 늘리겠다는 결정입니다."
+      "ai_explanation": "주주들에게 주식을 공짜로 나누어 주어 자본금을 늘리기로 결정했다는 의미입니다."
     },
     {
       "corp_name": "발안남양도로",
@@ -109,7 +118,7 @@
       "rcept_dt": "20261228",
       "rcept_no": "20261228000022",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000022",
-      "ai_explanation": "회사가 신주를 발행하여 자금을 조달하겠다는 결정입니다."
+      "ai_explanation": "회사가 신주를 발행하여 주주 등으로부터 자금을 조달하기로 결정했다는 의미입니다."
     },
     {
       "corp_name": "발안남양도로",
@@ -118,7 +127,7 @@
       "rcept_dt": "20261228",
       "rcept_no": "20261228000019",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000019",
-      "ai_explanation": "회사가 신주를 발행하여 자금을 조달하겠다는 결정입니다."
+      "ai_explanation": "회사가 신주를 발행하여 주주 등으로부터 자금을 조달하기로 결정했다는 의미입니다."
     }
   ],
   "macro_indicators": [
@@ -2920,155 +2929,155 @@
     },
     {
       "name": "유니온",
-      "price": "3,510",
-      "change_percent": "+24.69%",
-      "pct": 24.69
+      "price": "3,495",
+      "change_percent": "+24.16%",
+      "pct": 24.16
     },
     {
       "name": "현대비앤지스틸",
-      "price": "14,920",
-      "change_percent": "+23.51%",
-      "pct": 23.51
+      "price": "14,800",
+      "change_percent": "+22.52%",
+      "pct": 22.52
     },
     {
       "name": "LS에코에너지",
-      "price": "54,700",
-      "change_percent": "+21.56%",
-      "pct": 21.56
+      "price": "55,200",
+      "change_percent": "+22.67%",
+      "pct": 22.67
     },
     {
       "name": "오리엔트바이오",
-      "price": "1,538",
-      "change_percent": "+18.58%",
-      "pct": 18.58
+      "price": "1,501",
+      "change_percent": "+15.73%",
+      "pct": 15.73
     }
   ],
   "top_losers": [
     {
       "name": "범양건영",
-      "price": "81",
-      "change_percent": "-95.81%",
-      "pct": 95.81
+      "price": "78",
+      "change_percent": "-95.97%",
+      "pct": 95.97
     },
     {
       "name": "KB 솔랙티브 레버리지 천연가스 선물 ETN",
-      "price": "11,450",
-      "change_percent": "-13.16%",
-      "pct": 13.16
+      "price": "11,380",
+      "change_percent": "-13.69%",
+      "pct": 13.69
     },
     {
       "name": "신한 블룸버그 2X 천연가스 선물 ETN B",
-      "price": "11,415",
-      "change_percent": "-12.16%",
-      "pct": 12.16
+      "price": "11,365",
+      "change_percent": "-12.54%",
+      "pct": 12.54
     },
     {
-      "name": "N2 레버리지 천연가스 선물 ETN",
-      "price": "6,995",
-      "change_percent": "-12.12%",
-      "pct": 12.12
+      "name": "메리츠 레버리지 천연가스 선물 ETN(H)",
+      "price": "6,645",
+      "change_percent": "-12.45%",
+      "pct": 12.45
     },
     {
       "name": "하나 레버리지 천연가스 선물 ETN(H)",
-      "price": "6,660",
-      "change_percent": "-11.85%",
-      "pct": 11.85
+      "price": "6,635",
+      "change_percent": "-12.18%",
+      "pct": 12.18
     }
   ],
   "sector_performance": [
     {
-      "name": "건강관리기술",
-      "change_value": "+8.45%",
-      "pct": 8.45
+      "name": "생명과학도구및서비스",
+      "change_value": "+7.00%",
+      "pct": 7.0
     },
     {
-      "name": "생명과학도구및서비스",
-      "change_value": "+7.61%",
-      "pct": 7.61
+      "name": "건강관리기술",
+      "change_value": "+7.00%",
+      "pct": 7.0
     },
     {
       "name": "소프트웨어",
-      "change_value": "+3.40%",
-      "pct": 3.4
+      "change_value": "+3.95%",
+      "pct": 3.95
     },
     {
       "name": "제약",
-      "change_value": "+3.25%",
-      "pct": 3.25
+      "change_value": "+3.19%",
+      "pct": 3.19
     },
     {
       "name": "건강관리업체및서비스",
-      "change_value": "+1.48%",
-      "pct": 1.48
+      "change_value": "+1.31%",
+      "pct": 1.31
     }
   ],
   "sector_heatmap": [
     {
-      "name": "건강관리기술",
-      "change_value": "+8.45%",
-      "pct": 8.45
+      "name": "생명과학도구및서비스",
+      "change_value": "+7.00%",
+      "pct": 7.0
     },
     {
-      "name": "생명과학도구및서비스",
-      "change_value": "+7.61%",
-      "pct": 7.61
+      "name": "건강관리기술",
+      "change_value": "+7.00%",
+      "pct": 7.0
     },
     {
       "name": "소프트웨어",
-      "change_value": "+3.40%",
-      "pct": 3.4
+      "change_value": "+3.95%",
+      "pct": 3.95
     },
     {
       "name": "제약",
-      "change_value": "+3.25%",
-      "pct": 3.25
+      "change_value": "+3.19%",
+      "pct": 3.19
     },
     {
       "name": "건강관리업체및서비스",
-      "change_value": "+1.48%",
-      "pct": 1.48
+      "change_value": "+1.31%",
+      "pct": 1.31
     },
     {
-      "name": "화학",
-      "change_value": "+1.22%",
-      "pct": 1.22
+      "name": "식품과기본식료품소매",
+      "change_value": "+1.02%",
+      "pct": 1.02
     },
     {
       "name": "건설",
-      "change_value": "-2.38%",
-      "pct": -2.38
+      "change_value": "-2.80%",
+      "pct": -2.8
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "-2.40%",
-      "pct": -2.4
-    },
-    {
-      "name": "전자제품",
-      "change_value": "-3.13%",
-      "pct": -3.13
+      "change_value": "-2.92%",
+      "pct": -2.92
     },
     {
       "name": "자동차",
-      "change_value": "-3.34%",
-      "pct": -3.34
+      "change_value": "-3.70%",
+      "pct": -3.7
+    },
+    {
+      "name": "전자제품",
+      "change_value": "-3.89%",
+      "pct": -3.89
     },
     {
       "name": "항공화물운송과물류",
-      "change_value": "-4.51%",
-      "pct": -4.51
+      "change_value": "-4.88%",
+      "pct": -4.88
     },
     {
       "name": "사무용전자제품",
-      "change_value": "-6.04%",
-      "pct": -6.04
+      "change_value": "-7.31%",
+      "pct": -7.31
     }
   ],
   "article_counts": {
     "종합": 391,
     "경제": 30,
     "부동산": 30,
-    "증권": 69
+    "증권": 72
   },
   "article_count_trend": {
     "종합": {
@@ -3090,9 +3099,9 @@
       "surge": false
     },
     "증권": {
-      "today": 69,
+      "today": 72,
       "yesterday": 57,
-      "change_pct": 21.1,
+      "change_pct": 26.3,
       "surge": false
     }
   }
