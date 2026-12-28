@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 03:31:23",
+  "updated_at": "2026-12-29 04:01:15",
   "indices": [
     {
       "name": "코스피",
@@ -24,31 +24,31 @@
     },
     {
       "name": "다우존스",
-      "value": "50,529.61",
-      "change_percent": "▼0.02%",
+      "value": "50,489.45",
+      "change_percent": "▼0.10%",
       "direction": "down",
-      "as_of": "2026-12-28 13:31:14"
+      "as_of": "2026-12-28 14:01:08"
     },
     {
       "name": "나스닥",
-      "value": "25,048.33",
-      "change_percent": "▼0.55%",
+      "value": "25,045.22",
+      "change_percent": "▼0.56%",
       "direction": "down",
-      "as_of": "2026-12-28 13:31:16"
+      "as_of": "2026-12-28 14:01:08"
     },
     {
       "name": "나스닥100",
-      "value": "27,851.35",
-      "change_percent": "▼0.54%",
+      "value": "27,855.81",
+      "change_percent": "▼0.53%",
       "direction": "down",
-      "as_of": "2026-12-28 13:31:17"
+      "as_of": "2026-12-28 14:01:09"
     },
     {
       "name": "S&P500",
-      "value": "7,413.06",
-      "change_percent": "▼0.24%",
+      "value": "7,410.11",
+      "change_percent": "▼0.28%",
       "direction": "down",
-      "as_of": "2026-12-28 13:31:17"
+      "as_of": "2026-12-28 14:01:06"
     },
     {
       "name": "국내금(원/돈)",
@@ -59,31 +59,31 @@
     },
     {
       "name": "휘발유(원/리터)",
-      "value": "1,805.22",
-      "change_percent": "▼0.05%",
+      "value": "1,804.74",
+      "change_percent": "▼0.03%",
       "direction": "down",
-      "as_of": "2026-12-28 20:05:55"
+      "as_of": "2026-12-29 03:05:59"
     },
     {
       "name": "원/달러 환율",
-      "value": "1,339.30",
-      "change_percent": "▼0.05%",
+      "value": "1,338.90",
+      "change_percent": "▼0.08%",
       "direction": "down",
-      "as_of": "2026-12-29 03:29:54"
+      "as_of": "2026-12-29 04:00:43"
     },
     {
       "name": "원/엔 환율(100엔)",
-      "value": "823.17",
-      "change_percent": "▼0.55%",
+      "value": "823.37",
+      "change_percent": "▼0.52%",
       "direction": "down",
-      "as_of": "2026-12-29 03:29:54"
+      "as_of": "2026-12-29 03:59:43"
     },
     {
       "name": "원/유로 환율",
-      "value": "1,428.35",
-      "change_percent": "▼0.38%",
+      "value": "1,428.27",
+      "change_percent": "▼0.39%",
       "direction": "down",
-      "as_of": "2026-12-29 03:30:54"
+      "as_of": "2026-12-29 04:00:43"
     },
     {
       "name": "USD/JPY",
@@ -115,17 +115,17 @@
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "65,523,000",
-      "change_percent": "▼1.27%",
+      "value": "65,485,000",
+      "change_percent": "▼1.33%",
       "direction": "down",
-      "as_of": "2026-12-29 03:31:10"
+      "as_of": "2026-12-29 04:01:00"
     },
     {
       "name": "이더리움(원/코인)",
-      "value": "2,083,000",
-      "change_percent": "▼2.07%",
+      "value": "2,081,000",
+      "change_percent": "▼2.16%",
       "direction": "down",
-      "as_of": "2026-12-29 03:31:14"
+      "as_of": "2026-12-29 04:01:09"
     }
   ],
   "news_categories": [
@@ -849,9 +849,9 @@
     }
   ],
   "_debug": [
-    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'name': 'NYMEX', 'stockType': 'worldstock', 'nationName': '미국', 'nationCode': 'USA'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-28T12:05:00-06:00', 'closePrice': '79.98', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'OPEN', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.24.', 'value': '80.93'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.24.', 'value': '81.18'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.24.', 'value': '81.43'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.24.', 'value': '80.24'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.02.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
+    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationCode': 'USA', 'nationName': '미국', 'stockType': 'worldstock', 'name': 'NYMEX'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-28T12:05:00-06:00', 'closePrice': '79.98', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'OPEN', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.24.', 'value': '80.93'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.24.', 'value': '81.18'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.24.', 'value': '81.43'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.24.', 'value': '80.24'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.02.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
   ],
-  "ai_commentary": "미국과 중국의 반도체 수출 규제와 관련된 지정학적 긴장이 고조되면서 투자 심리가 위축되어 코스피가 하락했다. 반면 외국인 투자자의 자금 이탈과 개인 투자자의 매도세가 이어지는 가운데 코스닥은 소폭 상승하며 마감했다.",
+  "ai_commentary": "미국과 중국 간 반도체 수출 규제 갈등이 고조되면서 투자 심리가 위축되어 코스피가 하락 마감했다. 개인 투자자들의 매도세가 이어지는 가운데 코스닥은 소폭 상승하며 혼조세를 보였다.",
   "top_gainers": [
     {
       "name": "유니온머티리얼",
