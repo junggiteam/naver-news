@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-29 08:01:18",
+  "updated_at": "2026-12-29 08:31:17",
   "indices": [
     {
       "name": "코스피",
       "value": "5,139.09",
       "change_percent": "▲0.00%",
       "direction": "up",
-      "as_of": "2026-12-29 08:01:06"
+      "as_of": "2026-12-29 08:31:09"
     },
     {
       "name": "코스닥",
       "value": "737.70",
       "change_percent": "▲0.00%",
       "direction": "up",
-      "as_of": "2026-12-29 08:01:07"
+      "as_of": "2026-12-29 08:31:09"
     },
     {
       "name": "코스피200",
       "value": "784.95",
       "change_percent": "▲0.00%",
       "direction": "up",
-      "as_of": "2026-12-29 08:01:08"
+      "as_of": "2026-12-29 08:31:10"
     },
     {
       "name": "다우존스",
@@ -53,9 +53,9 @@
     {
       "name": "국내금(원/돈)",
       "value": "584,137.50",
-      "change_percent": "▼1.12%",
-      "direction": "down",
-      "as_of": "2026-12-28 15:19:49"
+      "change_percent": "▲0.00%",
+      "direction": "up",
+      "as_of": "2026-12-29 00:00:00"
     },
     {
       "name": "휘발유(원/리터)",
@@ -66,24 +66,24 @@
     },
     {
       "name": "원/달러 환율",
-      "value": "1,340.00",
-      "change_percent": "▲0.00%",
-      "direction": "up",
-      "as_of": "2026-12-29 06:34:03"
+      "value": "1,339.50",
+      "change_percent": "▼0.04%",
+      "direction": "down",
+      "as_of": "2026-12-29 08:25:22"
     },
     {
       "name": "원/엔 환율(100엔)",
-      "value": "823.45",
-      "change_percent": "▼0.51%",
-      "direction": "down",
-      "as_of": "2026-12-29 06:34:03"
+      "value": "823.60",
+      "change_percent": "▲0.02%",
+      "direction": "up",
+      "as_of": "2026-12-29 08:25:22"
     },
     {
       "name": "원/유로 환율",
-      "value": "1,429.85",
-      "change_percent": "▼0.28%",
+      "value": "1,429.25",
+      "change_percent": "▼0.04%",
       "direction": "down",
-      "as_of": "2026-12-29 06:34:03"
+      "as_of": "2026-12-29 08:25:22"
     },
     {
       "name": "USD/JPY",
@@ -115,17 +115,17 @@
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "65,562,000",
-      "change_percent": "▼1.21%",
+      "value": "66,142,000",
+      "change_percent": "▼0.34%",
       "direction": "down",
-      "as_of": "2026-12-29 08:01:16"
+      "as_of": "2026-12-29 08:31:16"
     },
     {
       "name": "이더리움(원/코인)",
-      "value": "2,099,000",
-      "change_percent": "▼1.32%",
+      "value": "2,122,000",
+      "change_percent": "▼0.24%",
       "direction": "down",
-      "as_of": "2026-12-29 08:01:09"
+      "as_of": "2026-12-29 08:31:15"
     }
   ],
   "news_categories": [
@@ -133,8 +133,88 @@
       "category": "시황·전망",
       "items": [
         {
-          "press_name": "이데일리",
+          "press_name": "서울경제",
           "rank": 1,
+          "title": "美 쿠바 공습에도 반발 매수세…삼전·하닉·희토류주 상승 [마켓시그널]",
+          "link": "https://n.news.naver.com/mnews/article/011/0004697406?sid=101258401",
+          "upload_time": "20261229082914",
+          "published_at": "2026-12-29T08:29:14+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 2,
+          "title": "NH증권 \"이마트, 홈플러스 반사수혜…내년 영업익 93% 증가 전망\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016524588?sid=101258401",
+          "upload_time": "20261229082816",
+          "published_at": "2026-12-29T08:28:16+09:00"
+        },
+        {
+          "press_name": "파이낸셜뉴스",
+          "rank": 3,
+          "title": "반도체 지수 회복에...SK하이닉스 프리마켓서 2% 가량 상승",
+          "link": "https://n.news.naver.com/mnews/article/014/0005625754?sid=101258401",
+          "upload_time": "20261229082711",
+          "published_at": "2026-12-29T08:27:11+09:00"
+        },
+        {
+          "press_name": "이데일리",
+          "rank": 4,
+          "title": "11월 기업 직접금융 조달 32조원…전월 대비 4% 감소",
+          "link": "https://n.news.naver.com/mnews/article/018/0006432009?sid=101258401",
+          "upload_time": "20261229082709",
+          "published_at": "2026-12-29T08:27:09+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 5,
+          "title": "현대차증권 \"1월 韓·美 주식, 우량 회사채 선호…장기채 신중\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016524586?sid=101258401",
+          "upload_time": "20261229082118",
+          "published_at": "2026-12-29T08:21:18+09:00"
+        },
+        {
+          "press_name": "뉴스1",
+          "rank": 6,
+          "title": "美 반도체주 반등에 프리마켓서 SK하닉 2%↑…삼성전자 강보합",
+          "link": "https://n.news.naver.com/mnews/article/421/0009369236?sid=101258401",
+          "upload_time": "20261229082012",
+          "published_at": "2026-12-29T08:20:12+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 7,
+          "title": "신한증권, 삼성E&A 목표가↑…\"내년에도 외형 성장 가능\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016524583?sid=101258401",
+          "upload_time": "20261229081830",
+          "published_at": "2026-12-29T08:18:30+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 8,
+          "title": "[마켓뷰] 미중 반도체 전운·쿠바 공습…코스피 부담 키우나",
+          "link": "https://n.news.naver.com/mnews/article/001/0016524576?sid=101258401",
+          "upload_time": "20261229081503",
+          "published_at": "2026-12-29T08:15:03+09:00"
+        },
+        {
+          "press_name": "이데일리",
+          "rank": 9,
+          "title": "기술주 약세·美 쿠바공습에 뉴욕증시 하락[뉴스새벽배송]",
+          "link": "https://n.news.naver.com/mnews/article/018/0006431993?sid=101258401",
+          "upload_time": "20261229080415",
+          "published_at": "2026-12-29T08:04:15+09:00"
+        },
+        {
+          "press_name": "연합뉴스TV",
+          "rank": 10,
+          "title": "[3분증시] 뉴욕증시, 반도체 규제와 쿠바 공습에 하락",
+          "link": "https://n.news.naver.com/mnews/article/422/0000940698?sid=101258401",
+          "upload_time": "20261229080311",
+          "published_at": "2026-12-29T08:03:11+09:00"
+        },
+        {
+          "press_name": "이데일리",
+          "rank": 11,
           "title": "코스피, 배당락에도 반등 전망…“개인 매도 압력 완화”",
           "link": "https://n.news.naver.com/mnews/article/018/0006431990?sid=101258401",
           "upload_time": "20261229075912",
@@ -142,7 +222,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 2,
+          "rank": 12,
           "title": "“코스피 46% 오른다”…목표치 9000→7500 낮췄지만 낙관하는 이유",
           "link": "https://n.news.naver.com/mnews/article/018/0006431983?sid=101258401",
           "upload_time": "20261229075013",
@@ -150,7 +230,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 3,
+          "rank": 13,
           "title": "현대위아, ‘피지컬 AI’ 기술 내재화…스마트 팩토리 시장 공략 속도 [biz-플러스]",
           "link": "https://n.news.naver.com/mnews/article/011/0004697386?sid=101258401",
           "upload_time": "20261229070115",
@@ -158,7 +238,7 @@
         },
         {
           "press_name": "연합뉴스TV",
-          "rank": 4,
+          "rank": 14,
           "title": "[글로벌증시] 뉴욕 증시, 일제히 하락…'쿠바 공습' 영향",
           "link": "https://n.news.naver.com/mnews/article/422/0000940686?sid=101258401",
           "upload_time": "20261229064812",
@@ -166,91 +246,11 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 5,
+          "rank": 15,
           "title": "“스페이스X, 엔비디아 특별 대우 파트너사”…반도체 우선 공급·가격 할인 - [MUST KNOW5]",
           "link": "https://n.news.naver.com/mnews/article/018/0006431969?sid=101258401",
           "upload_time": "20261229064008",
           "published_at": "2026-12-29T06:40:08+09:00"
-        },
-        {
-          "press_name": "서울경제",
-          "rank": 6,
-          "title": "내년 ‘구천피’ 간다더니…모건스탠리 이어 현대차證도 7000대로 [마켓시그널]",
-          "link": "https://n.news.naver.com/mnews/article/011/0004697377?sid=101258401",
-          "upload_time": "20261229063015",
-          "published_at": "2026-12-29T06:30:15+09:00"
-        },
-        {
-          "press_name": "서울경제",
-          "rank": 7,
-          "title": "손목시계가 수면질환 잡고 신발은 낙상 위험 읽어…‘입는 병원’의 탄생",
-          "link": "https://n.news.naver.com/mnews/article/011/0004697374?sid=101258401",
-          "upload_time": "20261229062508",
-          "published_at": "2026-12-29T06:25:08+09:00"
-        },
-        {
-          "press_name": "매일경제",
-          "rank": 8,
-          "title": "올해만 230조 넘게 팔아치운 외국인…‘이 숫자’ 때문에 믿질 못한다",
-          "link": "https://n.news.naver.com/mnews/article/009/0005783881?sid=101258401",
-          "upload_time": "20261229061309",
-          "published_at": "2026-12-29T06:13:09+09:00"
-        },
-        {
-          "press_name": "연합뉴스",
-          "rank": 9,
-          "title": "코스피 7,764 돼야 개미 본전…고점매수에 29조원 손실 추정",
-          "link": "https://n.news.naver.com/mnews/article/001/0016524458?sid=101258401",
-          "upload_time": "20261229060004",
-          "published_at": "2026-12-29T06:00:04+09:00"
-        },
-        {
-          "press_name": "파이낸셜뉴스",
-          "rank": 10,
-          "title": "산타 랠리 기대 꺾였는데…삼전·닉스 새해 반등할까",
-          "link": "https://n.news.naver.com/mnews/article/014/0005625708?sid=101258401",
-          "upload_time": "20261229053012",
-          "published_at": "2026-12-29T05:30:12+09:00"
-        },
-        {
-          "press_name": "파이낸셜뉴스",
-          "rank": 11,
-          "title": "삼전·닉스 한 번 더 떨어진다?……\"오히려 싸게 살 기회\"",
-          "link": "https://n.news.naver.com/mnews/article/014/0005625705?sid=101258401",
-          "upload_time": "20261229044013",
-          "published_at": "2026-12-29T04:40:13+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 12,
-          "title": "주문 100만개 쌓인 로봇 부품주…내년 흑자전환 기대[종목e슈]",
-          "link": "https://n.news.naver.com/mnews/article/018/0006431925?sid=101258401",
-          "upload_time": "20261229000110",
-          "published_at": "2026-12-29T00:01:10+09:00"
-        },
-        {
-          "press_name": "서울경제",
-          "rank": 13,
-          "title": "[투자의 창] 달러 공급 우위, 언제까지 이어질까",
-          "link": "https://n.news.naver.com/mnews/article/011/0004697341?sid=101258401",
-          "upload_time": "20261228234414",
-          "published_at": "2026-12-28T23:44:14+09:00"
-        },
-        {
-          "press_name": "이데일리",
-          "rank": 14,
-          "title": "\"미장 가면 돈 번다?\"…40조 쏟아부은 서학개미가 놓친 함정",
-          "link": "https://n.news.naver.com/mnews/article/018/0006431921?sid=101258401",
-          "upload_time": "20261228223709",
-          "published_at": "2026-12-28T22:37:09+09:00"
-        },
-        {
-          "press_name": "매일경제",
-          "rank": 15,
-          "title": "개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나",
-          "link": "https://n.news.naver.com/mnews/article/009/0005783867?sid=101258401",
-          "upload_time": "20261228220416",
-          "published_at": "2026-12-28T22:04:16+09:00"
         }
       ]
     },
@@ -258,124 +258,124 @@
       "category": "기업·종목분석",
       "items": [
         {
-          "press_name": "이데일리",
+          "press_name": "아시아경제",
           "rank": 1,
-          "title": "카카오게임즈, 3000억 자금 수혈…신작 흥행에 반등 달렸다-대신",
-          "link": "https://n.news.naver.com/mnews/article/018/0006431988?sid=101258402",
-          "upload_time": "20261229075809",
-          "published_at": "2026-12-29T07:58:09+09:00"
+          "title": "하이젠알앤엠, 서보드라이브 국제 기능안전 인증 획득",
+          "link": "https://n.news.naver.com/mnews/article/277/0005861780?sid=101258402",
+          "upload_time": "20261229082912",
+          "published_at": "2026-12-29T08:29:12+09:00"
         },
         {
-          "press_name": "한국경제",
+          "press_name": "연합뉴스",
           "rank": 2,
-          "title": "\"카카오게임즈, 신작 모멘텀 회복 전망\"-대신",
-          "link": "https://n.news.naver.com/mnews/article/015/0005370743?sid=101258402",
-          "upload_time": "20261229075416",
-          "published_at": "2026-12-29T07:54:16+09:00"
+          "title": "NH증권 \"이마트, 홈플러스 반사수혜…내년 영업익 93% 증가 전망\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016524588?sid=101258402",
+          "upload_time": "20261229082816",
+          "published_at": "2026-12-29T08:28:16+09:00"
         },
         {
-          "press_name": "한국경제",
+          "press_name": "이데일리",
           "rank": 3,
-          "title": "\"크래프톤, 게임 회사에서 IP 플랫폼으로…목표가 28만원\"",
-          "link": "https://n.news.naver.com/mnews/article/015/0005370742?sid=101258402",
-          "upload_time": "20261229075311",
-          "published_at": "2026-12-29T07:53:11+09:00"
+          "title": "보험, 해약환급금 준비금 제도 개선됐지만 선별적 접근 필요-NH",
+          "link": "https://n.news.naver.com/mnews/article/018/0006432007?sid=101258402",
+          "upload_time": "20261229082513",
+          "published_at": "2026-12-29T08:25:13+09:00"
         },
         {
-          "press_name": "매일경제",
+          "press_name": "아시아경제",
           "rank": 4,
-          "title": "하나증권 “포스코인터, 가스전 지분 인수로 밸류체인 강화”…투자의견 ‘매수’",
-          "link": "https://n.news.naver.com/mnews/article/009/0005783897?sid=101258402",
-          "upload_time": "20261229075308",
-          "published_at": "2026-12-29T07:53:08+09:00"
+          "title": "아리바이오랩, 라메디텍과 업무협약…\"주사 바늘 없는 백신 개발\"",
+          "link": "https://n.news.naver.com/mnews/article/277/0005861775?sid=101258402",
+          "upload_time": "20261229082440",
+          "published_at": "2026-12-29T08:24:40+09:00"
         },
         {
           "press_name": "이데일리",
           "rank": 5,
-          "title": "크래프톤, 배틀그라운드 넘어 IP 플랫폼으로…목표가 40.8%↑-대신",
-          "link": "https://n.news.naver.com/mnews/article/018/0006431984?sid=101258402",
-          "upload_time": "20261229075213",
-          "published_at": "2026-12-29T07:52:13+09:00"
+          "title": "라온시큐어, 보안 규제가 밀어준다…모바일 신분증·PQC 수혜 기대-다올",
+          "link": "https://n.news.naver.com/mnews/article/018/0006432004?sid=101258402",
+          "upload_time": "20261229082213",
+          "published_at": "2026-12-29T08:22:13+09:00"
         },
         {
-          "press_name": "한국경제",
+          "press_name": "아시아경제",
           "rank": 6,
-          "title": "\"서진시스템, ESS 정상화·반도체 호조에 내년 고성장 기대\"-SK",
-          "link": "https://n.news.naver.com/mnews/article/015/0005370741?sid=101258402",
-          "upload_time": "20261229074511",
-          "published_at": "2026-12-29T07:45:11+09:00"
+          "title": "영광, 연료전지 핵심 설비 'HFP' 양산공급계약 체결",
+          "link": "https://n.news.naver.com/mnews/article/277/0005861771?sid=101258402",
+          "upload_time": "20261229082051",
+          "published_at": "2026-12-29T08:20:51+09:00"
         },
         {
           "press_name": "한국경제",
           "rank": 7,
-          "title": "\"포스코인터내셔널, 인니 가스전 인수로 LNG 사업 강화\"-하나",
-          "link": "https://n.news.naver.com/mnews/article/015/0005370737?sid=101258402",
-          "upload_time": "20261229073214",
-          "published_at": "2026-12-29T07:32:14+09:00"
+          "title": "방어주 넘어 성장주로…삼양식품·누보 'K푸드' 모멘텀 기대",
+          "link": "https://n.news.naver.com/mnews/article/015/0005370748?sid=101258402",
+          "upload_time": "20261229081911",
+          "published_at": "2026-12-29T08:19:11+09:00"
         },
         {
-          "press_name": "아시아경제",
+          "press_name": "연합뉴스",
           "rank": 8,
-          "title": "\"27만원 vs. 69만원\" 삼전 목표가 2.5배 찢어졌다…개미들 혼란",
-          "link": "https://n.news.naver.com/mnews/article/277/0005861750?sid=101258402",
-          "upload_time": "20261229073000",
-          "published_at": "2026-12-29T07:30:00+09:00"
+          "title": "신한증권, 삼성E&A 목표가↑…\"내년에도 외형 성장 가능\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016524583?sid=101258402",
+          "upload_time": "20261229081830",
+          "published_at": "2026-12-29T08:18:30+09:00"
         },
         {
           "press_name": "아시아경제",
           "rank": 9,
-          "title": "[클릭 e종목]실적 좋은데 주가는 빠진 농심…목표가 54만원",
-          "link": "https://n.news.naver.com/mnews/article/277/0005861746?sid=101258402",
-          "upload_time": "20261229072000",
-          "published_at": "2026-12-29T07:20:00+09:00"
+          "title": "[기로의상장사]시공그룹①'아이스크림홈런' 회원수 급감…상폐 위기 아이스크림에듀",
+          "link": "https://n.news.naver.com/mnews/article/277/0005861770?sid=101258402",
+          "upload_time": "20261229081800",
+          "published_at": "2026-12-29T08:18:00+09:00"
         },
         {
-          "press_name": "아시아경제",
+          "press_name": "이데일리",
           "rank": 10,
-          "title": "[클릭 e종목]'실적 부진' 롯데쇼핑, 목표가↓…최선호주 유지, 왜?",
-          "link": "https://n.news.naver.com/mnews/article/277/0005861744?sid=101258402",
-          "upload_time": "20261229070000",
-          "published_at": "2026-12-29T07:00:00+09:00"
+          "title": "SK스퀘어 목표가 228만→130만원…“주가 하락은 과도”",
+          "link": "https://n.news.naver.com/mnews/article/018/0006432002?sid=101258402",
+          "upload_time": "20261229081712",
+          "published_at": "2026-12-29T08:17:12+09:00"
         },
         {
-          "press_name": "서울경제",
+          "press_name": "연합뉴스",
           "rank": 11,
-          "title": "내년 ‘구천피’ 간다더니…모건스탠리 이어 현대차證도 7000대로 [마켓시그널]",
-          "link": "https://n.news.naver.com/mnews/article/011/0004697377?sid=101258402",
-          "upload_time": "20261229063015",
-          "published_at": "2026-12-29T06:30:15+09:00"
+          "title": "IBK증권 \"나이스정보통신, 부정적 소비환경에도 실적개선 기대\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016524581?sid=101258402",
+          "upload_time": "20261229081643",
+          "published_at": "2026-12-29T08:16:43+09:00"
         },
         {
           "press_name": "머니투데이",
           "rank": 12,
-          "title": "반기 말에만 돈 넣어 '꼼수 연명'…'좀비 ETF' 퇴출 못 하는 이유",
-          "link": "https://n.news.naver.com/mnews/article/008/0005461175?sid=101258402",
-          "upload_time": "20261229063000",
-          "published_at": "2026-12-29T06:30:00+09:00"
+          "title": "\"해약환급금 준비금 제도 개선으로 생보사 배당 재개 기대\"-하나",
+          "link": "https://n.news.naver.com/mnews/article/008/0005461198?sid=101258402",
+          "upload_time": "20261229081405",
+          "published_at": "2026-12-29T08:14:05+09:00"
         },
         {
-          "press_name": "매일경제",
+          "press_name": "이데일리",
           "rank": 13,
-          "title": "코스피에 삼전닉스 빼면 뭐가 남죠?…“대만의 호국신산은 여럿입니다”",
-          "link": "https://n.news.naver.com/mnews/article/009/0005783877?sid=101258402",
-          "upload_time": "20261229061209",
-          "published_at": "2026-12-29T06:12:09+09:00"
+          "title": "포스코인터, 인니 가스전 인수로 LNG 밸류체인 강화-하나",
+          "link": "https://n.news.naver.com/mnews/article/018/0006431994?sid=101258402",
+          "upload_time": "20261229080614",
+          "published_at": "2026-12-29T08:06:14+09:00"
+        },
+        {
+          "press_name": "아시아경제",
+          "rank": 14,
+          "title": "제놀루션, 마곡 사옥 매각 계약 체결",
+          "link": "https://n.news.naver.com/mnews/article/277/0005861764?sid=101258402",
+          "upload_time": "20261229080602",
+          "published_at": "2026-12-29T08:06:02+09:00"
         },
         {
           "press_name": "파이낸셜뉴스",
-          "rank": 14,
-          "title": "11월 주식·회사채 발행 32.2조원…전월 대비 4% 감소",
-          "link": "https://n.news.naver.com/mnews/article/014/0005625710?sid=101258402",
-          "upload_time": "20261229060110",
-          "published_at": "2026-12-29T06:01:10+09:00"
-        },
-        {
-          "press_name": "머니투데이",
           "rank": 15,
-          "title": "코스피보다 잘나간다더니…거래 끊긴 '좀비 ETF' 수십개",
-          "link": "https://n.news.naver.com/mnews/article/008/0005461159?sid=101258402",
-          "upload_time": "20261229060000",
-          "published_at": "2026-12-29T06:00:00+09:00"
+          "title": "\"SK스퀘어, SK하이닉스 주가 하락에 목표가↓…주주환원 매력은 여전\"",
+          "link": "https://n.news.naver.com/mnews/article/014/0005625748?sid=101258402",
+          "upload_time": "20261229080313",
+          "published_at": "2026-12-29T08:03:13+09:00"
         }
       ]
     },
@@ -510,6 +510,22 @@
         {
           "press_name": "연합뉴스",
           "rank": 1,
+          "title": "현대차증권 \"1월 韓·美 주식, 우량 회사채 선호…장기채 신중\"",
+          "link": "https://n.news.naver.com/mnews/article/001/0016524586?sid=101258404",
+          "upload_time": "20261229082118",
+          "published_at": "2026-12-29T08:21:18+09:00"
+        },
+        {
+          "press_name": "이데일리",
+          "rank": 2,
+          "title": "美 쿠바 공습에 달러 강세…환율 1340원대 등락[외환브리핑]",
+          "link": "https://n.news.naver.com/mnews/article/018/0006431998?sid=101258404",
+          "upload_time": "20261229081014",
+          "published_at": "2026-12-29T08:10:14+09:00"
+        },
+        {
+          "press_name": "연합뉴스",
+          "rank": 3,
           "title": "새해 첫주부터 AA급 공모채 러시…대기업·증권사 최대 6조 육박",
           "link": "https://n.news.naver.com/mnews/article/001/0016524505?sid=101258404",
           "upload_time": "20261229070003",
@@ -517,7 +533,7 @@
         },
         {
           "press_name": "한국경제",
-          "rank": 2,
+          "rank": 4,
           "title": "\"1년 이하 국고채 발행해 정부 자금조달 구조 다변화해야\"",
           "link": "https://n.news.naver.com/mnews/article/015/0005370492?sid=101258404",
           "upload_time": "20261228170313",
@@ -525,7 +541,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 3,
+          "rank": 5,
           "title": "국고채 금리, 증시 조정·외인 선물 매수에도 대체로 상승(종합)",
           "link": "https://n.news.naver.com/mnews/article/001/0016524004?sid=101258404",
           "upload_time": "20261228165334",
@@ -533,7 +549,7 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 4,
+          "rank": 6,
           "title": "DAXA, '수수료 페이백' 해외거래소 9곳 수사의뢰",
           "link": "https://n.news.naver.com/mnews/article/277/0005861623?sid=101258404",
           "upload_time": "20261228154915",
@@ -541,7 +557,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 5,
+          "rank": 7,
           "title": "반도체 우려에 美주가지수 선물·아시아 주가 전반적 약세",
           "link": "https://n.news.naver.com/mnews/article/001/0016523478?sid=101258404",
           "upload_time": "20261228144240",
@@ -549,7 +565,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 6,
+          "rank": 8,
           "title": "외환당국·국민연금, 650억달러 외환스왑 내년 말까지 연장",
           "link": "https://n.news.naver.com/mnews/article/018/0006431662?sid=101258404",
           "upload_time": "20261228141612",
@@ -557,7 +573,7 @@
         },
         {
           "press_name": "한국경제TV",
-          "rank": 7,
+          "rank": 9,
           "title": "증시 조정에 연금펀드 환매…“단기 대응보다 분산·장기투자”",
           "link": "https://n.news.naver.com/mnews/article/215/0001277707?sid=101258404",
           "upload_time": "20261228133659",
@@ -565,7 +581,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 8,
+          "rank": 10,
           "title": "외화예금 1580억달러로 역대 최대치…달러·엔화 증가 주도",
           "link": "https://n.news.naver.com/mnews/article/018/0006431599?sid=101258404",
           "upload_time": "20261228120308",
@@ -573,7 +589,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 9,
+          "rank": 11,
           "title": "자본연 \"초장기 수요 둔화 등에 '1년 이하' 단기국채 도입 제언\"",
           "link": "https://n.news.naver.com/mnews/article/001/0016523037?sid=101258404",
           "upload_time": "20261228113126",
@@ -581,7 +597,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 10,
+          "rank": 12,
           "title": "국고채 ETF, 최근 3개월 수익률 '쑥'…장기물 강세에 상위권 석권",
           "link": "https://n.news.naver.com/mnews/article/001/0016522680?sid=101258404",
           "upload_time": "20261228094857",
@@ -589,7 +605,7 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 11,
+          "rank": 13,
           "title": "코람코컨소시엄, 춘천 AI데이터센터 우협 선정",
           "link": "https://n.news.naver.com/mnews/article/277/0005861332?sid=101258404",
           "upload_time": "20261228085253",
@@ -597,7 +613,7 @@
         },
         {
           "press_name": "아시아경제",
-          "rank": 12,
+          "rank": 14,
           "title": "삼정KPMG \"전환금융 본격화…고탄소 산업 자금조달 기회 확대\"",
           "link": "https://n.news.naver.com/mnews/article/277/0005861320?sid=101258404",
           "upload_time": "20261228083154",
@@ -605,7 +621,7 @@
         },
         {
           "press_name": "이데일리",
-          "rank": 13,
+          "rank": 15,
           "title": "미·중 무역휴전 연장에 환율 1330원대 중반 전망[외환브리핑]",
           "link": "https://n.news.naver.com/mnews/article/018/0006431417?sid=101258404",
           "upload_time": "20261228082311",
@@ -865,96 +881,24 @@
     }
   ],
   "_debug": [
-    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationCode': 'USA', 'nationName': '미국', 'stockType': 'worldstock', 'name': 'NYMEX'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-28T16:05:00-06:00', 'closePrice': '80.12', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'PREOPEN', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.24.', 'value': '80.93'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.24.', 'value': '81.18'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.24.', 'value': '81.43'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.24.', 'value': '80.24'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.02.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
+    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationCode': 'USA', 'nationName': '미국', 'stockType': 'worldstock', 'name': 'NYMEX'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-28T17:05:00-06:00', 'closePrice': '80.09', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'OPEN', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.24.', 'value': '80.93'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.24.', 'value': '81.18'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.24.', 'value': '81.43'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.24.', 'value': '80.24'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.02.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
   ],
   "ai_commentary": null,
-  "top_gainers": [
-    {
-      "name": "유니온머티리얼",
-      "price": "4,625",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "유니온",
-      "price": "3,400",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "LS에코에너지",
-      "price": "54,100",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "현대비앤지스틸",
-      "price": "14,040",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "신한 인버스2X 천연가스 선물 ETN B",
-      "price": "15,995",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    }
-  ],
-  "top_losers": [
-    {
-      "name": "범양건영",
-      "price": "63",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "KB 솔랙티브 레버리지 천연가스 선물 ETN",
-      "price": "11,235",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "신한 블룸버그 2X 천연가스 선물 ETN B",
-      "price": "11,240",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "삼성 레버리지 천연가스 선물 ETN D",
-      "price": "8,900",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "메리츠 레버리지 천연가스 선물 ETN(H)",
-      "price": "6,575",
-      "change_percent": "+0.00%",
-      "pct": 0.0
-    }
-  ],
+  "top_gainers": [],
+  "top_losers": [],
   "sector_performance": [
     {
-      "name": "건강관리기술",
+      "name": "음료",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "생명과학도구및서비스",
+      "name": "종이와목재",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "소프트웨어",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "제약",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "손해보험",
+      "name": "호텔,레스토랑,레저",
       "change_value": "+0.00%",
       "pct": 0.0
     },
@@ -964,57 +908,22 @@
       "pct": 0.0
     },
     {
-      "name": "우주항공과국방",
+      "name": "손해보험",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "부동산",
+      "name": "출판",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "게임엔터테인먼트",
+      "name": "석유와가스",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "화학",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "식품과기본식료품소매",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "담배",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "가정용품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "음료",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "무역회사와판매업체",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "건강관리장비와용품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "비철금속",
+      "name": "가스유틸리티",
       "change_value": "+0.00%",
       "pct": 0.0
     },
@@ -1029,207 +938,7 @@
       "pct": 0.0
     },
     {
-      "name": "은행",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "식품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "에너지장비및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "가구",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "전기제품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "출판",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "전기유틸리티",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "전문소매",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "카드",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "상업서비스와공급품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "창업투자",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "생물공학",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "가정용기기와용품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "다각화된통신서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "복합유틸리티",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "판매업체",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "가스유틸리티",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "건축제품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "교육서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "핸드셋",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "운송인프라",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "문구류",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "레저용장비와제품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "기타",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
       "name": "기타금융",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "백화점과일반상점",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "도로와철도운송",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "섬유,의류,신발,호화품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "철강",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "방송과엔터테인먼트",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "통신장비",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "생명보험",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "해운사",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "종이와목재",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "디스플레이장비및부품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "호텔,레스토랑,레저",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "다각화된소비자서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "컴퓨터와주변기기",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "증권",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "디스플레이패널",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "건축자재",
       "change_value": "+0.00%",
       "pct": 0.0
     },
@@ -1239,32 +948,7 @@
       "pct": 0.0
     },
     {
-      "name": "양방향미디어와서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "기계",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "화장품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "IT서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "자동차부품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "조선",
+      "name": "전자제품",
       "change_value": "+0.00%",
       "pct": 0.0
     },
@@ -1274,7 +958,62 @@
       "pct": 0.0
     },
     {
-      "name": "석유와가스",
+      "name": "항공사",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "철강",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "가구",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "식품과기본식료품소매",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "은행",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "양방향미디어와서비스",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "도로와철도운송",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "다각화된소비자서비스",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "사무용전자제품",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "카드",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "다각화된통신서비스",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "무역회사와판매업체",
       "change_value": "+0.00%",
       "pct": 0.0
     },
@@ -1284,12 +1023,72 @@
       "pct": 0.0
     },
     {
-      "name": "항공사",
+      "name": "문구류",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "복합기업",
+      "name": "복합유틸리티",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "생명보험",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "기계",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "전문소매",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "디스플레이패널",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "항공화물운송과물류",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "전기유틸리티",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "상업서비스와공급품",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "해운사",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "비철금속",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "증권",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "건축제품",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "자동차부품",
       "change_value": "+0.00%",
       "pct": 0.0
     },
@@ -1304,7 +1103,22 @@
       "pct": 0.0
     },
     {
-      "name": "전자장비와기기",
+      "name": "창업투자",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "복합기업",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "담배",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "섬유,의류,신발,호화품",
       "change_value": "+0.00%",
       "pct": 0.0
     },
@@ -1314,17 +1128,157 @@
       "pct": 0.0
     },
     {
-      "name": "전자제품",
+      "name": "화학",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "항공화물운송과물류",
+      "name": "레저용장비와제품",
       "change_value": "+0.00%",
       "pct": 0.0
     },
     {
-      "name": "사무용전자제품",
+      "name": "부동산",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "디스플레이장비및부품",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "식품",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "IT서비스",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "화장품",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "판매업체",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "백화점과일반상점",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "게임엔터테인먼트",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "생명과학도구및서비스",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "제약",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "건축자재",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "가정용기기와용품",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "가정용품",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "운송인프라",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "에너지장비및서비스",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "통신장비",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "컴퓨터와주변기기",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "핸드셋",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "조선",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "교육서비스",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "기타",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "건강관리기술",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "소프트웨어",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "생물공학",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "방송과엔터테인먼트",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "우주항공과국방",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "전기제품",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "전자장비와기기",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "건강관리장비와용품",
       "change_value": "+0.00%",
       "pct": 0.0
     }
@@ -1380,5 +1334,9 @@
       "schedule": "",
       "offer_price": ""
     }
+  ],
+  "_movers_debug": [
+    "급등 TOP5(코스피) -> 응답은 받았으나 유효한 종목 0개",
+    "급락 TOP5(코스피) -> 응답은 받았으나 유효한 종목 0개"
   ]
 }
