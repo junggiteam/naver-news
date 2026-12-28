@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28 15:51:11",
+  "updated_at": "2026-12-28 15:54:14",
   "market_mood": {
-    "label": "하락",
-    "emoji": "🟠",
-    "kospi_change": -2.08,
-    "kosdaq_change": -0.25,
-    "kospi_value": 5137.39,
-    "kosdaq_value": 735.39
+    "label": "보합",
+    "emoji": "⚪",
+    "kospi_change": -2.05,
+    "kosdaq_change": 0.06,
+    "kospi_value": 5139.09,
+    "kosdaq_value": 737.7
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "미국 반도체법에 따른 불확실성이 커지며 국내 반도체 관련 종목의 투자 심리가 위축된 점이 코스피 하락의 주요 요인으로 작용했다. 개인 투자자의 대규모 매도세가 이어진 가운데 삼성전자와 SK하이닉스 등 주요 대형주가 동반 약세를 보이며 지수 하락을 견인했다."
+      "text": "미국 정부의 반도체 수출 통제 강화 움직임으로 인한 시장의 불확실성이 커지며 삼성전자와 SK하이닉스 등 대형 반도체주가 하락세를 보였다. 여기에 개인 투자자들의 대규모 순매도가 이어지면서 코스피 지수는 2%대 하락으로 마감했다. 반면 코스닥 지수는 일부 테마주가 강세를 보이며 소폭 상승해 보합권에서 거래를 마쳤다."
     }
   ],
   "daily_term": {
@@ -85,13 +85,85 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "이오플로우",
+      "corp_code": "01274310",
+      "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "rcept_dt": "20261228",
+      "rcept_no": "20261228000361",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000361",
+      "ai_explanation": "회사가 발행할 전환사채의 조건이나 내용을 변경함."
+    },
+    {
+      "corp_name": "탑선",
+      "corp_code": "00874937",
+      "report_nm": "주요사항보고서(자기전환사채만기전취득결정)",
+      "rcept_dt": "20261228",
+      "rcept_no": "20261228000350",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000350",
+      "ai_explanation": "회사가 발행했던 전환사채를 만기 전에 미리 되사들임."
+    },
+    {
+      "corp_name": "퍼시픽개발",
+      "corp_code": "00625085",
+      "report_nm": "타법인주식및출자증권취득결정",
+      "rcept_dt": "20261228",
+      "rcept_no": "20261228000369",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000369",
+      "ai_explanation": "다른 회사의 주식이나 지분을 사들여 자산으로 보유함."
+    },
+    {
+      "corp_name": "엔비알모션",
+      "corp_code": "00924931",
+      "report_nm": "[기재정정]주요사항보고서(전환사채매수선택권행사자지정)",
+      "rcept_dt": "20261228",
+      "rcept_no": "20261228000355",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000355",
+      "ai_explanation": "전환사채를 매수할 권리를 가진 대상자를 지정하거나 변경함."
+    },
+    {
+      "corp_name": "제테마",
+      "corp_code": "01222867",
+      "report_nm": "[기재정정]주요사항보고서(자기전환사채만기전취득결정)",
+      "rcept_dt": "20261228",
+      "rcept_no": "20261228000338",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000338",
+      "ai_explanation": "회사가 발행했던 전환사채를 만기 전에 미리 되사들임."
+    },
+    {
+      "corp_name": "엑시콘",
+      "corp_code": "00611736",
+      "report_nm": "[기재정정]주요사항보고서(타법인주식및출자증권양도결정)",
+      "rcept_dt": "20261228",
+      "rcept_no": "20261228000330",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000330",
+      "ai_explanation": "보유 중이던 다른 회사의 주식이나 지분을 남에게 팖."
+    },
+    {
+      "corp_name": "제놀루션",
+      "corp_code": "01062177",
+      "report_nm": "주요사항보고서(유형자산양도결정)",
+      "rcept_dt": "20261228",
+      "rcept_no": "20261228000291",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000291",
+      "ai_explanation": "회사 소유의 건물이나 토지 등 유형자산을 남에게 팖."
+    },
+    {
+      "corp_name": "한국정보인증",
+      "corp_code": "00306454",
+      "report_nm": "주요사항보고서(회사합병결정)",
+      "rcept_dt": "20261228",
+      "rcept_no": "20261228000279",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000279",
+      "ai_explanation": "다른 회사와 하나로 합치거나 흡수하여 통합함."
+    },
+    {
       "corp_name": "삼목에스폼",
       "corp_code": "00125646",
       "report_nm": "주요사항보고서(자기주식처분결정)",
       "rcept_dt": "20261228",
       "rcept_no": "20261228000238",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000238",
-      "ai_explanation": "회사가 보유하고 있던 자사주를 시장에 내다 팔기로 결정했다는 의미입니다."
+      "ai_explanation": "회사가 보유하고 있던 자사주를 시장 등에 팖."
     },
     {
       "corp_name": "케이티에스테이트",
@@ -100,7 +172,7 @@
       "rcept_dt": "20261228",
       "rcept_no": "20261228000215",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000215",
-      "ai_explanation": "건물, 토지 등 장기간 보유할 목적의 큰 자산을 새로 사들이기로 결정했다는 의미입니다."
+      "ai_explanation": "건물, 토지 등 장기간 보유할 자산을 새로 구입함."
     },
     {
       "corp_name": "오늘이엔엠",
@@ -109,7 +181,7 @@
       "rcept_dt": "20261228",
       "rcept_no": "20261228000206",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000206",
-      "ai_explanation": "주주들에게 공짜로 주식을 나누어 주어 자본금을 늘리기로 결정했다는 의미입니다."
+      "ai_explanation": "주주들에게 대가 없이 주식을 추가로 나눠줌."
     },
     {
       "corp_name": "발안남양도로",
@@ -118,7 +190,7 @@
       "rcept_dt": "20261228",
       "rcept_no": "20261228000022",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000022",
-      "ai_explanation": "회사가 신주를 발행하여 자금을 조달하고자 주주 등에게 주식 대금을 받기로 결정했다는 의미입니다."
+      "ai_explanation": "신주를 발행하여 자본금을 새로 조달함."
     },
     {
       "corp_name": "발안남양도로",
@@ -127,7 +199,7 @@
       "rcept_dt": "20261228",
       "rcept_no": "20261228000019",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000019",
-      "ai_explanation": "회사가 신주를 발행하여 자금을 조달하고자 주주 등에게 주식 대금을 받기로 결정했다는 의미입니다."
+      "ai_explanation": "신주를 발행하여 자본금을 새로 조달함."
     }
   ],
   "macro_indicators": [
@@ -2473,144 +2545,144 @@
       "pct": 29.92
     },
     {
+      "name": "LS에코에너지",
+      "price": "54,800",
+      "change_percent": "+21.78%",
+      "pct": 21.78
+    },
+    {
       "name": "유니온",
-      "price": "3,535",
-      "change_percent": "+25.58%",
-      "pct": 25.58
+      "price": "3,380",
+      "change_percent": "+20.07%",
+      "pct": 20.07
     },
     {
       "name": "현대비앤지스틸",
-      "price": "14,610",
-      "change_percent": "+20.94%",
-      "pct": 20.94
+      "price": "14,460",
+      "change_percent": "+19.70%",
+      "pct": 19.7
     },
     {
-      "name": "LS에코에너지",
-      "price": "54,400",
-      "change_percent": "+20.89%",
-      "pct": 20.89
-    },
-    {
-      "name": "오리엔트바이오",
-      "price": "1,518",
-      "change_percent": "+17.04%",
-      "pct": 17.04
+      "name": "신한 인버스2X 천연가스 선물 ETN B",
+      "price": "15,995",
+      "change_percent": "+16.16%",
+      "pct": 16.16
     }
   ],
   "top_losers": [
     {
       "name": "범양건영",
-      "price": "69",
-      "change_percent": "-96.43%",
-      "pct": 96.43
-    },
-    {
-      "name": "신풍",
-      "price": "1,249",
-      "change_percent": "-3.85%",
-      "pct": 3.85
+      "price": "63",
+      "change_percent": "-96.74%",
+      "pct": 96.74
     },
     {
       "name": "KB 솔랙티브 레버리지 천연가스 선물 ETN",
-      "price": "11,300",
-      "change_percent": "-14.30%",
-      "pct": 14.3
+      "price": "11,235",
+      "change_percent": "-14.79%",
+      "pct": 14.79
     },
     {
       "name": "신한 블룸버그 2X 천연가스 선물 ETN B",
-      "price": "11,285",
-      "change_percent": "-13.16%",
-      "pct": 13.16
+      "price": "11,240",
+      "change_percent": "-13.51%",
+      "pct": 13.51
+    },
+    {
+      "name": "삼성 레버리지 천연가스 선물 ETN D",
+      "price": "8,900",
+      "change_percent": "-13.42%",
+      "pct": 13.42
     },
     {
       "name": "메리츠 레버리지 천연가스 선물 ETN(H)",
-      "price": "6,610",
-      "change_percent": "-12.91%",
-      "pct": 12.91
+      "price": "6,575",
+      "change_percent": "-13.37%",
+      "pct": 13.37
     }
   ],
   "sector_performance": [
     {
-      "name": "건강관리기술",
-      "change_value": "+7.21%",
-      "pct": 7.21
+      "name": "생명과학도구및서비스",
+      "change_value": "+7.18%",
+      "pct": 7.18
     },
     {
-      "name": "생명과학도구및서비스",
-      "change_value": "+7.19%",
-      "pct": 7.19
+      "name": "건강관리기술",
+      "change_value": "+6.86%",
+      "pct": 6.86
     },
     {
       "name": "소프트웨어",
-      "change_value": "+4.21%",
-      "pct": 4.21
+      "change_value": "+5.87%",
+      "pct": 5.87
     },
     {
       "name": "제약",
-      "change_value": "+3.04%",
-      "pct": 3.04
+      "change_value": "+3.02%",
+      "pct": 3.02
     },
     {
       "name": "손해보험",
-      "change_value": "+1.19%",
-      "pct": 1.19
+      "change_value": "+1.33%",
+      "pct": 1.33
     }
   ],
   "sector_heatmap": [
     {
-      "name": "건강관리기술",
-      "change_value": "+7.21%",
-      "pct": 7.21
+      "name": "생명과학도구및서비스",
+      "change_value": "+7.18%",
+      "pct": 7.18
     },
     {
-      "name": "생명과학도구및서비스",
-      "change_value": "+7.19%",
-      "pct": 7.19
+      "name": "건강관리기술",
+      "change_value": "+6.86%",
+      "pct": 6.86
     },
     {
       "name": "소프트웨어",
-      "change_value": "+4.21%",
-      "pct": 4.21
+      "change_value": "+5.87%",
+      "pct": 5.87
     },
     {
       "name": "제약",
-      "change_value": "+3.04%",
-      "pct": 3.04
+      "change_value": "+3.02%",
+      "pct": 3.02
     },
     {
       "name": "손해보험",
-      "change_value": "+1.19%",
-      "pct": 1.19
+      "change_value": "+1.33%",
+      "pct": 1.33
     },
     {
       "name": "건강관리업체및서비스",
-      "change_value": "+0.93%",
-      "pct": 0.93
+      "change_value": "+1.20%",
+      "pct": 1.2
     },
     {
       "name": "건설",
-      "change_value": "-3.01%",
-      "pct": -3.01
+      "change_value": "-2.69%",
+      "pct": -2.69
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "-3.06%",
-      "pct": -3.06
+      "change_value": "-3.11%",
+      "pct": -3.11
     },
     {
       "name": "자동차",
-      "change_value": "-3.93%",
-      "pct": -3.93
+      "change_value": "-3.78%",
+      "pct": -3.78
     },
     {
       "name": "전자제품",
-      "change_value": "-4.20%",
-      "pct": -4.2
+      "change_value": "-4.25%",
+      "pct": -4.25
     },
     {
       "name": "항공화물운송과물류",
-      "change_value": "-5.12%",
-      "pct": -5.12
+      "change_value": "-4.39%",
+      "pct": -4.39
     },
     {
       "name": "사무용전자제품",
@@ -2622,7 +2694,7 @@
     "종합": 391,
     "경제": 30,
     "부동산": 30,
-    "증권": 74
+    "증권": 83
   },
   "article_count_trend": {
     "종합": {
@@ -2644,10 +2716,10 @@
       "surge": false
     },
     "증권": {
-      "today": 74,
+      "today": 83,
       "yesterday": 57,
-      "change_pct": 29.8,
-      "surge": false
+      "change_pct": 45.6,
+      "surge": true
     }
   }
 }
