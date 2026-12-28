@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28 08:31:12",
+  "updated_at": "2026-12-28 09:01:28",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": 0.0,
+    "kospi_change": -1.5,
     "kosdaq_change": 0.0,
-    "kospi_value": 5246.43,
+    "kospi_value": 5167.91,
     "kosdaq_value": 737.23
   },
   "heroes": {
@@ -64,6 +64,10 @@
     {
       "category": "부동산",
       "text": "부동산 자산 상위 1% 기준은 최소 34억 원으로 확인됨"
+    },
+    {
+      "category": "증권",
+      "text": "미국 정부의 대중국 반도체 규제 여진으로 인해 삼성전자와 SK하이닉스 등 대형 반도체주가 약세를 보이며 코스피 지수를 끌어내렸다. 반면 코스닥 시장은 배당락 이후의 수급 변화와 개별 종목군 위주의 흐름이 맞물리며 보합권에서 마감했다."
     }
   ],
   "daily_term": {
@@ -2869,102 +2873,164 @@
     "holiday": "한국천문연구원 특일정보 API 실시간 연동",
     "labor": "일반 규정 기준 안내 (공식 오픈 API 없음)"
   },
-  "top_gainers": [],
-  "top_losers": [],
+  "top_gainers": [
+    {
+      "name": "페이퍼코리아",
+      "price": "1,730",
+      "change_percent": "+4.41%",
+      "pct": 4.41
+    },
+    {
+      "name": "SK증권우",
+      "price": "3,845",
+      "change_percent": "+3.92%",
+      "pct": 3.92
+    },
+    {
+      "name": "한화손해보험",
+      "price": "7,970",
+      "change_percent": "+3.51%",
+      "pct": 3.51
+    },
+    {
+      "name": "현대해상",
+      "price": "46,400",
+      "change_percent": "+2.77%",
+      "pct": 2.77
+    },
+    {
+      "name": "태원물산",
+      "price": "2,260",
+      "change_percent": "+2.26%",
+      "pct": 2.26
+    }
+  ],
+  "top_losers": [
+    {
+      "name": "범양건영",
+      "price": "100",
+      "change_percent": "-94.83%",
+      "pct": 94.83
+    },
+    {
+      "name": "진흥기업",
+      "price": "6,160",
+      "change_percent": "-4.05%",
+      "pct": 4.05
+    },
+    {
+      "name": "코오롱",
+      "price": "23,600",
+      "change_percent": "-3.87%",
+      "pct": 3.87
+    },
+    {
+      "name": "SK증권",
+      "price": "1,747",
+      "change_percent": "-3.85%",
+      "pct": 3.85
+    },
+    {
+      "name": "KIWOOM 200선물레버리지",
+      "price": "48,490",
+      "change_percent": "-4.23%",
+      "pct": 4.23
+    }
+  ],
   "sector_performance": [
     {
-      "name": "음료",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "종이와목재",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "호텔,레스토랑,레저",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
       "name": "건강관리업체및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "change_value": "+0.09%",
+      "pct": 0.09
     },
     {
-      "name": "손해보험",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "교육서비스",
+      "change_value": "+0.08%",
+      "pct": 0.08
+    },
+    {
+      "name": "디스플레이장비및부품",
+      "change_value": "+0.07%",
+      "pct": 0.07
+    },
+    {
+      "name": "섬유,의류,신발,호화품",
+      "change_value": "+0.02%",
+      "pct": 0.02
+    },
+    {
+      "name": "건강관리장비와용품",
+      "change_value": "+0.01%",
+      "pct": 0.01
     }
   ],
   "sector_heatmap": [
     {
-      "name": "음료",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "종이와목재",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "호텔,레스토랑,레저",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
       "name": "건강관리업체및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "change_value": "+0.09%",
+      "pct": 0.09
     },
     {
-      "name": "손해보험",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "교육서비스",
+      "change_value": "+0.08%",
+      "pct": 0.08
     },
     {
-      "name": "출판",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "디스플레이장비및부품",
+      "change_value": "+0.07%",
+      "pct": 0.07
     },
     {
-      "name": "생물공학",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "방송과엔터테인먼트",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "우주항공과국방",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "전기제품",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "전자장비와기기",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "섬유,의류,신발,호화품",
+      "change_value": "+0.02%",
+      "pct": 0.02
     },
     {
       "name": "건강관리장비와용품",
+      "change_value": "+0.01%",
+      "pct": 0.01
+    },
+    {
+      "name": "통신장비",
+      "change_value": "+0.01%",
+      "pct": 0.01
+    },
+    {
+      "name": "문구류",
       "change_value": "+0.00%",
       "pct": 0.0
+    },
+    {
+      "name": "복합유틸리티",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "카드",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "사무용전자제품",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "담배",
+      "change_value": "+0.00%",
+      "pct": 0.0
+    },
+    {
+      "name": "기타금융",
+      "change_value": "-0.02%",
+      "pct": -0.02
     }
   ],
   "article_counts": {
     "종합": 386,
     "경제": 30,
     "부동산": 30,
-    "증권": 55
+    "증권": 59
   },
   "article_count_trend": {
     "종합": {
@@ -2986,9 +3052,9 @@
       "surge": false
     },
     "증권": {
-      "today": 55,
+      "today": 59,
       "yesterday": 57,
-      "change_pct": -3.5,
+      "change_pct": 3.5,
       "surge": false
     }
   }
