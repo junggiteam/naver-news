@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29 09:01:33",
+  "updated_at": "2026-12-29 09:31:32",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": 0.0,
-    "kosdaq_change": 0.0,
-    "kospi_value": 5139.09,
-    "kosdaq_value": 737.7
+    "kospi_change": 0.96,
+    "kosdaq_change": 0.83,
+    "kospi_value": 5188.58,
+    "kosdaq_value": 743.8
   },
   "heroes": {
     "종합": {
@@ -86,7 +86,7 @@
       "rcept_dt": "20261229",
       "rcept_no": "20261228000579",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000579",
-      "ai_explanation": "회사가 발행한 채권을 자본으로 인정받는 형태로 바꾸어 재무 구조를 개선하려는 결정입니다."
+      "ai_explanation": "회사가 발행한 채권 중 자본으로 인정받는 성격의 증권을 발행하기로 결정했다는 공시입니다."
     },
     {
       "corp_name": "형지글로벌",
@@ -95,7 +95,7 @@
       "rcept_dt": "20261229",
       "rcept_no": "20261228000584",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000584",
-      "ai_explanation": "회사가 발행했던 전환사채를 만기 전에 미리 사들여 소각하거나 보유하려는 결정입니다."
+      "ai_explanation": "회사가 발행했던 전환사채를 만기 전에 미리 사들여 소각하거나 보유하겠다는 결정입니다."
     },
     {
       "corp_name": "비츠로시스",
@@ -104,7 +104,7 @@
       "rcept_dt": "20261229",
       "rcept_no": "20261228000578",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000578",
-      "ai_explanation": "회사가 보유 중인 전환사채를 제3자에게 매각하기로 결정한 내용을 정정하는 공시입니다."
+      "ai_explanation": "회사가 보유하고 있던 자기 전환사채를 제3자에게 매각하기로 결정한 내용을 정정한 공시입니다."
     }
   ],
   "macro_indicators": [
@@ -2455,143 +2455,155 @@
   },
   "top_gainers": [
     {
-      "name": "풍산홀딩스",
-      "price": "35,600",
-      "change_percent": "+1.14%",
-      "pct": 1.14
+      "name": "마스턴프리미어리츠",
+      "price": "630",
+      "change_percent": "+26.25%",
+      "pct": 26.25
     },
     {
-      "name": "ACE 코리아AI테크핵심산업",
-      "price": "23,230",
-      "change_percent": "+0.56%",
-      "pct": 0.56
+      "name": "N2 인버스 2X 천연가스 선물 ETN",
+      "price": "12,355",
+      "change_percent": "+10.76%",
+      "pct": 10.76
     },
     {
-      "name": "RISE 미국S&P배당킹",
-      "price": "11,555",
-      "change_percent": "+0.26%",
-      "pct": 0.26
+      "name": "삼성 인버스 2X 천연가스 선물 ETN D",
+      "price": "15,960",
+      "change_percent": "+10.76%",
+      "pct": 10.76
+    },
+    {
+      "name": "한투 인버스2X천연가스선물 ETN B",
+      "price": "11,695",
+      "change_percent": "+10.59%",
+      "pct": 10.59
+    },
+    {
+      "name": "하나 인버스 2X 천연가스 선물 ETN(H)",
+      "price": "13,750",
+      "change_percent": "+10.44%",
+      "pct": 10.44
     }
   ],
   "top_losers": [
     {
-      "name": "한양증권",
-      "price": "19,530",
-      "change_percent": "-0.76%",
-      "pct": 0.76
+      "name": "메리츠 레버리지 천연가스 선물 ETN(H)",
+      "price": "5,725",
+      "change_percent": "-12.93%",
+      "pct": 12.93
     },
     {
-      "name": "KPX홀딩스",
-      "price": "90,500",
-      "change_percent": "-0.88%",
-      "pct": 0.88
+      "name": "하나 레버리지 천연가스 선물 ETN(H)",
+      "price": "5,700",
+      "change_percent": "-13.04%",
+      "pct": 13.04
     },
     {
-      "name": "다올투자증권",
-      "price": "4,090",
-      "change_percent": "+0.00%",
-      "pct": 0.0
+      "name": "신한 블룸버그 2X 천연가스 선물 ETN B",
+      "price": "9,795",
+      "change_percent": "-12.86%",
+      "pct": 12.86
     },
     {
-      "name": "지역난방공사",
-      "price": "68,500",
-      "change_percent": "-0.15%",
-      "pct": 0.15
+      "name": "KB 솔랙티브 레버리지 천연가스 선물 ETN",
+      "price": "9,800",
+      "change_percent": "-12.77%",
+      "pct": 12.77
     },
     {
-      "name": "한일홀딩스",
-      "price": "17,220",
-      "change_percent": "+0.12%",
-      "pct": 0.12
+      "name": "한투 레버리지천연가스선물 ETN C",
+      "price": "9,810",
+      "change_percent": "-12.80%",
+      "pct": 12.8
     }
   ],
   "sector_performance": [
     {
-      "name": "음료",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "건강관리기술",
+      "change_value": "+3.34%",
+      "pct": 3.34
     },
     {
-      "name": "종이와목재",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "인터넷과카탈로그소매",
+      "change_value": "+3.11%",
+      "pct": 3.11
     },
     {
-      "name": "호텔,레스토랑,레저",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "전기제품",
+      "change_value": "+2.37%",
+      "pct": 2.37
     },
     {
-      "name": "건강관리업체및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "전기장비",
+      "change_value": "+2.11%",
+      "pct": 2.11
     },
     {
-      "name": "손해보험",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "소프트웨어",
+      "change_value": "+2.05%",
+      "pct": 2.05
     }
   ],
   "sector_heatmap": [
     {
-      "name": "음료",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "건강관리기술",
+      "change_value": "+3.34%",
+      "pct": 3.34
     },
     {
-      "name": "종이와목재",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "호텔,레스토랑,레저",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "건강관리업체및서비스",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "손해보험",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "출판",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "생물공학",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "방송과엔터테인먼트",
-      "change_value": "+0.00%",
-      "pct": 0.0
-    },
-    {
-      "name": "우주항공과국방",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "인터넷과카탈로그소매",
+      "change_value": "+3.11%",
+      "pct": 3.11
     },
     {
       "name": "전기제품",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "change_value": "+2.37%",
+      "pct": 2.37
     },
     {
-      "name": "전자장비와기기",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "전기장비",
+      "change_value": "+2.11%",
+      "pct": 2.11
     },
     {
-      "name": "건강관리장비와용품",
-      "change_value": "+0.00%",
-      "pct": 0.0
+      "name": "소프트웨어",
+      "change_value": "+2.05%",
+      "pct": 2.05
+    },
+    {
+      "name": "석유와가스",
+      "change_value": "+1.91%",
+      "pct": 1.91
+    },
+    {
+      "name": "운송인프라",
+      "change_value": "-2.18%",
+      "pct": -2.18
+    },
+    {
+      "name": "가구",
+      "change_value": "-2.20%",
+      "pct": -2.2
+    },
+    {
+      "name": "사무용전자제품",
+      "change_value": "-2.29%",
+      "pct": -2.29
+    },
+    {
+      "name": "음료",
+      "change_value": "-2.42%",
+      "pct": -2.42
+    },
+    {
+      "name": "광고",
+      "change_value": "-2.57%",
+      "pct": -2.57
+    },
+    {
+      "name": "비철금속",
+      "change_value": "-3.80%",
+      "pct": -3.8
     }
   ],
   "article_counts": {
