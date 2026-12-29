@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29 09:31:32",
+  "updated_at": "2026-12-29 10:01:42",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": 0.96,
-    "kosdaq_change": 0.83,
-    "kospi_value": 5188.58,
-    "kosdaq_value": 743.8
+    "kospi_change": 1.0,
+    "kosdaq_change": 0.77,
+    "kospi_value": 5190.64,
+    "kosdaq_value": 743.35
   },
   "heroes": {
     "종합": {
@@ -80,13 +80,31 @@
   ],
   "dart_filings": [
     {
+      "corp_name": "에스넷",
+      "corp_code": "00264635",
+      "report_nm": "주요사항보고서(자기주식처분결정)",
+      "rcept_dt": "20261229",
+      "rcept_no": "20261229000053",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000053",
+      "ai_explanation": "회사가 보유하고 있던 자사주를 시장에 내다 팔거나 특정 대상에게 매각하기로 결정함."
+    },
+    {
+      "corp_name": "포스코경영연구원",
+      "corp_code": "00208471",
+      "report_nm": "증여결정",
+      "rcept_dt": "20261229",
+      "rcept_no": "20261229000059",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000059",
+      "ai_explanation": "회사의 주식이나 자산을 특정인에게 무상으로 이전하기로 결정함."
+    },
+    {
       "corp_name": "이오플로우",
       "corp_code": "01274310",
       "report_nm": "주요사항보고서(자본으로인정되는채무증권발행결정)",
       "rcept_dt": "20261229",
       "rcept_no": "20261228000579",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000579",
-      "ai_explanation": "회사가 발행한 채권 중 자본으로 인정받는 성격의 증권을 발행하기로 결정했다는 공시입니다."
+      "ai_explanation": "회계상 자본으로 인정받을 수 있는 성격의 채권을 발행하여 자금을 조달하기로 결정함."
     },
     {
       "corp_name": "형지글로벌",
@@ -95,7 +113,7 @@
       "rcept_dt": "20261229",
       "rcept_no": "20261228000584",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000584",
-      "ai_explanation": "회사가 발행했던 전환사채를 만기 전에 미리 사들여 소각하거나 보유하겠다는 결정입니다."
+      "ai_explanation": "회사가 발행했던 전환사채를 만기 전에 미리 사들여 소각하거나 보유하기로 결정함."
     },
     {
       "corp_name": "비츠로시스",
@@ -104,7 +122,7 @@
       "rcept_dt": "20261229",
       "rcept_no": "20261228000578",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000578",
-      "ai_explanation": "회사가 보유하고 있던 자기 전환사채를 제3자에게 매각하기로 결정한 내용을 정정한 공시입니다."
+      "ai_explanation": "회사가 보유 중인 자기 전환사채를 제3자에게 팔기로 한 내용을 정정함."
     }
   ],
   "macro_indicators": [
@@ -2455,155 +2473,155 @@
   },
   "top_gainers": [
     {
-      "name": "마스턴프리미어리츠",
-      "price": "630",
-      "change_percent": "+26.25%",
-      "pct": 26.25
-    },
-    {
       "name": "N2 인버스 2X 천연가스 선물 ETN",
-      "price": "12,355",
-      "change_percent": "+10.76%",
-      "pct": 10.76
+      "price": "12,460",
+      "change_percent": "+11.70%",
+      "pct": 11.7
     },
     {
-      "name": "삼성 인버스 2X 천연가스 선물 ETN D",
-      "price": "15,960",
-      "change_percent": "+10.76%",
-      "pct": 10.76
+      "name": "신한 인버스2X 천연가스 선물 ETN B",
+      "price": "17,805",
+      "change_percent": "+11.32%",
+      "pct": 11.32
     },
     {
-      "name": "한투 인버스2X천연가스선물 ETN B",
-      "price": "11,695",
-      "change_percent": "+10.59%",
-      "pct": 10.59
+      "name": "메리츠 인버스 2X 천연가스 선물 ETN(H)",
+      "price": "13,945",
+      "change_percent": "+11.20%",
+      "pct": 11.2
     },
     {
       "name": "하나 인버스 2X 천연가스 선물 ETN(H)",
-      "price": "13,750",
-      "change_percent": "+10.44%",
-      "pct": 10.44
+      "price": "13,840",
+      "change_percent": "+11.16%",
+      "pct": 11.16
+    },
+    {
+      "name": "삼성 인버스 2X 천연가스 선물 ETN D",
+      "price": "16,075",
+      "change_percent": "+11.55%",
+      "pct": 11.55
     }
   ],
   "top_losers": [
     {
-      "name": "메리츠 레버리지 천연가스 선물 ETN(H)",
-      "price": "5,725",
-      "change_percent": "-12.93%",
-      "pct": 12.93
-    },
-    {
       "name": "하나 레버리지 천연가스 선물 ETN(H)",
-      "price": "5,700",
-      "change_percent": "-13.04%",
-      "pct": 13.04
+      "price": "5,660",
+      "change_percent": "-13.65%",
+      "pct": 13.65
     },
     {
-      "name": "신한 블룸버그 2X 천연가스 선물 ETN B",
-      "price": "9,795",
-      "change_percent": "-12.86%",
-      "pct": 12.86
+      "name": "메리츠 레버리지 천연가스 선물 ETN(H)",
+      "price": "5,685",
+      "change_percent": "-13.54%",
+      "pct": 13.54
     },
     {
       "name": "KB 솔랙티브 레버리지 천연가스 선물 ETN",
-      "price": "9,800",
-      "change_percent": "-12.77%",
-      "pct": 12.77
+      "price": "9,720",
+      "change_percent": "-13.48%",
+      "pct": 13.48
     },
     {
       "name": "한투 레버리지천연가스선물 ETN C",
-      "price": "9,810",
-      "change_percent": "-12.80%",
-      "pct": 12.8
+      "price": "9,730",
+      "change_percent": "-13.51%",
+      "pct": 13.51
+    },
+    {
+      "name": "N2 레버리지 천연가스 선물 ETN",
+      "price": "5,980",
+      "change_percent": "-13.46%",
+      "pct": 13.46
     }
   ],
   "sector_performance": [
     {
       "name": "건강관리기술",
-      "change_value": "+3.34%",
-      "pct": 3.34
+      "change_value": "+3.40%",
+      "pct": 3.4
+    },
+    {
+      "name": "창업투자",
+      "change_value": "+2.91%",
+      "pct": 2.91
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "+3.11%",
-      "pct": 3.11
-    },
-    {
-      "name": "전기제품",
-      "change_value": "+2.37%",
-      "pct": 2.37
+      "change_value": "+2.85%",
+      "pct": 2.85
     },
     {
       "name": "전기장비",
-      "change_value": "+2.11%",
-      "pct": 2.11
+      "change_value": "+2.79%",
+      "pct": 2.79
     },
     {
-      "name": "소프트웨어",
-      "change_value": "+2.05%",
-      "pct": 2.05
+      "name": "양방향미디어와서비스",
+      "change_value": "+2.08%",
+      "pct": 2.08
     }
   ],
   "sector_heatmap": [
     {
       "name": "건강관리기술",
-      "change_value": "+3.34%",
-      "pct": 3.34
+      "change_value": "+3.40%",
+      "pct": 3.4
+    },
+    {
+      "name": "창업투자",
+      "change_value": "+2.91%",
+      "pct": 2.91
     },
     {
       "name": "인터넷과카탈로그소매",
-      "change_value": "+3.11%",
-      "pct": 3.11
-    },
-    {
-      "name": "전기제품",
-      "change_value": "+2.37%",
-      "pct": 2.37
+      "change_value": "+2.85%",
+      "pct": 2.85
     },
     {
       "name": "전기장비",
-      "change_value": "+2.11%",
-      "pct": 2.11
+      "change_value": "+2.79%",
+      "pct": 2.79
     },
     {
-      "name": "소프트웨어",
+      "name": "양방향미디어와서비스",
+      "change_value": "+2.08%",
+      "pct": 2.08
+    },
+    {
+      "name": "에너지장비및서비스",
       "change_value": "+2.05%",
       "pct": 2.05
     },
     {
-      "name": "석유와가스",
-      "change_value": "+1.91%",
-      "pct": 1.91
-    },
-    {
-      "name": "운송인프라",
-      "change_value": "-2.18%",
-      "pct": -2.18
-    },
-    {
-      "name": "가구",
-      "change_value": "-2.20%",
-      "pct": -2.2
-    },
-    {
-      "name": "사무용전자제품",
-      "change_value": "-2.29%",
-      "pct": -2.29
-    },
-    {
       "name": "음료",
-      "change_value": "-2.42%",
-      "pct": -2.42
+      "change_value": "-2.11%",
+      "pct": -2.11
+    },
+    {
+      "name": "교육서비스",
+      "change_value": "-2.12%",
+      "pct": -2.12
     },
     {
       "name": "광고",
-      "change_value": "-2.57%",
-      "pct": -2.57
+      "change_value": "-2.17%",
+      "pct": -2.17
+    },
+    {
+      "name": "운송인프라",
+      "change_value": "-2.24%",
+      "pct": -2.24
+    },
+    {
+      "name": "가구",
+      "change_value": "-2.51%",
+      "pct": -2.51
     },
     {
       "name": "비철금속",
-      "change_value": "-3.80%",
-      "pct": -3.8
+      "change_value": "-4.41%",
+      "pct": -4.41
     }
   ],
   "article_counts": {
