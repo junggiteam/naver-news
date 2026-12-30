@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-30 09:31:22",
+  "updated_at": "2026-12-30 09:52:28",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": -1.63,
-    "kosdaq_change": 0.49,
-    "kospi_value": 5152.86,
-    "kosdaq_value": 765.57
+    "kospi_change": -1.47,
+    "kosdaq_change": 0.62,
+    "kospi_value": 5161.27,
+    "kosdaq_value": 766.55
   },
   "heroes": {
     "종합": {
@@ -64,10 +64,6 @@
     {
       "category": "부동산",
       "text": "잠실주공5단지 재건축 초과이익 환수 부담금으로 약 1조 968억 원이 통지됨"
-    },
-    {
-      "category": "증권",
-      "text": "올해 마지막 거래일인 오늘 코스피는 반도체 업종의 가격 둔화 전망과 미국 연방공개시장위원회 의사록 발표를 앞둔 강달러 현상의 영향으로 하락 마감했다. 반면 코스닥은 대형주 중심의 코스피와는 다르게 소폭 상승하며 엇갈린 흐름을 보였다."
     }
   ],
   "daily_term": {
@@ -91,7 +87,7 @@
       "rcept_dt": "20261230",
       "rcept_no": "20261230000081",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000081",
-      "ai_explanation": "회사가 보유하고 있던 자사주를 시장에 내다 팔거나 특정 대상에게 매각하기로 결정한 공시입니다."
+      "ai_explanation": "회사가 보유하고 있던 자사주를 시장이나 특정인에게 매각하기로 결정함."
     },
     {
       "corp_name": "하이버스",
@@ -100,7 +96,7 @@
       "rcept_dt": "20261230",
       "rcept_no": "20261230000099",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000099",
-      "ai_explanation": "회사가 운영 자금 등을 조달하기 위해 신주를 발행하여 주주나 제3자에게 자본을 확충하는 공시입니다."
+      "ai_explanation": "회사가 운영 자금 등을 조달하기 위해 주식을 새로 발행하여 투자자에게 판매함."
     },
     {
       "corp_name": "더블유게임즈",
@@ -109,7 +105,7 @@
       "rcept_dt": "20261230",
       "rcept_no": "20261230000025",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000025",
-      "ai_explanation": "다른 회사의 지분을 인수하기로 한 기존 결정 내용에 변경 사항이 생겨 이를 수정 공시한 것입니다."
+      "ai_explanation": "다른 기업의 주식이나 지분을 인수하기로 한 기존 결정 내용을 수정함."
     }
   ],
   "macro_indicators": [
@@ -2926,33 +2922,33 @@
   "top_gainers": [
     {
       "name": "에코프로머티",
-      "price": "38,750",
-      "change_percent": "+15.16%",
-      "pct": 15.16
+      "price": "39,250",
+      "change_percent": "+16.64%",
+      "pct": 16.64
     },
     {
       "name": "유니켐",
-      "price": "7,390",
-      "change_percent": "+12.48%",
-      "pct": 12.48
-    },
-    {
-      "name": "노루홀딩스",
-      "price": "17,110",
-      "change_percent": "+10.39%",
-      "pct": 10.39
-    },
-    {
-      "name": "프레스티지바이오파마",
-      "price": "4,125",
-      "change_percent": "+8.98%",
-      "pct": 8.98
+      "price": "7,410",
+      "change_percent": "+12.79%",
+      "pct": 12.79
     },
     {
       "name": "KB 레버리지 2차전지 TOP 10 TR ETN",
-      "price": "17,620",
-      "change_percent": "+8.40%",
-      "pct": 8.4
+      "price": "17,920",
+      "change_percent": "+10.24%",
+      "pct": 10.24
+    },
+    {
+      "name": "노루홀딩스",
+      "price": "16,990",
+      "change_percent": "+9.61%",
+      "pct": 9.61
+    },
+    {
+      "name": "엘브이엠씨홀딩스",
+      "price": "3,000",
+      "change_percent": "+8.30%",
+      "pct": 8.3
     }
   ],
   "top_losers": [
@@ -2964,116 +2960,116 @@
     },
     {
       "name": "미래에셋 레버리지 SK하이닉스 단일종목ETN",
-      "price": "3,625",
-      "change_percent": "-7.88%",
-      "pct": 7.88
+      "price": "3,620",
+      "change_percent": "-8.01%",
+      "pct": 8.01
     },
     {
       "name": "TIGER SK하이닉스단일종목레버리지",
-      "price": "3,065",
-      "change_percent": "-7.68%",
-      "pct": 7.68
-    },
-    {
-      "name": "RISE SK하이닉스단일종목레버리지",
-      "price": "3,145",
-      "change_percent": "-7.64%",
-      "pct": 7.64
+      "price": "3,060",
+      "change_percent": "-7.83%",
+      "pct": 7.83
     },
     {
       "name": "SOL SK하이닉스단일종목레버리지",
-      "price": "3,030",
-      "change_percent": "-7.48%",
-      "pct": 7.48
+      "price": "3,020",
+      "change_percent": "-7.79%",
+      "pct": 7.79
+    },
+    {
+      "name": "ACE SK하이닉스단일종목레버리지",
+      "price": "3,085",
+      "change_percent": "-7.50%",
+      "pct": 7.5
     }
   ],
   "sector_performance": [
     {
-      "name": "소프트웨어",
-      "change_value": "+4.58%",
-      "pct": 4.58
-    },
-    {
-      "name": "건강관리기술",
-      "change_value": "+4.06%",
-      "pct": 4.06
-    },
-    {
-      "name": "IT서비스",
-      "change_value": "+3.64%",
-      "pct": 3.64
-    },
-    {
-      "name": "창업투자",
-      "change_value": "+3.17%",
-      "pct": 3.17
+      "name": "방송과엔터테인먼트",
+      "change_value": "+4.13%",
+      "pct": 4.13
     },
     {
       "name": "무역회사와판매업체",
-      "change_value": "+3.03%",
-      "pct": 3.03
+      "change_value": "+4.07%",
+      "pct": 4.07
+    },
+    {
+      "name": "건강관리기술",
+      "change_value": "+3.89%",
+      "pct": 3.89
+    },
+    {
+      "name": "소프트웨어",
+      "change_value": "+3.52%",
+      "pct": 3.52
+    },
+    {
+      "name": "창업투자",
+      "change_value": "+3.08%",
+      "pct": 3.08
     }
   ],
   "sector_heatmap": [
     {
-      "name": "소프트웨어",
-      "change_value": "+4.58%",
-      "pct": 4.58
-    },
-    {
-      "name": "건강관리기술",
-      "change_value": "+4.06%",
-      "pct": 4.06
-    },
-    {
-      "name": "IT서비스",
-      "change_value": "+3.64%",
-      "pct": 3.64
-    },
-    {
-      "name": "창업투자",
-      "change_value": "+3.17%",
-      "pct": 3.17
+      "name": "방송과엔터테인먼트",
+      "change_value": "+4.13%",
+      "pct": 4.13
     },
     {
       "name": "무역회사와판매업체",
-      "change_value": "+3.03%",
-      "pct": 3.03
+      "change_value": "+4.07%",
+      "pct": 4.07
     },
     {
-      "name": "방송과엔터테인먼트",
-      "change_value": "+2.99%",
-      "pct": 2.99
+      "name": "건강관리기술",
+      "change_value": "+3.89%",
+      "pct": 3.89
     },
     {
-      "name": "석유와가스",
-      "change_value": "-1.39%",
-      "pct": -1.39
+      "name": "소프트웨어",
+      "change_value": "+3.52%",
+      "pct": 3.52
+    },
+    {
+      "name": "창업투자",
+      "change_value": "+3.08%",
+      "pct": 3.08
+    },
+    {
+      "name": "전기제품",
+      "change_value": "+3.00%",
+      "pct": 3.0
     },
     {
       "name": "전기장비",
-      "change_value": "-2.20%",
-      "pct": -2.2
+      "change_value": "-1.45%",
+      "pct": -1.45
+    },
+    {
+      "name": "우주항공과국방",
+      "change_value": "-1.68%",
+      "pct": -1.68
     },
     {
       "name": "복합기업",
-      "change_value": "-2.96%",
-      "pct": -2.96
+      "change_value": "-2.73%",
+      "pct": -2.73
     },
     {
       "name": "전자장비와기기",
-      "change_value": "-2.97%",
-      "pct": -2.97
+      "change_value": "-2.76%",
+      "pct": -2.76
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "-3.36%",
-      "pct": -3.36
+      "change_value": "-3.11%",
+      "pct": -3.11
     },
     {
       "name": "생명보험",
-      "change_value": "-4.20%",
-      "pct": -4.2
+      "change_value": "-4.19%",
+      "pct": -4.19
     }
   ],
   "article_counts": {
