@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-30 13:19:28",
+  "updated_at": "2026-12-30 13:31:41",
   "market_mood": {
     "label": "보합",
     "emoji": "⚪",
-    "kospi_change": -1.86,
-    "kosdaq_change": 1.11,
-    "kospi_value": 5140.82,
-    "kosdaq_value": 770.28
+    "kospi_change": -1.74,
+    "kosdaq_change": 1.23,
+    "kospi_value": 5147.25,
+    "kosdaq_value": 771.14
   },
   "heroes": {
     "종합": {
@@ -67,7 +67,7 @@
     },
     {
       "category": "증권",
-      "text": "올해 마지막 거래일을 맞이한 코스피는 삼성전자 등 대형주가 약세를 보이며 하락 마감했다. 반면 코스닥은 대형주와는 다른 흐름을 보이며 상승세로 장을 마쳤다."
+      "text": "올해 마지막 거래일을 맞은 코스피는 공정거래위원회의 기업결합 불허 소식과 주요 종목의 약세 영향으로 하락 마감했다. 반면 코스닥은 반등하며 상승세를 보였으나, 증권가에서는 한 해를 마무리하며 시장 상황에 대한 자성적인 분석이 이어졌다."
     }
   ],
   "daily_term": {
@@ -91,7 +91,7 @@
       "rcept_dt": "20261230",
       "rcept_no": "20261230000362",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000362",
-      "ai_explanation": "자본금을 줄이기 위해 기존 주식 수를 감소시키기로 결정했음을 알리는 공시입니다."
+      "ai_explanation": "기업이 자본금 규모를 줄이기 위해 발행한 주식 수를 감소시키는 결정입니다."
     },
     {
       "corp_name": "두나무",
@@ -100,7 +100,7 @@
       "rcept_dt": "20261230",
       "rcept_no": "20261230000359",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000359",
-      "ai_explanation": "다른 회사의 주식과 자사 주식을 교환하거나 이전하여 경영을 통합하겠다는 결정입니다."
+      "ai_explanation": "타 회사와 주식을 교환하거나 이전하여 경영권을 통합 또는 조정하는 결정입니다."
     },
     {
       "corp_name": "네이버파이낸셜",
@@ -109,7 +109,7 @@
       "rcept_dt": "20261230",
       "rcept_no": "20261230000356",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000356",
-      "ai_explanation": "다른 회사와 주식을 교환하거나 이전하여 경영상의 제휴 및 통합을 추진한다는 결정입니다."
+      "ai_explanation": "타 회사와 주식을 교환하거나 이전하여 경영권을 통합 또는 조정하는 결정입니다."
     },
     {
       "corp_name": "다보링크",
@@ -118,7 +118,7 @@
       "rcept_dt": "20261230",
       "rcept_no": "20261230000228",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000228",
-      "ai_explanation": "회사가 발행한 전환사채를 만기 전에 미리 사들여 소각하거나 보유하겠다는 결정입니다."
+      "ai_explanation": "회사가 발행한 전환사채를 만기 전에 미리 되사들여 소각하거나 보유하는 결정입니다."
     },
     {
       "corp_name": "더블유게임즈",
@@ -127,7 +127,7 @@
       "rcept_dt": "20261230",
       "rcept_no": "20261230000081",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000081",
-      "ai_explanation": "회사가 보유 중인 자사주를 시장에 내놓거나 특정 대상에게 매각하기로 결정한 것입니다."
+      "ai_explanation": "회사가 보유하고 있는 자사주를 시장에 내다 팔거나 특정 대상에게 처분하는 결정입니다."
     },
     {
       "corp_name": "하이버스",
@@ -136,7 +136,7 @@
       "rcept_dt": "20261230",
       "rcept_no": "20261230000099",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000099",
-      "ai_explanation": "자금을 조달하기 위해 신규 주식을 발행하여 주주 등에게 배정하겠다는 결정입니다."
+      "ai_explanation": "자금을 조달하기 위해 신주를 발행하여 주주나 제3자에게 배정하는 결정입니다."
     },
     {
       "corp_name": "더블유게임즈",
@@ -145,7 +145,7 @@
       "rcept_dt": "20261230",
       "rcept_no": "20261230000025",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000025",
-      "ai_explanation": "다른 회사의 주식이나 지분을 사들여 경영권 확보나 투자를 하겠다는 결정입니다."
+      "ai_explanation": "다른 회사의 주식이나 지분을 사들여 경영권 확보나 투자를 진행하는 결정입니다."
     }
   ],
   "macro_indicators": [
@@ -2962,41 +2962,41 @@
   "top_gainers": [
     {
       "name": "에코프로머티",
-      "price": "39,250",
-      "change_percent": "+16.64%",
-      "pct": 16.64
+      "price": "39,450",
+      "change_percent": "+17.24%",
+      "pct": 17.24
     },
     {
       "name": "MH머트리얼즈",
-      "price": "7,340",
-      "change_percent": "+16.88%",
-      "pct": 16.88
-    },
-    {
-      "name": "유니켐",
-      "price": "7,450",
-      "change_percent": "+13.39%",
-      "pct": 13.39
+      "price": "7,250",
+      "change_percent": "+15.45%",
+      "pct": 15.45
     },
     {
       "name": "부산산업",
-      "price": "49,900",
-      "change_percent": "+11.38%",
-      "pct": 11.38
+      "price": "50,500",
+      "change_percent": "+12.72%",
+      "pct": 12.72
     },
     {
-      "name": "진양산업",
-      "price": "9,740",
-      "change_percent": "+11.44%",
-      "pct": 11.44
+      "name": "유니켐",
+      "price": "7,380",
+      "change_percent": "+12.33%",
+      "pct": 12.33
+    },
+    {
+      "name": "노루홀딩스",
+      "price": "16,970",
+      "change_percent": "+9.48%",
+      "pct": 9.48
     }
   ],
   "top_losers": [
     {
       "name": "범양건영",
-      "price": "34",
-      "change_percent": "-19.05%",
-      "pct": 19.05
+      "price": "32",
+      "change_percent": "-23.81%",
+      "pct": 23.81
     },
     {
       "name": "KIWOOM SK하이닉스선물단일종목레버리지",
@@ -3011,105 +3011,105 @@
       "pct": 8.89
     },
     {
-      "name": "깨끗한나라우",
-      "price": "5,710",
-      "change_percent": "-7.31%",
-      "pct": 7.31
+      "name": "RISE SK하이닉스단일종목레버리지",
+      "price": "3,110",
+      "change_percent": "-8.66%",
+      "pct": 8.66
     },
     {
       "name": "SOL SK하이닉스단일종목레버리지",
-      "price": "2,990",
-      "change_percent": "-8.70%",
-      "pct": 8.7
+      "price": "2,995",
+      "change_percent": "-8.55%",
+      "pct": 8.55
     }
   ],
   "sector_performance": [
     {
       "name": "방송과엔터테인먼트",
-      "change_value": "+4.92%",
-      "pct": 4.92
+      "change_value": "+5.38%",
+      "pct": 5.38
     },
     {
       "name": "제약",
-      "change_value": "+3.92%",
-      "pct": 3.92
+      "change_value": "+5.05%",
+      "pct": 5.05
     },
     {
       "name": "건강관리기술",
-      "change_value": "+3.90%",
-      "pct": 3.9
+      "change_value": "+4.17%",
+      "pct": 4.17
     },
     {
       "name": "해운사",
-      "change_value": "+3.74%",
-      "pct": 3.74
+      "change_value": "+4.06%",
+      "pct": 4.06
     },
     {
       "name": "건강관리업체및서비스",
-      "change_value": "+3.73%",
-      "pct": 3.73
+      "change_value": "+3.98%",
+      "pct": 3.98
     }
   ],
   "sector_heatmap": [
     {
       "name": "방송과엔터테인먼트",
-      "change_value": "+4.92%",
-      "pct": 4.92
+      "change_value": "+5.38%",
+      "pct": 5.38
     },
     {
       "name": "제약",
-      "change_value": "+3.92%",
-      "pct": 3.92
+      "change_value": "+5.05%",
+      "pct": 5.05
     },
     {
       "name": "건강관리기술",
+      "change_value": "+4.17%",
+      "pct": 4.17
+    },
+    {
+      "name": "해운사",
+      "change_value": "+4.06%",
+      "pct": 4.06
+    },
+    {
+      "name": "건강관리업체및서비스",
+      "change_value": "+3.98%",
+      "pct": 3.98
+    },
+    {
+      "name": "무역회사와판매업체",
       "change_value": "+3.90%",
       "pct": 3.9
     },
     {
-      "name": "해운사",
-      "change_value": "+3.74%",
-      "pct": 3.74
-    },
-    {
-      "name": "건강관리업체및서비스",
-      "change_value": "+3.73%",
-      "pct": 3.73
-    },
-    {
-      "name": "무역회사와판매업체",
-      "change_value": "+3.48%",
-      "pct": 3.48
-    },
-    {
       "name": "전기장비",
-      "change_value": "-2.59%",
-      "pct": -2.59
+      "change_value": "-2.36%",
+      "pct": -2.36
     },
     {
       "name": "생명보험",
-      "change_value": "-2.91%",
-      "pct": -2.91
+      "change_value": "-2.92%",
+      "pct": -2.92
     },
     {
-      "name": "복합기업",
+      "name": "건설",
       "change_value": "-3.12%",
       "pct": -3.12
     },
     {
-      "name": "전자장비와기기",
-      "change_value": "-3.16%",
-      "pct": -3.16
+      "name": "복합기업",
+      "change_value": "-3.21%",
+      "pct": -3.21
     },
     {
-      "name": "건설",
-      "change_value": "-3.24%",
-      "pct": -3.24
+      "name": "전자장비와기기",
+      "change_value": "-3.25%",
+      "pct": -3.25
     },
     {
       "name": "반도체와반도체장비",
-      "change_value": "-3.48%",
-      "pct": -3.48
+      "change_value": "-3.50%",
+      "pct": -3.5
     }
   ],
   "article_counts": {
