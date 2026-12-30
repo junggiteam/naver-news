@@ -19713,8 +19713,36 @@
     "_updated_at": "2026-12-29 23:31:24"
   },
   "2026-12-30": {
-    "합병_분할": [],
+    "합병_분할": [
+      {
+        "corp_name": "이화전기공업",
+        "corp_code": "00145738",
+        "report_nm": "[기재정정]주요사항보고서(회사분할결정)",
+        "rcept_dt": "20261230",
+        "rcept_no": "20261230001011",
+        "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001011",
+        "action": "회사분할결정"
+      }
+    ],
     "지분인수": [
+      {
+        "corp_name": "광무",
+        "corp_code": "00186452",
+        "report_nm": "[기재정정]주요사항보고서(타법인주식및출자증권양도결정)",
+        "rcept_dt": "20261230",
+        "rcept_no": "20261230000940",
+        "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000940",
+        "action": "타법인주식및출자증권양도결정"
+      },
+      {
+        "corp_name": "테크엘",
+        "corp_code": "00370255",
+        "report_nm": "주요사항보고서(타법인주식및출자증권양수결정)",
+        "rcept_dt": "20261230",
+        "rcept_no": "20261230000928",
+        "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000928",
+        "action": "타법인주식및출자증권양수결정"
+      },
       {
         "corp_name": "아이에이",
         "corp_code": "00252269",
@@ -19770,7 +19798,17 @@
         "action": "타법인주식및출자증권양수결정"
       }
     ],
-    "영업양수도": [],
+    "영업양수도": [
+      {
+        "corp_name": "비에스제이홀딩스",
+        "corp_code": "00480525",
+        "report_nm": "[기재정정]주요사항보고서(영업양도결정)",
+        "rcept_dt": "20261230",
+        "rcept_no": "20261230001008",
+        "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001008",
+        "action": "영업양도결정"
+      }
+    ],
     "주식교환_이전": [
       {
         "corp_name": "네이버파이낸셜",
@@ -19818,6 +19856,6 @@
         "action": "자기주식처분결정"
       }
     ],
-    "_updated_at": "2026-12-30 17:01:31"
+    "_updated_at": "2026-12-30 17:31:19"
   }
 }
