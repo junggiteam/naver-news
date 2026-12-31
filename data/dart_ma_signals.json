@@ -19879,8 +19879,27 @@
         "action": "회사합병결정"
       }
     ],
-    "지분인수": [],
+    "지분인수": [
+      {
+        "corp_name": "삼성바이오로직스",
+        "corp_code": "00877059",
+        "report_nm": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+        "rcept_dt": "20261231",
+        "rcept_no": "20261231000242",
+        "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000242",
+        "action": "타법인주식및출자증권양수결정"
+      }
+    ],
     "영업양수도": [
+      {
+        "corp_name": "에스아이티테크",
+        "corp_code": "01124671",
+        "report_nm": "영업양도결정",
+        "rcept_dt": "20261231",
+        "rcept_no": "20261231000267",
+        "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000267",
+        "action": "영업양도결정"
+      },
       {
         "corp_name": "NH농우바이오",
         "corp_code": "00176835",
@@ -19904,6 +19923,6 @@
         "action": "자기주식처분결정"
       }
     ],
-    "_updated_at": "2026-12-31 13:15:49"
+    "_updated_at": "2026-12-31 13:31:35"
   }
 }
