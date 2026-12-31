@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 03:31:04",
+  "updated_at": "2027-01-01 04:01:10",
   "indices": [
     {
       "name": "코스피",
@@ -24,31 +24,31 @@
     },
     {
       "name": "다우존스",
-      "value": "49,327.73",
-      "change_percent": "▼1.27%",
+      "value": "49,377.22",
+      "change_percent": "▼1.17%",
       "direction": "down",
-      "as_of": "2026-12-31 13:30:52"
+      "as_of": "2026-12-31 14:01:02"
     },
     {
       "name": "나스닥",
-      "value": "24,348.94",
-      "change_percent": "▼1.54%",
+      "value": "24,365.98",
+      "change_percent": "▼1.47%",
       "direction": "down",
-      "as_of": "2026-12-31 13:30:55"
+      "as_of": "2026-12-31 14:01:02"
     },
     {
       "name": "나스닥100",
-      "value": "27,106.18",
-      "change_percent": "▼1.63%",
+      "value": "27,122.89",
+      "change_percent": "▼1.57%",
       "direction": "down",
-      "as_of": "2026-12-31 13:30:56"
+      "as_of": "2026-12-31 14:01:03"
     },
     {
       "name": "S&P500",
-      "value": "7,233.78",
-      "change_percent": "▼1.33%",
+      "value": "7,238.78",
+      "change_percent": "▼1.26%",
       "direction": "down",
-      "as_of": "2026-12-31 13:30:56"
+      "as_of": "2026-12-31 14:01:03"
     },
     {
       "name": "국내금(원/돈)",
@@ -59,31 +59,31 @@
     },
     {
       "name": "휘발유(원/리터)",
-      "value": "1,802.50",
-      "change_percent": "▼0.06%",
+      "value": "1,802.08",
+      "change_percent": "▼0.04%",
       "direction": "down",
-      "as_of": "2026-12-31 20:05:52"
+      "as_of": "2027-01-01 03:05:56"
     },
     {
       "name": "원/달러 환율",
-      "value": "1,331.40",
-      "change_percent": "▼0.38%",
+      "value": "1,331.10",
+      "change_percent": "▼0.40%",
       "direction": "down",
-      "as_of": "2027-01-01 03:29:55"
+      "as_of": "2027-01-01 03:59:53"
     },
     {
       "name": "원/엔 환율(100엔)",
-      "value": "817.24",
-      "change_percent": "▼0.70%",
+      "value": "817.15",
+      "change_percent": "▼0.71%",
       "direction": "down",
-      "as_of": "2027-01-01 03:29:55"
+      "as_of": "2027-01-01 03:59:53"
     },
     {
       "name": "원/유로 환율",
-      "value": "1,403.56",
-      "change_percent": "▼0.91%",
+      "value": "1,403.86",
+      "change_percent": "▼0.89%",
       "direction": "down",
-      "as_of": "2027-01-01 03:29:55"
+      "as_of": "2027-01-01 04:00:48"
     },
     {
       "name": "USD/JPY",
@@ -115,17 +115,17 @@
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "66,204,000",
-      "change_percent": "▼1.55%",
+      "value": "66,196,000",
+      "change_percent": "▼1.56%",
       "direction": "down",
-      "as_of": "2027-01-01 03:31:01"
+      "as_of": "2027-01-01 04:01:08"
     },
     {
       "name": "이더리움(원/코인)",
       "value": "2,132,000",
       "change_percent": "▼0.61%",
       "direction": "down",
-      "as_of": "2027-01-01 03:31:03"
+      "as_of": "2027-01-01 04:01:08"
     }
   ],
   "news_categories": [
@@ -207,7 +207,7 @@
         {
           "press_name": "한국경제",
           "rank": 10,
-          "title": "\"AI로 돈 버는 기업이 승자…자본 쟁탈전 더 격화\"",
+          "title": "\"AI로 돈 버는 기업이 승자…바이오도 주도주 부상\"",
           "link": "https://n.news.naver.com/mnews/article/015/0005371954?sid=101258401",
           "upload_time": "20261231164315",
           "published_at": "2026-12-31T16:43:15+09:00"
@@ -721,9 +721,9 @@
     }
   ],
   "_debug": [
-    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'name': 'NYMEX', 'nationName': '미국', 'nationCode': 'USA', 'stockType': 'worldstock'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-31T12:05:00-06:00', 'closePrice': '80.56', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'OPEN', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.30.', 'value': '76.36'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.30.', 'value': '78.77'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.30.', 'value': '78.85'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.30.', 'value': '76.18'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.02.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
+    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationCode': 'USA', 'name': 'NYMEX', 'stockType': 'worldstock', 'nationName': '미국'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-31T12:05:00-06:00', 'closePrice': '80.56', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'OPEN', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.30.', 'value': '76.36'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.30.', 'value': '78.77'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.30.', 'value': '78.85'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.30.', 'value': '76.18'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.02.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
   ],
-  "ai_commentary": "금일 국내 증시는 인공지능 관련 글로벌 기술주 강세와 하이브의 HLL중앙 인수 추진 등 개별 기업 이슈가 시장의 자금 흐름에 영향을 미치면서 코스피와 코스닥이 엇갈린 흐름을 보였다. 다만 연말 규제 리스크로 인한 인수합병 시장의 불확실성과 주요 증권사의 시장 전망에 대한 엇갈린 평가가 투자 심리에 반영되며 지수 차별화가 나타났다.",
+  "ai_commentary": "코스피는 연말 인수합병 규제 리스크와 증권사의 다소 과도한 낙관 전망에 대한 경계감 등이 반영되며 하락 마감했다. 반면 코스닥은 인공지능 및 바이오 업종에 대한 투자 심리가 개선되면서 상대적으로 큰 폭의 상승세를 보였다.",
   "top_gainers": [
     {
       "name": "부산산업",
