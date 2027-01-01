@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 01:01:09",
+  "updated_at": "2027-01-02 01:31:09",
   "indices": [
     {
       "name": "코스피",
@@ -115,17 +115,17 @@
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "66,222,000",
-      "change_percent": "▼0.79%",
+      "value": "66,339,000",
+      "change_percent": "▼0.61%",
       "direction": "down",
-      "as_of": "2027-01-02 01:01:08"
+      "as_of": "2027-01-02 01:31:07"
     },
     {
       "name": "이더리움(원/코인)",
-      "value": "2,181,000",
-      "change_percent": "▲0.83%",
+      "value": "2,184,000",
+      "change_percent": "▲0.97%",
       "direction": "up",
-      "as_of": "2027-01-02 01:01:05"
+      "as_of": "2027-01-02 01:30:59"
     }
   ],
   "news_categories": [
@@ -579,7 +579,7 @@
   "_debug": [
     "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationCode': 'USA', 'nationName': '미국', 'stockType': 'worldstock', 'name': 'NYMEX'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-31T16:00:00-06:00', 'closePrice': '80.87', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'CLOSE', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.31.', 'value': '80.87'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.31.', 'value': '77.43'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.31.', 'value': '81.64'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.31.', 'value': '77.19'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'month': '27.02.', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
   ],
-  "ai_commentary": "반도체 관련 종목의 매도세와 강달러 현상이 이어지며 코스피는 하락세를 보였다. 반면 코스닥은 개별 종목에 대한 투자 심리가 개선되며 상승 마감했다.",
+  "ai_commentary": "반도체 관련 종목의 투자 심리 변화와 달러 강세 등의 시장 여건이 코스피 하락에 영향을 미쳤다. 반면 코스닥 지수는 일부 기업 이슈와 수급 변화에 힘입어 상승세로 마감했다.",
   "top_gainers": [
     {
       "name": "부산산업",
