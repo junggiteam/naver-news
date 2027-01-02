@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 19:01:13",
+  "updated_at": "2027-01-02 19:31:03",
   "indices": [
     {
       "name": "코스피",
@@ -115,17 +115,17 @@
     },
     {
       "name": "비트코인(원/코인)",
-      "value": "63,817,000",
-      "change_percent": "▼0.90%",
+      "value": "64,256,000",
+      "change_percent": "▼0.22%",
       "direction": "down",
-      "as_of": "2027-01-02 19:01:06"
+      "as_of": "2027-01-02 19:31:00"
     },
     {
       "name": "이더리움(원/코인)",
-      "value": "2,068,000",
-      "change_percent": "▼1.85%",
+      "value": "2,079,000",
+      "change_percent": "▼1.33%",
       "direction": "down",
-      "as_of": "2027-01-02 19:01:10"
+      "as_of": "2027-01-02 19:31:01"
     }
   ],
   "news_categories": [
@@ -624,6 +624,14 @@
         {
           "press_name": "서울경제",
           "rank": 1,
+          "title": "美·이스라엘 이란 공습 재개…정부 “시장 흔들리면 즉각 대응”",
+          "link": "https://n.news.naver.com/mnews/article/011/0004698860?sid=101258429",
+          "upload_time": "20270102190510",
+          "published_at": "2027-01-02T19:05:10+09:00"
+        },
+        {
+          "press_name": "서울경제",
+          "rank": 2,
           "title": "40년 넘은 은마상가, 강남 초고가 오피스텔보다 몸값 더 뛰었다 [Pick코노미]",
           "link": "https://n.news.naver.com/mnews/article/011/0004698782?sid=101258429",
           "upload_time": "20270102090120",
@@ -631,7 +639,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 2,
+          "rank": 3,
           "title": "혼인신고만 해도 100만원…청년 월세 稅혜택 최대 88만원 늘어 [Pick코노미]",
           "link": "https://n.news.naver.com/mnews/article/011/0004698770?sid=101258429",
           "upload_time": "20270102080116",
@@ -639,7 +647,7 @@
         },
         {
           "press_name": "서울경제",
-          "rank": 3,
+          "rank": 4,
           "title": "공실률 30% 세종 상가의 추락...서울만 나홀로 상승 [Pick코노미]",
           "link": "https://n.news.naver.com/mnews/article/011/0004698638?sid=101258429",
           "upload_time": "20270101080131",
@@ -647,7 +655,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 4,
+          "rank": 5,
           "title": "달러 11년만의 최대 강세…유로·엔 약세 속 원화는 반등",
           "link": "https://n.news.naver.com/mnews/article/001/0016530961?sid=101258429",
           "upload_time": "20270101071821",
@@ -655,7 +663,7 @@
         },
         {
           "press_name": "연합뉴스",
-          "rank": 5,
+          "rank": 6,
           "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
           "link": "https://n.news.naver.com/mnews/article/001/0016530902?sid=101258429",
           "upload_time": "20270101060102",
@@ -665,9 +673,9 @@
     }
   ],
   "_debug": [
-    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationName': '미국', 'stockType': 'worldstock', 'name': 'NYMEX', 'nationCode': 'USA'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-31T16:00:00-06:00', 'closePrice': '80.87', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'CLOSE', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.31.', 'value': '80.87'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.31.', 'value': '77.43'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.31.', 'value': '81.64'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.31.', 'value': '77.19'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'month': '27.02.', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
+    "WTI(국제유가) -> 응답 JSON 파싱 실패(원본: {'categoryType': 'energy', 'stockExchangeType': {'code': 'NYM', 'zoneId': 'CST6CDT', 'nationType': 'USA', 'delayTime': 10, 'startTime': '1700', 'endTime': '1600', 'closePriceSendTime': '1600', 'nameKor': '뉴욕상업거래소', 'nameEng': 'New York Mercantile Exchange', 'nationName': '미국', 'nationCode': 'USA', 'stockType': 'worldstock', 'name': 'NYMEX'}, 'reutersCode': 'CLcv1', 'symbolCode': 'CL', 'name': 'WTI', 'fullName': '서부텍사스산 원유', 'nameEng': 'NYMEX Lt Crude Oil cv1', 'itemLogoUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/index/MarketIndexEnergy.svg', 'itemLogoPngUrl': 'https://ssl.pstatic.net/imgstock/fn/real/logo/png/index/MarketIndexEnergy.png', 'delayTime': None, 'delayTimeName': None, 'description': '뉴욕상업거래소(NYMEX)에서 거래되는 WTI(Western Texas Intermediate) 선물의 최근월물 가격으로, 세계 3대 유종 중 하나이며 국제 유가를 선도하는 지표임 (계약단위: 1,000 배럴)', 'localTradedAt': '2026-12-31T16:00:00-06:00', 'closePrice': '80.87', 'fluctuations': '-', 'fluctuationsRatio': '-', 'fluctuationsType': None, 'marketStatus': 'CLOSE', 'priceDataType': 'DELAYED_PRICE', 'endUrl': 'https://m.stock.naver.com/marketindex/energy/CLcv1', 'chartIqEndUrl': 'https://m.stock.naver.com/fchart/marketindex/energy/CLcv1', 'unit': 'USD/BBL', 'degreeCount': None, 'imageCharts': None, 'imageChartUrlInfo': None, 'scriptChartTypes': ['day', 'areaMonth', 'areaMonthThree', 'areaYear', 'areaYearThree', 'areaYearFive', 'areaYearTen'], 'marketIndexTotalInfos': [{'code': 'lastClosePrice', 'key': '전일', 'keyDesc': '2026.12.31.', 'value': '80.87'}, {'code': 'openPrice', 'key': '시가', 'keyDesc': '2026.12.31.', 'value': '77.43'}, {'code': 'highPrice', 'key': '고가', 'keyDesc': '2026.12.31.', 'value': '81.64'}, {'code': 'lowPrice', 'key': '저가', 'keyDesc': '2026.12.31.', 'value': '77.19'}, {'code': 'highPriceOf52weeks', 'key': '52주 최고', 'value': '-'}, {'code': 'lowPriceOf52weeks', 'key': '52주 최저', 'value': '-'}], 'statementSource': None, 'nationType': None, 'nationName': None, 'nextReleaseKoreaDate': None, 'calendars': None, 'openPrice': None, 'highPrice': None, 'lowPrice': None, 'month': '27.02.', 'newPcUrl': 'https://stock.naver.com/marketindex/energy/CLcv1', 'isCmeGroupProduct': True, 'isLoginData': False, 'highPriceOf52Weeks': '-'}): could not convert string to float: '-'"
   ],
-  "ai_commentary": "반도체 업종의 부진으로 코스피는 하락했으나 바이오와 2차전지 등 다른 업종으로 수급이 이동하면서 코스닥은 상승했다. 시장은 반도체 중심의 수급 공방 속에서 업종별로 차별화된 흐름을 보였다.",
+  "ai_commentary": "반도체 관련 종목들이 약세를 보이면서 코스피는 하락했으나, 시장 내 수급이 이동하며 바이오 및 2차전지 관련주들이 강세를 보여 코스닥은 상승했다. 반도체 업종을 향한 투자 심리 변화와 특정 섹터로의 수급 쏠림 현상이 지수 간 엇갈린 흐름을 이끌었다.",
   "top_gainers": [
     {
       "name": "부산산업",
